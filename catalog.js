@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v3.54 — Catálogo de 293 carros, 49 sets, 231 con guía de valor estimado.
+/* RAYO DIECAST PRO v3.56 — Catálogo de 293 carros, 49 sets, 247 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
    los 30 mainline 2026 y en el Super Treasure Hunt 2020 (sesto-2020-sth).
@@ -270,10 +270,10 @@ window.CATALOG=[
 {id:"rx7-silver-anniv26",name:"1995 Mazda RX-7",series:"Silver Series",casting:"JKX23 · HNR88",variation:"Regular 4/5 · Gris metalflake (estilo ZAMAC) con gráficos · Silver Anniversary",chase:false,guideLow:5.7,guideHigh:7,photo:"assets/catalog/rx7-silver-anniv26.jpg",set:"silver-anniv26",inStores:true},
 {id:"supra-silver-anniv26",name:"Toyota Supra",series:"Silver Series",casting:"JKX24 · HNR88",variation:"Regular 5/5 · Negro Spectraflame con gráficos grises y negros · Silver Anniversary",chase:false,guideLow:10.5,guideHigh:12.35,photo:"assets/catalog/supra-silver-anniv26.jpg",set:"silver-anniv26",inStores:true},
 {id:"lancer-evo9-nitro27",name:"Lancer Evolution IX",series:"Silver Series",casting:"JPP14 · HNR88",variation:"Regular 1/5 · Verde neón · Nitro Grid",chase:false,photo:"assets/catalog/lancer-evo9-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
-{id:"eclipse-nitro27",name:"1995 Mitsubishi Eclipse",series:"Silver Series",casting:"JPP15 · HNR88",variation:"Regular 2/5 · Azul neón · Nitro Grid",chase:false,photo:"assets/catalog/eclipse-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
+{id:"eclipse-nitro27",name:"1995 Mitsubishi Eclipse",series:"Silver Series",casting:"JPP15 · HNR88",variation:"Regular 2/5 · Azul neón · Nitro Grid",chase:false,guideLow:11,guideHigh:13,photo:"assets/catalog/eclipse-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
 {id:"integra-nitro27",name:"1996 Acura Integra GSR",series:"Silver Series",casting:"JPP16 · HNR88",variation:"Regular 3/5 · Naranja neón · Nitro Grid",chase:false,photo:"assets/catalog/integra-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
 {id:"rx7-nitro27",name:"1995 Mazda RX-7",series:"Silver Series",casting:"JPP17 · HNR88",variation:"Regular 4/5 · Morado · Nitro Grid",chase:false,photo:"assets/catalog/rx7-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
-{id:"civic-eg-nitro27",name:"1992 Honda Civic EG",series:"Silver Series",casting:"JPP18 · HNR88",variation:"Regular 5/5 · Amarillo verdoso neón · Nitro Grid",chase:false,photo:"assets/catalog/civic-eg-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
+{id:"civic-eg-nitro27",name:"1992 Honda Civic EG",series:"Silver Series",casting:"JPP18 · HNR88",variation:"Regular 5/5 · Amarillo verdoso neón · Nitro Grid",chase:false,guideLow:10,guideHigh:16,photo:"assets/catalog/civic-eg-nitro27.jpg",set:"silver-nitro27",inStores:"soon"},
 {id:"sesto-2014-white",name:"Lamborghini Sesto Elemento",series:"Mainline",casting:"BDC81 · #39/250",variation:"HW City: Speed Team · Blanco satinado · New Model 2014",chase:false,photo:"assets/catalog/sesto-2014-white.jpg",set:"sesto-elemento",inStores:false},
 {id:"sesto-2014-grey",name:"Lamborghini Sesto Elemento",series:"Mainline",casting:"BFF92 · #39/250",variation:"HW City: Speed Team · Gris satinado · Need for Speed · New Model 2014",chase:false,photo:"assets/catalog/sesto-2014-grey.jpg",set:"sesto-elemento",inStores:false},
 {id:"sesto-2015-sublime",name:"Lamborghini Sesto Elemento",series:"Mainline",casting:"CFH88 · #198/250",variation:"HW Workshop: Night Burnerz · Verde Sublime · 2015",chase:false,photo:"assets/catalog/sesto-2015-sublime.jpg",set:"sesto-elemento",inStores:false},
@@ -287,21 +287,21 @@ window.CATALOG=[
 {id:"sesto-2022-yellow",name:"Lamborghini Sesto Elemento",series:"Mainline",casting:"HFV80 · 5-pack",variation:"Motor Show 5-Pack 2022 · Amarillo",chase:false,packOnly:true,pack:"Motor Show 5-Pack 2022",photo:"assets/catalog/pack-motorshow-2022.jpg",set:"sesto-elemento",inStores:false},
 {id:"sesto-2024-white",name:"Lamborghini Sesto Elemento",series:"Mainline",casting:"HTC23 · #204/250",variation:"HW Exotics 4/10 · Blanco · 2024",chase:false,photo:"assets/catalog/sesto-2024-white.jpg",set:"sesto-elemento",inStores:false},
 {id:"sesto-2024-zamac",name:"Lamborghini Sesto Elemento",series:"Mainline",casting:"HTF55 · #204/250",variation:"HW Exotics 4/10 · ZAMAC · Exclusivo Walmart · 2024",chase:false,photo:"assets/catalog/sesto-2024-zamac.jpg",set:"sesto-elemento",inStores:false},
-{id:"skyline-bnr34-19fi",name:"Nissan Skyline GT-R (BNR34)",series:"Premium",casting:"GBW78 · GBW75",variation:"Fast Imports 1/5 · Plata · Rayas azules",chase:false,photo:"assets/catalog/skyline-bnr34-19fi.jpg",set:"ff-fi19",inStores:false},
-{id:"silvia-s15-19fi",identicalTo:"silvia-s15-24f",name:"Nissan Silvia (S15)",series:"Premium",casting:"GBW76 · GBW75",variation:"Fast Imports 2/5 · Azul · Rayas naranjas · Mona Lisa",chase:false,photo:"assets/catalog/silvia-s15-19fi.jpg",set:"ff-fi19",inStores:false},
+{id:"skyline-bnr34-19fi",name:"Nissan Skyline GT-R (BNR34)",series:"Premium",casting:"GBW78 · GBW75",variation:"Fast Imports 1/5 · Plata · Rayas azules",chase:false,guideLow:50,guideHigh:95,photo:"assets/catalog/skyline-bnr34-19fi.jpg",set:"ff-fi19",inStores:false},
+{id:"silvia-s15-19fi",identicalTo:"silvia-s15-24f",name:"Nissan Silvia (S15)",series:"Premium",casting:"GBW76 · GBW75",variation:"Fast Imports 2/5 · Azul · Rayas naranjas · Mona Lisa",chase:false,guideLow:10.44,guideHigh:17,photo:"assets/catalog/silvia-s15-19fi.jpg",set:"ff-fi19",inStores:false},
 {id:"escort-19fi",name:"1970 Ford Escort RS1600",series:"Premium",casting:"GBW80 · GBW75",variation:"Fast Imports 3/5 · Azul · Rayas blancas",chase:false,photo:"assets/catalog/escort-19fi.jpg",set:"ff-fi19",inStores:false},
-{id:"gallardo-19fi",name:"Lamborghini Gallardo LP 570-4 Superleggera",series:"Premium",casting:"GBW77 · GBW75",variation:"Fast Imports 4/5 · Amarillo metalflake · Rayas negras y blancas",chase:false,photo:"assets/catalog/gallardo-19fi.jpg",set:"ff-fi19",inStores:false},
-{id:"skyline-bnr32-19fi",identicalTo:"skyline-bnr32-24e",name:"Nissan Skyline GT-R (BNR32)",series:"Premium",casting:"GBW79 · GBW75",variation:"Fast Imports 5/5 · Negro",chase:false,photo:"assets/catalog/skyline-bnr32-19fi.jpg",set:"ff-fi19",inStores:false},
-{id:"silvia-s14-19of",name:"Nissan 240SX (S14)",series:"Premium",casting:"GBW84 · GBW75",variation:"Original Fast 1/5 · Vino · Tampo guerrero · 9",chase:false,photo:"assets/catalog/silvia-s14-19of.jpg",set:"ff-of19",inStores:false},
-{id:"eclipse-19of",name:"1995 Mitsubishi Eclipse",series:"Premium",casting:"GBW81 · GBW75",variation:"Original Fast 2/5 · Verde neón · Gráficos azules y blancos",chase:false,photo:"assets/catalog/eclipse-19of.jpg",set:"ff-of19",inStores:false},
-{id:"rx7-19of",name:"1995 Mazda RX-7",series:"Premium",casting:"GBW82 · GBW75",variation:"Original Fast 3/5 · Rojo · Gráficos de la película",chase:false,photo:"assets/catalog/rx7-19of.jpg",set:"ff-of19",inStores:false},
-{id:"jetta-19of",identicalTo:"jetta",name:"Volkswagen Jetta MK3",series:"Premium",casting:"GBW85 · GBW75",variation:"Original Fast 4/5 · Blanco · Rocketman · 4",chase:false,photo:"assets/catalog/jetta-19of.jpg",set:"ff-of19",inStores:false},
-{id:"skyline-bcnr33-19of",identicalTo:"skyline-bcnr33",name:"Nissan Skyline GT-R (BCNR33)",series:"Premium",casting:"GBW83 · GBW75",variation:"Original Fast 5/5 · Amarillo · Tampo espadachín · 7",chase:false,photo:"assets/catalog/skyline-bcnr33-19of.jpg",set:"ff-of19",inStores:false},
-{id:"chevelle-red-19mm",name:"1970 Chevrolet Chevelle SS",series:"Premium",casting:"GBW90 · GBW75",variation:"1/4 Mile Muscle 1/5 · Rojo · Rayas negras",chase:false,photo:"assets/catalog/chevelle-red-19mm.jpg",set:"ff-mm19",inStores:false},
-{id:"chevelle-gray-19mm",identicalTo:"chevelle-gray",name:"1970 Chevrolet Chevelle SS",series:"Premium",casting:"GBW86 · GBW75",variation:"1/4 Mile Muscle 2/5 · Gris mate",chase:false,photo:"assets/catalog/chevelle-gray-19mm.jpg",set:"ff-mm19",inStores:false},
-{id:"firebird-19mm",name:"'77 Pontiac Firebird T/A",series:"Premium",casting:"GBW88 · GBW75",variation:"1/4 Mile Muscle 3/5 · Negro · Pájaro dorado",chase:false,photo:"assets/catalog/firebird-19mm.jpg",set:"ff-mm19",inStores:false},
-{id:"camaro67-19mm",name:"'67 Chevrolet Camaro",series:"Premium",casting:"GBW87 · GBW75",variation:"1/4 Mile Muscle 4/5 · Naranja · Raya negra",chase:false,photo:"assets/catalog/camaro67-19mm.jpg",set:"ff-mm19",inStores:false},
-{id:"mustang-boss302-19mm",identicalTo:"mustang-boss302-24f",name:"1969 Ford Mustang Boss 302",series:"Premium",casting:"GBW89 · GBW75",variation:"1/4 Mile Muscle 5/5 · Blanco · Rayas negras",chase:false,photo:"assets/catalog/mustang-boss302-19mm.jpg",set:"ff-mm19",inStores:false},
+{id:"gallardo-19fi",name:"Lamborghini Gallardo LP 570-4 Superleggera",series:"Premium",casting:"GBW77 · GBW75",variation:"Fast Imports 4/5 · Amarillo metalflake · Rayas negras y blancas",chase:false,guideLow:9.99,guideHigh:10,photo:"assets/catalog/gallardo-19fi.jpg",set:"ff-fi19",inStores:false},
+{id:"skyline-bnr32-19fi",identicalTo:"skyline-bnr32-24e",name:"Nissan Skyline GT-R (BNR32)",series:"Premium",casting:"GBW79 · GBW75",variation:"Fast Imports 5/5 · Negro",chase:false,guideLow:9.96,guideHigh:25,photo:"assets/catalog/skyline-bnr32-19fi.jpg",set:"ff-fi19",inStores:false},
+{id:"silvia-s14-19of",name:"Nissan 240SX (S14)",series:"Premium",casting:"GBW84 · GBW75",variation:"Original Fast 1/5 · Vino · Tampo guerrero · 9",chase:false,guideLow:13.88,guideHigh:27.97,photo:"assets/catalog/silvia-s14-19of.jpg",set:"ff-of19",inStores:false},
+{id:"eclipse-19of",name:"1995 Mitsubishi Eclipse",series:"Premium",casting:"GBW81 · GBW75",variation:"Original Fast 2/5 · Verde neón · Gráficos azules y blancos",chase:false,guideLow:18,guideHigh:40.52,photo:"assets/catalog/eclipse-19of.jpg",set:"ff-of19",inStores:false},
+{id:"rx7-19of",name:"1995 Mazda RX-7",series:"Premium",casting:"GBW82 · GBW75",variation:"Original Fast 3/5 · Rojo · Gráficos de la película",chase:false,guideLow:27,guideHigh:34.97,photo:"assets/catalog/rx7-19of.jpg",set:"ff-of19",inStores:false},
+{id:"jetta-19of",identicalTo:"jetta",name:"Volkswagen Jetta MK3",series:"Premium",casting:"GBW85 · GBW75",variation:"Original Fast 4/5 · Blanco · Rocketman · 4",chase:false,guideLow:40,guideHigh:45,photo:"assets/catalog/jetta-19of.jpg",set:"ff-of19",inStores:false},
+{id:"skyline-bcnr33-19of",identicalTo:"skyline-bcnr33",name:"Nissan Skyline GT-R (BCNR33)",series:"Premium",casting:"GBW83 · GBW75",variation:"Original Fast 5/5 · Amarillo · Tampo espadachín · 7",chase:false,guideLow:25,guideHigh:42,photo:"assets/catalog/skyline-bcnr33-19of.jpg",set:"ff-of19",inStores:false},
+{id:"chevelle-red-19mm",name:"1970 Chevrolet Chevelle SS",series:"Premium",casting:"GBW90 · GBW75",variation:"1/4 Mile Muscle 1/5 · Rojo · Rayas negras",chase:false,guideLow:10,guideHigh:11,photo:"assets/catalog/chevelle-red-19mm.jpg",set:"ff-mm19",inStores:false},
+{id:"chevelle-gray-19mm",identicalTo:"chevelle-gray",name:"1970 Chevrolet Chevelle SS",series:"Premium",casting:"GBW86 · GBW75",variation:"1/4 Mile Muscle 2/5 · Gris mate",chase:false,guideLow:6.5,guideHigh:14.66,photo:"assets/catalog/chevelle-gray-19mm.jpg",set:"ff-mm19",inStores:false},
+{id:"firebird-19mm",name:"'77 Pontiac Firebird T/A",series:"Premium",casting:"GBW88 · GBW75",variation:"1/4 Mile Muscle 3/5 · Negro · Pájaro dorado",chase:false,guideLow:14,guideHigh:15.75,photo:"assets/catalog/firebird-19mm.jpg",set:"ff-mm19",inStores:false},
+{id:"camaro67-19mm",name:"'67 Chevrolet Camaro",series:"Premium",casting:"GBW87 · GBW75",variation:"1/4 Mile Muscle 4/5 · Naranja · Raya negra",chase:false,guideLow:9.99,guideHigh:12.5,photo:"assets/catalog/camaro67-19mm.jpg",set:"ff-mm19",inStores:false},
+{id:"mustang-boss302-19mm",identicalTo:"mustang-boss302-24f",name:"1969 Ford Mustang Boss 302",series:"Premium",casting:"GBW89 · GBW75",variation:"1/4 Mile Muscle 5/5 · Blanco · Rayas negras",chase:false,guideLow:8,guideHigh:20,photo:"assets/catalog/mustang-boss302-19mm.jpg",set:"ff-mm19",inStores:false},
 {id:"daytona-15ff",name:"'69 Dodge Charger Daytona",series:"Mainline",casting:"CMK18",variation:"Regular 1/8 · Rojo oscuro · Fast & Furious 6",chase:false,photo:"assets/catalog/daytona-15ff.jpg",set:"ff-2015",inStores:false},
 {id:"supra-copper-15ff",name:"'94 Toyota Supra",series:"Mainline",casting:"CMJ22",variation:"Regular 2/8 · Cobre metalflake · 2 Fast 2 Furious",chase:false,photo:"assets/catalog/supra-copper-15ff.jpg",set:"ff-2015",inStores:false},
 {id:"charger-matte-15ff",name:"'70 Dodge Charger R/T",series:"Mainline",casting:"CMJ23",variation:"Regular 3/8 · Negro mate · Fast & Furious 6",chase:false,photo:"assets/catalog/charger-matte-15ff.jpg",set:"ff-2015",inStores:false},
@@ -350,6 +350,27 @@ window.GUIDE_REVIEW_V353={date:"2026-12-07",changes:[
  {id:"eclipse-silver-anniv26",pl:8,ph:11,nl:5.5,nh:8.55},
  {id:"rx7-silver-anniv26",pl:8,ph:11,nl:5.7,nh:7},
  {id:"supra-silver-anniv26",pl:8,ph:11,nl:10.5,nh:12.35},
+]};
+/* v3.55 — REVISIÓN DE GUÍAS 07/12/2026 (16 guías nuevas, ventas de Mercari; detalle en README).
+   pl/ph = guía anterior (null = sin estimar), nl/nh = guía nueva. Es el registro
+   documentado de la tanda, no un precio inventado: Finanzas lo lista tal cual. */
+window.GUIDE_REVIEW_V355={date:"2026-12-07",changes:[
+ {id:"eclipse-nitro27",pl:null,ph:null,nl:11,nh:13},
+ {id:"civic-eg-nitro27",pl:null,ph:null,nl:10,nh:16},
+ {id:"skyline-bnr34-19fi",pl:null,ph:null,nl:50,nh:95},
+ {id:"silvia-s15-19fi",pl:null,ph:null,nl:10.44,nh:17},
+ {id:"gallardo-19fi",pl:null,ph:null,nl:9.99,nh:10},
+ {id:"skyline-bnr32-19fi",pl:null,ph:null,nl:9.96,nh:25},
+ {id:"silvia-s14-19of",pl:null,ph:null,nl:13.88,nh:27.97},
+ {id:"eclipse-19of",pl:null,ph:null,nl:18,nh:40.52},
+ {id:"rx7-19of",pl:null,ph:null,nl:27,nh:34.97},
+ {id:"jetta-19of",pl:null,ph:null,nl:40,nh:45},
+ {id:"skyline-bcnr33-19of",pl:null,ph:null,nl:25,nh:42},
+ {id:"chevelle-red-19mm",pl:null,ph:null,nl:10,nh:11},
+ {id:"chevelle-gray-19mm",pl:null,ph:null,nl:6.5,nh:14.66},
+ {id:"firebird-19mm",pl:null,ph:null,nl:14,nh:15.75},
+ {id:"camaro67-19mm",pl:null,ph:null,nl:9.99,nh:12.5},
+ {id:"mustang-boss302-19mm",pl:null,ph:null,nl:8,nh:20},
 ]};
 window.SETS=[
 {id:"ff-n",name:"Fast & Furious 2026 · Mix 1",note:"",members:[{id:"eclipse-chase"},{id:"mercedes-500-sel"},{id:"mustang-boss302"},{id:"lykan-mix1"},{id:"fj-cruiser"}]},

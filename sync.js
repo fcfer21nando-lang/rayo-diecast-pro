@@ -19,7 +19,7 @@ const FIREBASE_CONFIG = {
   messagingSenderId: "630143800764",
   appId: "1:630143800764:web:5710a85575b1a5248f07b9"
 };
-const SETTINGS_KEYS = ["rdp_hide_values", "rdp_hunt_found", "rdp_sets_collapsed", "rdp_custom_collections", "rdp_trade_draft", "rdp_value_history", "rdp_sightings"];
+const SETTINGS_KEYS = ["rdp_hide_values", "rdp_hunt_found", "rdp_sets_collapsed", "rdp_custom_collections", "rdp_trade_draft", "rdp_value_history", "rdp_sightings", "rdp_alert_settings", "rdp_muted_alerts", "rdp_followed_sets", "rdp_hunt_notify"];
 const SETTINGS_DOC = "settings";
 const PHOTO_FIELDS = ["frontPhoto", "photo"];
 
@@ -349,6 +349,65 @@ function maybeShowBanners() {
   } catch (e) {}
 }
 
+/* ===== v3.56 PRECIOS EN VIVO DESDE FIRESTORE (los escribe el cron cada 2 días) =====
+   La app lee la colección pública livePrices y el doc meta/priceReview. Si la
+   lectura falla (sin sesión, o las reglas aún no permiten leerlos), la app sigue
+   con los precios horneados en liveprices.js, sin romperse. Reglas que hacen falta
+   en la consola (además de users/{uid}, que ya existe):
+     match /livePrices/{id} { allow read: if request.auth != null; }
+     match /meta/{id} { allow read: if request.auth != null; } */
+async function loadCloudLivePrices() {
+  if (!RDP_SYNC._db || !RDP_SYNC._fb) return;
+  let F = RDP_SYNC._fb.firestore, changed = false;
+  try {
+    let snap = await F.getDocs(F.collection(RDP_SYNC._db, "livePrices"));
+    let map = {};
+    snap.forEach(d => {
+      let v = d.data();
+      if (v && v.median != null) map[d.id] = {
+        median: +v.median, low: v.low != null ? +v.low : +v.median,
+        high: v.high != null ? +v.high : +v.median, n: v.salesCount || 0,
+        prices: (v.sales || []).map(s => +s.price).filter(p => p > 0),
+        fetchedAt: v.fetchedAt || null, source: v.source || "Mercari",
+        history: (v.history || []).map(h => ({ d: h.d, m: +h.m }))
+      };
+    });
+    window.FIRESTORE_LIVE_PRICES = map; changed = true;
+  } catch (e) { /* sin acceso: se usan los precios horneados */ }
+  try {
+    let mSnap = await F.getDoc(F.doc(RDP_SYNC._db, "meta", "priceReview"));
+    if (mSnap.exists()) window.PRICE_REVIEW_META = mSnap.data();
+  } catch (e) {}
+  try { if (window.renderReviewStatus) window.renderReviewStatus(); } catch (e) {}
+  if (changed && window.__rdpReady) { try { await window.refresh(); } catch (e) {} }
+}
+
+/* ===== v3.56 AVISOS CON LA APP CERRADA (FCM; los manda el cron de Vercel) =====
+   La clave VAPID es pública por diseño (Firebase Console → Project Settings →
+   Cloud Messaging → Web Push certificates). Mientras esté vacía, el botón solo
+   activa los avisos locales con la app abierta. El token se guarda en
+   users/{uid}/fcmTokens/{token}; el cron lo usa para mandar los avisos. */
+const FCM_VAPID_KEY = "";
+function say(m) { if (window.toast) window.toast(m); }
+RDP_SYNC.enablePush = async function () {
+  if (!FCM_VAPID_KEY) { say("Falta la clave VAPID de FCM: se activa cuando se configure en la consola"); return false; }
+  if (!RDP_SYNC.user) { say("Inicia sesión en la nube para activar los avisos"); return false; }
+  if (typeof Notification === "undefined") { say("Este navegador no admite avisos del teléfono"); return false; }
+  try {
+    let p = await Notification.requestPermission();
+    try { localStorage.setItem("rdp_notif_choice", p); } catch (e) {}
+    if (p !== "granted") { say("Sin avisos del teléfono; las alertas seguirán en la campana"); return false; }
+    let msgMod = await import(FB_BASE + "firebase-messaging.js");
+    let messaging = msgMod.getMessaging(RDP_SYNC._app);
+    let reg = null; try { reg = await navigator.serviceWorker.getRegistration(); } catch (e) {}
+    let token = await msgMod.getToken(messaging, { vapidKey: FCM_VAPID_KEY, serviceWorkerRegistration: reg || undefined });
+    let F = RDP_SYNC._fb.firestore;
+    await F.setDoc(F.doc(RDP_SYNC._db, uidPath("fcmTokens"), token), { createdAt: Date.now(), platform: navigator.platform || "" });
+    say("Avisos con la app cerrada activados: llegan cada 2 días con la revisión");
+    return true;
+  } catch (e) { console.warn("FCM no se pudo activar:", e); say("No se pudieron activar los avisos con la app cerrada"); return false; }
+};
+
 async function initCloud() {
   wireDialog();
   updateCloudUI();
@@ -376,13 +435,15 @@ async function initCloud() {
     RDP_SYNC._fb = { auth: authMod, firestore: fsMod };
     RDP_SYNC._auth = auth;
     RDP_SYNC._db = db;
+    RDP_SYNC._app = app;
     watchSettingsWrites();
+    loadCloudLivePrices();
     authMod.onAuthStateChanged(auth, async user => {
       if (user) {
         RDP_SYNC.user = user;
         setState("syncing");
         await migrateIfNeeded();
-        if (RDP_SYNC.user) { startListeners(); setState("synced"); maybeShowBanners(); }
+        if (RDP_SYNC.user) { startListeners(); loadCloudLivePrices(); setState("synced"); maybeShowBanners(); }
       } else {
         RDP_SYNC.user = null;
         stopListeners();
