@@ -11,7 +11,7 @@
    con n=6 ventas verificadas el 4 dic 2026 (Supra, Eclipse, RX-7, Charger, Firebird 400, F40).
    Formato por auto: {median, low, high, n, prices[], fetched, source, lastSale, history:[{d,m}]}
    CATALOG_UPDATED = fecha de la última actualización del catálogo. */
-window.CATALOG_UPDATED = "2026-12-04";
+window.CATALOG_UPDATED = "2026-12-07";
 window.LIVE_PRICES = {
 "350z-racing24":{"median":13.97,"low":10.83,"high":17.1,"n":2,"prices":[10.83,17.1],"fetched":"2026-12-04","source":"Mercari","lastSale":null,"history":[{"d":"2026-12-04","m":13.97}]},
 "350z-td26":{"median":7.5,"low":5,"high":8,"n":5,"prices":[5,6,7.5,8,8],"fetched":"2026-12-01","source":"Mercari","lastSale":null,"history":[{"d":"2026-12-01","m":7.5}]},

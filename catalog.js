@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v3.53 — Catálogo de 293 carros, 49 sets, 231 con guía de valor estimado.
+/* RAYO DIECAST PRO v3.54 — Catálogo de 293 carros, 49 sets, 231 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
    los 30 mainline 2026 y en el Super Treasure Hunt 2020 (sesto-2020-sth).
@@ -328,6 +328,29 @@ window.CATALOG=[
    agregaron con foto real. El Chevelle SS gris mate del Set J es una versión
    distinta al Chevelle rojo 4/5 del catálogo (Mix 2). Igual el Lykan del Mix 1
    (JHW70) no es el Lykan de Fast Stars. */
+/* v3.54 — REVISIÓN DE GUÍAS 07/12/2026 (18 cambios, ventas de Mercari; detalle en README).
+   pl/ph = guía anterior (null = sin estimar), nl/nh = guía nueva. Es el registro
+   documentado de la tanda, no un precio inventado: Finanzas lo lista tal cual. */
+window.GUIDE_REVIEW_V353={date:"2026-12-07",changes:[
+ {id:"s2000-remix25",pl:null,ph:null,nl:9.99,nh:10},
+ {id:"evo7-remix25",pl:null,ph:null,nl:6.59,nh:7},
+ {id:"jetta-remix25",pl:null,ph:null,nl:7.99,nh:10},
+ {id:"silvia15-remix25",pl:null,ph:null,nl:4,nh:5.49},
+ {id:"integra-sedan-remix25",pl:null,ph:null,nl:7.61,nh:13},
+ {id:"impreza-dream26",pl:14.33,ph:14.33,nl:6,nh:7},
+ {id:"fleetline-dream26",pl:null,ph:null,nl:5.75,nh:6.75},
+ {id:"mustang-custom-dream26",pl:null,ph:null,nl:4.51,nh:7},
+ {id:"camaro69-dream26",pl:null,ph:null,nl:6.48,nh:12},
+ {id:"maxima-dream26",pl:14.89,ph:14.89,nl:6,nh:8},
+ {id:"celica-raceoff26",pl:11.99,ph:11.99,nl:7.25,nh:8.11},
+ {id:"rx7-raceoff26",pl:11.99,ph:11.99,nl:6,nh:9},
+ {id:"jetta-raceoff26",pl:12.99,ph:12.99,nl:8,nh:9.5},
+ {id:"s2000-raceoff26",pl:14.99,ph:14.99,nl:4.99,nh:12},
+ {id:"civic-eg-raceoff26",pl:14.99,ph:14.99,nl:8,nh:10},
+ {id:"eclipse-silver-anniv26",pl:8,ph:11,nl:5.5,nh:8.55},
+ {id:"rx7-silver-anniv26",pl:8,ph:11,nl:5.7,nh:7},
+ {id:"supra-silver-anniv26",pl:8,ph:11,nl:10.5,nh:12.35},
+]};
 window.SETS=[
 {id:"ff-n",name:"Fast & Furious 2026 · Mix 1",note:"",members:[{id:"eclipse-chase"},{id:"mercedes-500-sel"},{id:"mustang-boss302"},{id:"lykan-mix1"},{id:"fj-cruiser"}]},
 {id:"ff-p",name:"Fast & Furious 2026 · Mix 2",note:"",members:[{id:"rx7-chase"},{id:"chevy-c10"},{id:"honda-del-sol"},{id:"chevelle"},{id:"aventador"}]},
