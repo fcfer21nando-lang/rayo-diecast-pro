@@ -427,3 +427,14 @@ body.light .bento .bbig{background:linear-gradient(135deg,#ffe0d6,#fff)}
 .celebrate circle{fill:none;stroke:#b7e39a;stroke-width:5;stroke-dasharray:320;stroke-dashoffset:320;animation:draw .6s forwards}
 .celebrate path{fill:none;stroke:#b7e39a;stroke-width:8;stroke-linecap:round;stroke-dasharray:90;stroke-dashoffset:90;animation:draw .4s .45s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
+
+/* v3.65 comparar precios + etiquetas en formulario + vuelo visible */
+.comparetable{width:100%;border-collapse:collapse;font-size:11px}
+.comparetable th,.comparetable td{border:1px solid var(--line);padding:7px;text-align:left;vertical-align:top}
+.comparetable th{color:var(--muted);font-size:9px;letter-spacing:1px}
+.comparetable tr.cheapest td{background:rgba(183,227,154,.12)}
+.tagfield{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:8px}
+.tagfield legend{font-size:11px;font-weight:700;color:#bac3d0;padding:0 6px}
+.tagchecks{display:flex;gap:12px;flex-wrap:wrap}
+.flyclone{box-shadow:0 10px 30px rgba(0,0,0,.55);border:2px solid var(--gold);object-fit:cover;background:#171c24}
+.flyplus{position:fixed;z-index:201;color:#b7e39a;font:800 22px 'Barlow Condensed';pointer-events:none;text-shadow:0 2px 8px #000}

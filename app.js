@@ -69,18 +69,15 @@ function storeCompareHtml(c){
   let rows=[{store:"Mercari",rec:lp,main:true},{store:"eBay",rec:others["eBay"]||null},{store:"Whatnot",rec:others["Whatnot"]||null}];
   let withData=rows.filter(r=>r.rec&&r.rec.median!=null);
   let cheapest=withData.length>1?withData.reduce((a,b)=>b.rec.median<a.rec.median?b:a):null;
-  let bestSell=withData.length>1?withData.reduce((a,b)=>b.rec.median>a.rec.median?b:a):null;
   let body=rows.map(r=>{
-    if(!r.rec||r.rec.median==null)return `<div class="storecol"><b>${r.store}${r.main?" · principal":""}</b><p class="hint">Sin ventas</p></div>`;
-    let rec=r.rec,tags="";
-    if(cheapest&&cheapest.store===r.store)tags+=' <span class="tag">💲 Más barato para comprar</span>';
-    if(bestSell&&bestSell.store===r.store&&bestSell.store!==(cheapest&&cheapest.store))tags+=' <span class="tag">🏷️ Te pagarían más al vender</span>';
-    let fecha=rec.lastSale?("Última venta: "+fmtDate(rec.lastSale)+" · "):"";
-    let rev=rec.fetched?("Revisado: "+fmtDate(rec.fetched)):"";
-    return `<div class="storecol"><b>${r.store}${r.main?" · principal":""}</b>${tags}<p>${money(rec.median)} <small>mediana · ${rec.n} venta${rec.n===1?"":"s"} · ${money(rec.low)}–${money(rec.high)}</small></p><p class="hint">${fecha}${rev}${rec.source?(" · Fuente: "+esc(rec.source)):""}</p></div>`;
+    if(!r.rec||r.rec.median==null)return `<tr><td><b>${r.store}</b>${r.main?" · principal":""}</td><td colspan="4">Sin ventas</td></tr>`;
+    let rec=r.rec,isCheap=cheapest&&cheapest.store===r.store;
+    let fecha=rec.lastSale?fmtDate(rec.lastSale):(rec.fetched?("revisado "+fmtDate(rec.fetched)):"—");
+    let entregado=rec.delivered!=null?money(rec.delivered):"envío no registrado";
+    return `<tr${isCheap?' class="cheapest"':""}><td><b>${r.store}</b>${r.main?" · principal":""}${isCheap?' <span class="tag">💲 Más barato</span>':""}<br><small class="hint">${rec.source?esc(rec.source):""}</small></td><td>${money(rec.median)}</td><td>${rec.n} venta${rec.n===1?"":"s"}</td><td>${fecha}</td><td>${entregado}</td></tr>`;
   }).join("");
-  let note=withData.length>1?"Compara medianas de ventas reales completadas (precio del artículo, sin envío). Nunca precios de lista.":(withData.length===1?"Solo "+withData[0].store+" tiene ventas verificadas de este carro por ahora; las demás tiendas muestran Sin ventas en vez de inventar un precio.":"Ninguna tienda tiene ventas verificadas de este carro todavía.");
-  return `<div class="detailset" data-storecompare><h3>🏪 Comparar precios por tienda</h3><div class="storecompare">${body}</div><p class="hint">${note} El precio en vivo de Mercari sigue siendo el principal.</p></div>`;
+  let note=withData.length>1?"El más barato se marca por la mediana del artículo; el total entregado solo se muestra cuando el envío de esa venta está registrado. Nunca precios de lista.":(withData.length===1?"Solo "+withData[0].store+" tiene ventas verificadas de este auto por ahora; las demás tiendas muestran Sin ventas en vez de inventar un precio.":"Ninguna tienda tiene ventas verificadas de este auto todavía.");
+  return `<div class="detailset" data-storecompare><h3>🏪 COMPARAR PRECIOS</h3><table class="comparetable"><thead><tr><th>Tienda</th><th>Mediana</th><th>Ventas</th><th>Fecha</th><th>Total entregado</th></tr></thead><tbody>${body}</tbody></table><p class="hint">${note} Mercari en vivo sigue siendo el precio principal.</p></div>`;
 }
 function releaseSubscribed(rel){let st=(window.SETS||[]).find(x=>x.id===rel.setId);if(!st)return false;let ids=st.members.map(m=>m.id);return followedSets().includes(rel.setId)||ids.every(id=>(wishList||[]).some(w=>w.catalogId===id))}
 function renderReleases(){
@@ -109,7 +106,21 @@ async function subscribeRelease(relId){
 
 /* ===== v3.64 PAQUETE VISUAL ===== */
 const TAG_DEFS=window.TAG_DEFS={"regalo":"tag-regalo","para intercambio":"tag-intercambio","repetido":"tag-repetido","grail":"tag-grail"};
-function tagChipsHtml(c){return (c.tags||[]).map(t=>`<span class="tagchip ${TAG_DEFS[t]||""}">🏷️ ${esc(t)}</span>`).join("")}
+
+function readFormTags(){
+  let tags=[...document.querySelectorAll("[data-formtag]:checked")].map(x=>x.dataset.formtag);
+  let tagColors={};let custom=($("customTag")||{}).value?$("customTag").value.trim():"";
+  if(custom){if(!tags.includes(custom))tags.push(custom);tagColors[custom]=$("customTagColor").value}
+  return {tags,tagColors};
+}
+function fillFormTags(c){
+  let tags=(c&&c.tags)||[];
+  document.querySelectorAll("[data-formtag]").forEach(x=>x.checked=tags.includes(x.dataset.formtag));
+  let custom=tags.find(t=>!TAG_DEFS[t])||"";
+  if($("customTag"))$("customTag").value=custom;
+  if(custom&&c.tagColors&&c.tagColors[custom]&&$("customTagColor"))$("customTagColor").value=c.tagColors[custom];
+}
+function tagChipsHtml(c){return (c.tags||[]).map(t=>{let col=(c.tagColors||{})[t];return `<span class="tagchip ${TAG_DEFS[t]||""}"${col?` style="background:${esc(col)}"`:""}>🏷️ ${esc(t)}</span>`}).join("")}
 function applyTheme(t){document.body.classList.toggle("light",t==="light");try{localStorage.setItem("rdp_theme",t)}catch(e){}}
 try{applyTheme(localStorage.getItem("rdp_theme")==="light"?"light":"dark")}catch(e){}
 let garageLayout="grid";try{garageLayout=localStorage.getItem("rdp_garage_layout")||"grid"}catch(e){}
@@ -128,14 +139,32 @@ function renderBento(cs){
 }
 function flyToGarage(fromEl){
   try{
-    let img=fromEl&&fromEl.querySelector?fromEl.querySelector("img"):null;if(!img)return;
-    let r=img.getBoundingClientRect(),target=document.querySelector('#bottomNav [data-tab="garage"]')||$("count");
-    if(!target)return;let tr=target.getBoundingClientRect();
-    let cl=img.cloneNode();cl.className="flyclone";
+    let img=fromEl&&fromEl.querySelector?fromEl.querySelector("img"):null;
+    let target=document.querySelector('#bottomNav [data-tab="garage"]');
+    if(!target||target.offsetParent===null)target=document.querySelector('[data-tab="garage"]')||$("count");
+    if(!target)return;
+    let tr=target.getBoundingClientRect();
+    let r=img?img.getBoundingClientRect():{left:innerWidth/2-40,top:innerHeight/2-40,width:80,height:80};
+    if(!r.width)r={left:innerWidth/2-40,top:innerHeight/2-40,width:80,height:80};
+    let cl=document.createElement("img");
+    if(img&&img.src)cl.src=img.src;
+    cl.className="flyclone";cl.alt="";
     cl.style.left=r.left+"px";cl.style.top=r.top+"px";cl.style.width=r.width+"px";cl.style.height=r.height+"px";
     document.body.appendChild(cl);
-    requestAnimationFrame(()=>{cl.style.left=(tr.left+tr.width/2-18)+"px";cl.style.top=(tr.top-30)+"px";cl.style.width="36px";cl.style.height="36px";cl.style.opacity=".25";cl.style.transform="rotate(8deg)"});
-    setTimeout(()=>{cl.remove();let cnt=$("count");if(cnt){cnt.classList.remove("bump");void cnt.offsetWidth;cnt.classList.add("bump")}},580);
+    let dx=(tr.left+tr.width/2)-(r.left+r.width/2),dy=(tr.top+tr.height/2)-(r.top+r.height/2);
+    let anim=cl.animate([
+      {transform:"translate(0,0) scale(1) rotate(0deg)",opacity:1},
+      {transform:`translate(${dx*0.5}px,${dy*0.5-90}px) scale(.55) rotate(6deg)`,opacity:.95,offset:.55},
+      {transform:`translate(${dx}px,${dy}px) scale(.18) rotate(10deg)`,opacity:.25}
+    ],{duration:650,easing:"cubic-bezier(.3,.7,.3,1)"});
+    let done=()=>{cl.remove();
+      let plus=document.createElement("div");plus.className="flyplus";plus.textContent="+1";
+      plus.style.left=(tr.left+tr.width/2-10)+"px";plus.style.top=(tr.top-8)+"px";
+      document.body.appendChild(plus);
+      plus.animate([{transform:"translateY(0)",opacity:1},{transform:"translateY(-26px)",opacity:0}],{duration:700,easing:"ease-out"}).onfinish=()=>plus.remove();
+      let cnt=$("count");if(cnt){cnt.classList.remove("bump");void cnt.offsetWidth;cnt.classList.add("bump")}};
+    if(anim)anim.onfinish=done;else setTimeout(done,660);
+    setTimeout(()=>{if(cl.parentNode)done()},900);
   }catch(e){}
 }
 function celebrate(msg){
@@ -170,7 +199,7 @@ function wireVisual64(){
   let bt=$("bulkTagBtn");if(bt)bt.onclick=async()=>{let t=$("bulkTag").value;await bulkApply(async c=>{c.tags=Array.from(new Set([].concat(c.tags||[],t)));await put("cars",c)});toast("Etiqueta aplicada")};
   let bm=$("bulkMoveBtn");if(bm)bm.onclick=async()=>{let loc=prompt("¿A qué caja se mueven?");if(loc==null)return;await bulkApply(async c=>{c.location=loc;await put("cars",c)});toast("Movidos a "+loc)};
   let bd=$("bulkDelBtn");if(bd)bd.onclick=async()=>{if(!selectedCars.size)return;if(await confirmInApp("¿Borrar "+selectedCars.size+" carro(s) del garaje?")){await bulkApply(async c=>{await del("cars",c.id)});toast("Borrados")}};
-  document.addEventListener("click",e=>{let b=e.target.closest("[data-addset],[data-catadd],[data-quickadd]");if(b)flyToGarage(b.closest(".setmember,.catcard,.card")||b)},true);
+  document.addEventListener("click",e=>{let b=e.target.closest("[data-addset],[data-catadd],[data-quickadd],[data-gdadd]");if(b)flyToGarage(b.closest(".setmember,.catcard,.card")||b)},true);
 }
 function updateBulkBar(){let bar=$("bulkBar");if(!bar)return;bar.classList.toggle("hidden",!selectMode);let c=$("bulkCount");if(c)c.textContent=selectedCars.size+" seleccionado(s)"}
 function liveBlockHtml(c,days){let lp=livePriceOf(c);
@@ -300,7 +329,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.64";
+const APP_VERSION="3.65";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}
@@ -684,11 +713,11 @@ $("userPhoto").onchange=e=>readUserPhoto(e.target);
 function resetForm(){frontData=null;geminiData=null;comparables=[];selectedCatalog=null;manualMode=false;dupAck=false;estManual=false;estSourceCur="none";batchMode=false;batchSelected.clear();updateBatchUI();if($("estValue"))$("estValue").value="";if($("estSource"))$("estSource").textContent="Sin estimar — agrega comparables de ventas o escribe el valor.";let dw=$("dupWarn");if(dw){dw.innerHTML="";dw.classList.add("hidden")}renderSetPanel();$("catalogSearch").value="";if($("storeFilter"))$("storeFilter").value="";if($("huntFilter"))$("huntFilter").value="";setBudget(null);$("catalogSelected").textContent="";$("userPhoto").value="";$("geminiPhoto").value="";$("geminiOutput").textContent="";$("geminiOutput").classList.add("hidden");["userPreview","geminiPreview"].forEach(id=>{$(id).src="";$(id).classList.add("hidden")});refreshGeminiStatus();renderCatalog();renderComps();updateSave()}
 let carFormEditing=false,carCatalogExpanded=false;
 function applyCarFormMode(){let ed=carFormEditing,t=$("catalogPickToggle");if(t){t.classList.toggle("hidden",!ed);t.textContent=(ed&&carCatalogExpanded)?"▾ Ocultar catálogo":"Cambiar de carro del catálogo ▸"}let cs=$("catalogPickSection");if(cs)cs.classList.toggle("hidden",ed&&!carCatalogExpanded);let sr=$("carScanRow");if(sr)sr.classList.toggle("hidden",ed);let gs=$("geminiSection");if(gs)gs.classList.toggle("hidden",ed);let ps=$("ownPhotoSection");if(ps)ps.classList.toggle("hidden",ed)}
-function openCar(){carFormEditing=false;carCatalogExpanded=false;$("carForm").reset();$("carId").value="";$("price").value=0;$("ship").value=0;$("tax").value=0;$("modalTitle").textContent="Añadir vehículo";resetForm();if(!$("carModal").open)$("carModal").showModal();applyCarFormMode();setTimeout(()=>{try{$("catalogSearch").focus()}catch(e){}},100)}
-async function edit(id){let c=(await all("cars")).find(x=>x.id===id);if(!c)return;openCar();$("modalTitle").textContent="Editar vehículo";$("carId").value=c.id;$("name").value=c.name;$("series").value=c.series;$("condition").value=c.condition;$("price").value=c.price;$("ship").value=c.ship;$("tax").value=c.tax;$("casting").value=c.casting||"";$("variation").value=c.variation||"";$("notes").value=c.notes||"";$("location").value=c.location||"";frontData=c.frontPhoto||c.photo||null;if(frontData){$("userPreview").src=frontData;$("userPreview").classList.remove("hidden")}if(c.catalogId){selectedCatalog=c.catalogId;$("catalogSelected").textContent="Del catálogo: "+c.name}else{manualMode=true}comparables=c.comps||[];estManual=true;let _e=effectiveEst(c);estSourceCur=_e?(_e.source||"none"):"none";let _g=c.catalogId?guideEstFor(c.catalogId):null;$("estValue").value=_e?_e.value:"";$("estSource").innerHTML=_e?("Valor guardado: "+money(_e.value)+" · "+estSourceText(_e.source)+"."+(_e.source==="live"&&_g?(" Guía: "+money(_g.value)+" (referencia)."):"")+" Puedes cambiarlo."):"Sin estimar — agrega comparables de ventas o escribe el valor.";renderCatalog();renderSetPanel();renderDupWarn();renderComps();updateSave();carFormEditing=true;carCatalogExpanded=false;applyCarFormMode()}
+function openCar(){carFormEditing=false;carCatalogExpanded=false;$("carForm").reset();$("carId").value="";$("price").value=0;$("ship").value=0;$("tax").value=0;$("modalTitle").textContent="Añadir vehículo";resetForm();fillFormTags(null);if(!$("carModal").open)$("carModal").showModal();applyCarFormMode();setTimeout(()=>{try{$("catalogSearch").focus()}catch(e){}},100)}
+async function edit(id){let c=(await all("cars")).find(x=>x.id===id);if(!c)return;openCar();$("modalTitle").textContent="Editar vehículo";$("carId").value=c.id;$("name").value=c.name;$("series").value=c.series;$("condition").value=c.condition;$("price").value=c.price;$("ship").value=c.ship;$("tax").value=c.tax;$("casting").value=c.casting||"";$("variation").value=c.variation||"";$("notes").value=c.notes||"";$("location").value=c.location||"";fillFormTags(c);frontData=c.frontPhoto||c.photo||null;if(frontData){$("userPreview").src=frontData;$("userPreview").classList.remove("hidden")}if(c.catalogId){selectedCatalog=c.catalogId;$("catalogSelected").textContent="Del catálogo: "+c.name}else{manualMode=true}comparables=c.comps||[];estManual=true;let _e=effectiveEst(c);estSourceCur=_e?(_e.source||"none"):"none";let _g=c.catalogId?guideEstFor(c.catalogId):null;$("estValue").value=_e?_e.value:"";$("estSource").innerHTML=_e?("Valor guardado: "+money(_e.value)+" · "+estSourceText(_e.source)+"."+(_e.source==="live"&&_g?(" Guía: "+money(_g.value)+" (referencia)."):"")+" Puedes cambiarlo."):"Sin estimar — agrega comparables de ventas o escribe el valor.";renderCatalog();renderSetPanel();renderDupWarn();renderComps();updateSave();carFormEditing=true;carCatalogExpanded=false;applyCarFormMode()}
 function renderComps(){let selectedCondition=$("condition").value;let sold=comparables.filter(x=>x.type==="sold"&&+x.price>0&&x.condition===selectedCondition),asks=comparables.filter(x=>x.type==="asking"&&+x.price>0&&x.condition===selectedCondition);$("compList").innerHTML=comparables.map((c,i)=>`<div class="compitem"><span>${c.type==="sold"?"Venta verificada":"Anuncio"} · ${money(c.price)} · ${esc(c.condition)} ${c.url?`· <a href="${esc(c.url)}" target="_blank" rel="noopener">Fuente</a>`:"· Sin URL"}</span><button type="button" class="small danger" data-compdel="${i}">Quitar</button></div>`).join("");$("marketRange").innerHTML=sold.length?`Rango para condición «${selectedCondition}», basado en ${sold.length} venta(s) completada(s): ${money(Math.min(...sold.map(x=>+x.price)))}–${money(Math.max(...sold.map(x=>+x.price)))}. Los anuncios (${asks.length}) se muestran solo como evidencia secundaria. Confirma que cada fuente sea una venta realmente completada y comparable en condición.`:asks.length?`No hay ventas completadas para la condición «${selectedCondition}». ${asks.length} anuncio(s) activo(s) de esa condición agregado(s), que NO se usan para calcular un valor de venta.`:"Aún no hay ventas verificadas agregadas. No se mostrará un precio estimado inventado.";document.querySelectorAll("[data-compdel]").forEach(b=>b.onclick=()=>{comparables.splice(+b.dataset.compdel,1);renderComps();applyEstSuggestion()})}
 $("addComp").onclick=()=>{let p=+$("compPrice").value;if(!p||p<=0){toast("Introduce un precio válido");return}let url=$("compUrl").value.trim();if(url&&!/^https?:\/\//i.test(url)){toast("La URL debe comenzar con http:// o https://");return}comparables.push({type:$("compType").value,price:p,condition:$("compCondition").value,date:$("compDate").value,url});$("compPrice").value="";$("compUrl").value="";renderComps();applyEstSuggestion()};
-$("carForm").onsubmit=async e=>{e.preventDefault();if(!selectedCatalog&&!manualMode&&!$("carId").value){toast("Primero toca un carro del catálogo o elige agregar manual");updateSave();return}let id=$("carId").value||uid(),old=(await all("cars")).find(c=>c.id===id),cat=selectedCatalog?(window.CATALOG||[]).find(x=>x.id===selectedCatalog):null;let _carObj={...old,id,name:$("name").value.trim(),series:$("series").value,condition:$("condition").value,casting:$("casting").value.trim(),variation:$("variation").value.trim(),price:+$("price").value||0,ship:+$("ship").value||0,tax:+$("tax").value||0,notes:$("notes").value.trim(),location:$("location").value.trim(),addedAt:old?.addedAt||Date.now(),catalogId:selectedCatalog,catalogPhoto:cat?cat.photo:(old?.catalogPhoto||null),frontPhoto:frontData??old?.frontPhoto??null,photo:frontData??old?.photo??null,comps:comparables,estValue:$("estValue").value===""?null:+$("estValue").value||null,estSource:$("estValue").value===""?"none":estSourceCur,guideValue:cat?(guideEstFor(cat.id)||{}).value??(old?.guideValue??null):(old?.guideValue??null),liveValue:cat?(livePriceOf(cat)||{}).median??(old?.liveValue??null):(old?.liveValue??null)};try{await put("cars",_carObj)}catch(e){toast("No se pudo guardar — inténtalo de nuevo");return}let _ok=(await all("cars")).some(x=>x.id===_carObj.id);if(!_ok){toast("No se pudo guardar — inténtalo de nuevo");return}let wid=e.target.dataset.wish,_w=null;if(wid){_w=(await all("wishes")).find(x=>x.id===wid);await del("wishes",wid);if(_w)removeWishAlerts(_w);e.target.dataset.wish=""}$("carModal").close();try{await refresh()}catch(e){console.warn("carForm: refresh falló tras guardar",e)}if(_w)removeWishAlerts(_w);updateAlertBell();toast("Vehículo guardado")};
+$("carForm").onsubmit=async e=>{e.preventDefault();if(!selectedCatalog&&!manualMode&&!$("carId").value){toast("Primero toca un carro del catálogo o elige agregar manual");updateSave();return}let id=$("carId").value||uid(),old=(await all("cars")).find(c=>c.id===id),cat=selectedCatalog?(window.CATALOG||[]).find(x=>x.id===selectedCatalog):null;let _carObj={...old,id,name:$("name").value.trim(),series:$("series").value,condition:$("condition").value,casting:$("casting").value.trim(),variation:$("variation").value.trim(),price:+$("price").value||0,ship:+$("ship").value||0,tax:+$("tax").value||0,notes:$("notes").value.trim(),location:$("location").value.trim(),tags:readFormTags().tags,tagColors:readFormTags().tagColors,addedAt:old?.addedAt||Date.now(),catalogId:selectedCatalog,catalogPhoto:cat?cat.photo:(old?.catalogPhoto||null),frontPhoto:frontData??old?.frontPhoto??null,photo:frontData??old?.photo??null,comps:comparables,estValue:$("estValue").value===""?null:+$("estValue").value||null,estSource:$("estValue").value===""?"none":estSourceCur,guideValue:cat?(guideEstFor(cat.id)||{}).value??(old?.guideValue??null):(old?.guideValue??null),liveValue:cat?(livePriceOf(cat)||{}).median??(old?.liveValue??null):(old?.liveValue??null)};try{await put("cars",_carObj)}catch(e){toast("No se pudo guardar — inténtalo de nuevo");return}let _ok=(await all("cars")).some(x=>x.id===_carObj.id);if(!_ok){toast("No se pudo guardar — inténtalo de nuevo");return}let wid=e.target.dataset.wish,_w=null;if(wid){_w=(await all("wishes")).find(x=>x.id===wid);await del("wishes",wid);if(_w)removeWishAlerts(_w);e.target.dataset.wish=""}$("carModal").close();try{await refresh()}catch(e){console.warn("carForm: refresh falló tras guardar",e)}if(_w)removeWishAlerts(_w);updateAlertBell();toast("Vehículo guardado")};
 function closeCar(){$("carModal").close();$("carForm").dataset.wish=""}$("add").onclick=$("addTop").onclick=openCar;$("closeCar").onclick=$("cancelCar").onclick=closeCar;$("catalogPickToggle").onclick=()=>{carCatalogExpanded=!carCatalogExpanded;applyCarFormMode()};
 
 function renderWishCatalog(){let q=($("wishCatalogSearch").value||"").toLowerCase().trim(),list=visibleCatalog().filter(c=>!q||[c.name,c.series,c.casting,c.variation,(c.set||"")].join(" ").toLowerCase().includes(q));let _wtotal=list.length,_wpage=list.slice(0,wishCatalogShown);$("wishCatalogGrid").innerHTML=_wpage.map(c=>`<button type="button" class="catcard${selectedWishCatalog===c.id?" selected":""}" data-wcat="${c.id}">${c.photo?`<img src="${c.photo}" alt="${esc(c.name)}" loading="lazy">`:'<span class="placeholder">HW</span>'}${selectedWishCatalog===c.id?'<span class="batchcheck">✓ SELECCIONADO</span>':""}<b>${esc(c.name)}</b><small>${esc(c.series)} · ${esc(c.variation)}</small>${c.chase?'<span class="tag">CHASE</span>':""}${huntBadge(c)}${storeBadge(c)}${packBadge(c)}</button>`).join("")+(_wtotal>wishCatalogShown?`<button type="button" class="small" data-wishmore style="grid-column:1/-1">Cargar más (${_wtotal-wishCatalogShown} restantes)</button>`:"")||'<p class="hint">No hay carros con ese nombre en el catálogo. Escribe el nombre a mano abajo.</p>';$("wishCatalogCount").textContent=list.length?`${list.length} carro(s) en el catálogo — toca la foto del tuyo`:"";document.querySelectorAll("[data-wcat]").forEach(b=>b.onclick=()=>pickWishCatalog(b.dataset.wcat));let _wm=document.querySelector("[data-wishmore]");if(_wm)_wm.onclick=()=>{wishCatalogShown+=20;renderWishCatalog()};}

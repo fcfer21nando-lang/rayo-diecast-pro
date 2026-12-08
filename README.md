@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.65 (comparar precios, etiquetas en formulario, vuelo al garaje)
+
+Correcciones sobre la v3.64, sin tocar calendario, oscuro, bento, vistas ni cuadrícula/lista.
+
+- **🏪 COMPARAR PRECIOS dentro de la app.** En la ficha de cada auto, tabla lado a lado sin abrir otra pestaña: Mercari en vivo (principal, mediana, ventas, fecha) contra eBay y Whatnot, con el más barato marcado y el total entregado cuando el envío de la venta está registrado. Solo ventas reales verificadas con fecha y fuente; sin ventas = “Sin ventas”. Ejemplo verificado: 1994 Toyota Supra Chase (JHW78) — Mercari $43.75 (6 ventas, última 04/12/2026) junto a eBay $45.49 (1 venta completada el 14/11/2026, $52.98 entregado con envío); Mercari marcado más barato.
+- **🏷️ Etiquetas con color en agregar/editar.** Campo en el formulario: regalo, para intercambio, repetido, grail y etiqueta propia con color a elegir (ej. roja “Para vender”). Un auto puede tener varias; se ven en su tarjeta y buscar por etiqueta trae todos los que la tienen.
+- **✈️ El carro vuela al garaje.** Al pulsar el + la foto hace un arco visible hasta el ícono del garaje, sale el +1 y el contador rebota, además del aviso “✓ Agregado al garaje” con Deshacer/Editar. El agregado sigue instantáneo.
+- **Conteos sin cambio:** 340 entradas, 321 tarjetas, 58 sets, 249 con guía. FOTOS.txt: 322.
+- **Versión:** V3.65, caché `rayo-diecast-v3.65`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.64 (paquete visual, Parte 2)
 
 Construida sobre la v3.63.

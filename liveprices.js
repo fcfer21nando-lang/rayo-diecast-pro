@@ -119,4 +119,8 @@ window.LIVE_PRICES = {
    Formato: window.STORE_SALES = { "<carId>": { "eBay": {median,low,high,n,fetched,source,lastSale}, "Whatnot": {...} } }
    Solo ventas reales completadas y verificadas, con fecha y fuente. Nunca precios
    de lista. Sin registro = la ficha muestra "Sin ventas" para esa tienda. */
-window.STORE_SALES = window.STORE_SALES || {};
+window.STORE_SALES = {
+  /* Venta real completada en eBay, verificada 08/12/2026: Supra Chase JHW78
+     vendido el 14/11/2026 en $45.49 + $7.49 de envío = $52.98 entregado. */
+  "supra-chase": { "eBay": { median: 45.49, low: 45.49, high: 45.49, n: 1, delivered: 52.98, fetched: "2026-12-08", source: "eBay, venta completada", lastSale: "2026-11-14" } }
+};
