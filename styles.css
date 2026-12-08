@@ -355,3 +355,10 @@ dialog .actions.modalfoot{position:sticky;bottom:-22px;z-index:5;background:#111
 #cars .bottom{flex-wrap:wrap;gap:8px}
 
 /* v3.52: el recorte panorámico de las tarjetas (95px) centra el auto del blíster (82% vertical), no el logo FAST & FURIOUS del centro de la tarjeta. */
+
+/* v3.59: botón + grande para agregar rápido + aviso con Deshacer/Editar */
+.catcard,.setmember{position:relative}
+.quickadd{position:absolute;top:8px;right:8px;z-index:3;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-size:26px;font-weight:800;line-height:1;border:2px solid rgba(255,255,255,.85);display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.5);padding:0}
+.quickadd:active{transform:scale(.92)}
+#toast.hasactions{pointer-events:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center}
+#toast.hasactions .small{background:#27303c;color:#dce2eb}

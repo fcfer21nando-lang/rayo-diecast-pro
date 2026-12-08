@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.59 (agregar rápido + editar sin bajar)
+
+Construida sobre la v3.58: ningún carro, foto, set, id, guía ni precio cambió. Dos cambios para la tienda: agregar en un toque y editar sin bajar.
+
+- **Botón + grande en cada tarjeta.** Catálogo, Cacería y Sets: un + rojo grande arriba a la derecha de cada tarjeta agrega el carro al garaje al instante, sin abrir la ficha ni el formulario. Se guarda igual que el agregado rápido de siempre: precio $0 y condición "Nuevo / sellado"; el precio, la condición y la foto se llenan después desde Editar. Las tarjetas del catálogo pasaron de `<button>` a `<div role="button">` (con teclado: Enter/Espacio abre la ficha) porque un botón dentro de otro botón no funciona.
+- **Aviso con Deshacer y Editar.** Al agregar rápido sale "✓ Agregado al garaje" con dos botones: **Deshacer** (borra el carro que se acaba de agregar, por si se tocó por error) y **Editar** (abre el formulario con los datos del carro). El aviso dura 8 segundos.
+- **El botón de la ficha queda fijo.** En la ficha del carro, "＋ Agregar al garaje" ya no se pierde abajo: el pie de la ficha es fijo (la misma clase `modalfoot` que ya usaba el formulario), así que se ve sin bajar. Lo mismo en la ficha del garaje, para que Editar no se esconda.
+- **Al editar, los datos primero.** Antes el formulario empezaba por la búsqueda del catálogo, Gemini y la foto, y había que bajar para llegar al precio y la condición. Al editar un carro del garaje esas tres secciones quedan ocultas y solo sale un renglón "Cambiar de carro del catálogo ▸" que abre la búsqueda solo si se toca. Los datos (nombre, precio pagado, condición, valor estimado, envío, impuestos, notas, ubicación) salen arriba de inmediato. Al agregar un carro nuevo el formulario sigue igual que siempre, con la búsqueda completa.
+- **Versión:** encabezado/pie V3.59, caché del service worker `rayo-diecast-v3.59`, respaldo JSON versión 3.59. Pruebas automáticas: 905/905 en el código (incluye la sección v3.59: agregar rápido desde Cacería y catálogo, aviso con Deshacer/Editar, ficha fija y editar con datos primero). Mismo IndexedDB `rayo-diecast-v1`, mismo formato del link de colección.
+
 # Rayo Diecast Pro — v3.58 (correcciones de la revisión del otro Muse + el cron ya en el repo)
 
 Construida sobre la v3.57: ningún carro, foto, set, id, guía ni precio cambió. Son 10 correcciones que el otro Muse encontró revisando el repo y que Rayo verificó una por una contra el código real, más el servidor ya incluido en el repo.
