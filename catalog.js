@@ -1,4 +1,5 @@
-/* RAYO DIECAST PRO v3.59 — Catálogo de 293 carros, 49 sets, 247 con guía de valor estimado.
+/* RAYO DIECAST PRO v3.60 — Catálogo de 295 entradas (281 tarjetas: los carros de pack cerrado
+   se juntan en una sola tarjeta por pack), 49 sets, 249 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
    los 30 mainline 2026 y en el Super Treasure Hunt 2020 (sesto-2020-sth).
@@ -7,6 +8,10 @@
    carros (caja/blíster de 5 o 10); su foto es la del pack y lleva la insignia
    "SOLO EN PACK". Campo pack: nombre del pack para la nota del detalle.
    Campo singleId: id de la versión suelta equivalente (solo en el 10-pack).
+   Campo packCard: true = la tarjeta del pack completo (caja cerrada); sus
+   packMembers son los carros de adentro y no salen como tarjetas sueltas
+   (solo en el detalle del pack). Tener el pack cuenta como tener sus carros.
+   Campo photos: fotos de la tarjeta del pack (cerrada y abierta), con puntitos.
    Campo identicalTo: id de otro carro del catálogo con decoración idéntica
    verificada en la Wiki (re-lanzamiento Premium); se muestra como nota
    "Idéntico a: <nombre>". No es un duplicado: son lanzamientos distintos.
@@ -46,6 +51,7 @@ window.CATALOG=[
 {id:"integra",name:"Acura Integra GSR",series:"Silver Series",casting:"Silver Series 10-pack",variation:"Fast & Furious 10-pack 2025 · Rojo · = JBY40",chase:false,packOnly:true,pack:"10-pack 2025 (JCT92)",singleId:"integra96-course25",guideLow:4,guideHigh:6,photo:"assets/catalog/pack-jct92-10pack.jpg",set:"silver-10",inStores:true},
 {id:"datsun240z",name:"Datsun 240Z Custom",series:"Silver Series",casting:"Silver Series 10-pack",variation:"Fast & Furious 10-pack 2025 · Amarillo · = JBY41",chase:false,packOnly:true,pack:"10-pack 2025 (JCT92)",singleId:"datsun240z-course25",guideLow:4,guideHigh:6,photo:"assets/catalog/pack-jct92-10pack.jpg",set:"silver-10",inStores:true},
 {id:"nova66",name:"1966 Chevrolet Nova",series:"Silver Series",casting:"Silver Series 10-pack",variation:"Fast & Furious 10-pack 2025 · Champán metalflake · = JBY42",chase:false,packOnly:true,pack:"10-pack 2025 (JCT92)",singleId:"nova66-course25",guideLow:4,guideHigh:6,photo:"assets/catalog/pack-jct92-10pack.jpg",set:"silver-10",inStores:true},
+{id:"pack-jct92-10pack",name:"Fast & Furious 10-pack 2025",series:"Silver Series",casting:"JCT92",variation:"10-pack 2025 · caja cerrada · 10 carros",chase:false,packCard:true,packMembers:["supra-silver","eclipse-silver","escort","s2000","db9","fairlane","camaro73","integra","datsun240z","nova66"],guideLow:40,guideHigh:49,photo:"assets/catalog/pack-jct92-10pack.jpg",photos:["assets/catalog/pack-jct92-10pack.jpg","assets/catalog/pack-jct92-10pack-open.jpg"],set:"silver-10",inStores:true},
 {id:"eclipse-faststars",name:"1995 Mitsubishi Eclipse",series:"Premium",casting:"GBW75 · Fast Stars",variation:"Fast Stars 1/5 · Verde · No es el Chase 2026",chase:false,guideLow:30,guideHigh:36,photo:"assets/catalog/eclipse-faststars.jpg",set:"fast-stars",inStores:false},
 {id:"mustang92",name:"1992 Ford Mustang",series:"Premium",casting:"Fast Stars",variation:"Fast Stars 2/5 · Azul verdoso",chase:false,guideLow:8,guideHigh:15,photo:"assets/catalog/mustang92.jpg",set:"fast-stars",inStores:false},
 {id:"charger-faststars",name:"Dodge Charger",series:"Premium",casting:"Fast Stars",variation:"Fast Stars 4/5 · Negro",chase:false,guideLow:8,guideHigh:12,photo:"assets/catalog/charger-faststars.jpg",set:"fast-stars",inStores:false},
@@ -55,6 +61,7 @@ window.CATALOG=[
 {id:"maxima",name:"1999 Nissan Maxima",series:"Premium",casting:"HKF08",variation:"Fast & Furious 5-pack · Azul",chase:false,packOnly:true,pack:"Premium Bundle 3 (HKF08, 2023)",guideLow:15,guideHigh:18,photo:"assets/catalog/pack-hkf08-bundle.jpg",set:"hkf08",inStores:false},
 {id:"skyline-bcnr33",name:"Nissan Skyline GT-R (BCNR33)",series:"Premium",casting:"HKF08",variation:"Fast & Furious 5-pack · Amarillo",chase:false,packOnly:true,pack:"Premium Bundle 3 (HKF08, 2023)",guideLow:33,guideHigh:38,photo:"assets/catalog/pack-hkf08-bundle.jpg",set:"hkf08",inStores:false},
 {id:"silvia-s14",name:"Nissan 240SX / Silvia (S14)",series:"Premium",casting:"HKF08",variation:"Fast & Furious 5-pack · Vino",chase:false,packOnly:true,pack:"Premium Bundle 3 (HKF08, 2023)",guideLow:12,guideHigh:14,photo:"assets/catalog/pack-hkf08-bundle.jpg",set:"hkf08",inStores:false},
+{id:"pack-hkf08-bundle",name:"Fast & Furious Premium Bundle 3",series:"Premium",casting:"HKF08",variation:"Premium Bundle 3 (2023) · caja cerrada · 5 carros",chase:false,packCard:true,packMembers:["lightning","jetta","maxima","skyline-bcnr33","silvia-s14"],guideLow:75,guideHigh:75,photo:"assets/catalog/pack-hkf08-bundle.jpg",set:"hkf08",inStores:false},
 {id:"fj-cruiser",name:"Toyota FJ Cruiser",series:"Premium",casting:"HRT99 · JHW69 · HNW46",variation:"Regular 5/5 · Negro mate · Fast & Furious",chase:false,guideLow:5,guideHigh:10,photo:"assets/catalog/fj-cruiser.jpg",set:"ff-h",inStores:true},
 {id:"caprice87",name:"1987 Chevrolet Caprice",series:"Premium",casting:"HRT98 · HNW46",variation:"Regular 3/5 · Gris · Fast & Furious",chase:false,guideLow:6,guideHigh:10,photo:"assets/catalog/caprice87.jpg",set:"ff-h",inStores:false},
 {id:"bentley-gt3",name:"2018 Bentley Continental GT3",series:"Premium",casting:"HVR63 · HNW46",variation:"Regular 4/5 · Blanco y rojo · Fast & Furious",chase:false,guideLow:5,guideHigh:9,photo:"assets/catalog/bentley-gt3.jpg",set:"ff-h",inStores:false},

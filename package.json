@@ -1,1 +1,1 @@
-{"dependencies":{"firebase-admin":"^12.7.0"},"description":"Rayo Diecast Pro: cron cada 2 días que revisa precios en vivo de Mercari (API.SH) y manda avisos FCM. Sin Cloud Functions.","name":"rayo-diecast-pro","private":true,"version":"3.59.0"}
+{"dependencies":{"firebase-admin":"^12.7.0"},"description":"Rayo Diecast Pro: cron cada 2 días que revisa precios en vivo de Mercari (API.SH) y manda avisos FCM. Sin Cloud Functions.","name":"rayo-diecast-pro","private":true,"version":"3.60.0"}

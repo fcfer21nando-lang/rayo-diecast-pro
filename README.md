@@ -1,3 +1,15 @@
+# Rayo Diecast Pro — v3.60 (el 10-pack como una sola tarjeta, con dos fotos)
+
+Construida sobre la v3.59. Los carros que solo vienen en pack cerrado ya no salen como tarjetas sueltas repetidas con la misma foto de la caja: se juntan en una sola tarjeta por pack.
+
+- **Una tarjeta por pack.** En el catálogo, Cacería, Sets, el formulario de agregar, deseos, cambio, colecciones y valor similar, los 10 carros del Fast & Furious 10-pack 2025 (JCT92) ya no salen como 10 tarjetas: sale una sola tarjeta "Fast & Furious 10-pack 2025" con insignia 📦 PACK DE 10. Lo mismo con el Premium Bundle 3 (HKF08, 2023): una tarjeta 📦 PACK DE 5 (el Lightning sigue con su tarjeta suelta porque también se vende solo). Los packs de 5 no cambiaron: sus carros se siguen viendo desde el empaque y conservan sus tarjetas.
+- **Dos fotos en la tarjeta del 10-pack.** La caja cerrada (Supra naranja al frente) y la caja abierta con los 10 carros en la charola. La foto de la caja abierta es una foto real del producto JCT92 (verificada: los 10 carros y la lista de modelos de la caja coinciden). Se cambia de foto tocándola o deslizando, con dos puntitos abajo que indican cuál se está viendo; tocar un puntito salta a esa foto. También en la ficha del pack. La foto nueva vive en `assets/catalog/pack-jct92-10pack-open.jpg` y FOTOS.txt la lista (282 fotos).
+- **Los carros van adentro.** Al abrir la ficha del pack sale la lista de sus carros (nombre, código y guía de cada uno). Las versiones sueltas de esos carros (las que sí se venden solas, con su código JBY) se quedan como tarjetas aparte, porque son otro producto.
+- **Agregar el pack completo de un toque.** El botón + de la tarjeta del pack agrega el pack entero al garaje como un solo ítem. En Sets, tener el pack cuenta como tener sus 10 carros: el set marca 10 de 10 y "Te faltan" nombra el pack una sola vez, no los 10 carros.
+- **Precios de los packs, con ventas reales.** Guía del 10-pack: $40–$49 (ventas reales encontradas: Mercari $40 y $40, eBay $48.99). Guía del Premium Bundle 3: $75 (3 vendidos a $74.99 en eBay). El cron de precios también revisa los dos packs (índice del cron: 295 entradas).
+- **Conteos.** El catálogo pasa de 293 a 295 entradas (2 tarjetas de pack nuevas) y se ven 281 tarjetas (14 carros de pack cerrado ya no salen sueltos). Con guía: 249 de 295.
+- **Versión:** encabezado/pie V3.60, caché del service worker `rayo-diecast-v3.60`, respaldo JSON versión 3.60. Pruebas automáticas: 919/919 en el código (incluye la sección v3.60: buscar "10-pack 2025" da una sola tarjeta, las dos fotos con puntitos, agregar el pack desde Cacería y Sets marca 10 de 10) y 17/17 de recarga en la copia del ZIP. Mismo IndexedDB `rayo-diecast-v1`, mismo formato del link de colección.
+
 # Rayo Diecast Pro — v3.59 (agregar rápido + editar sin bajar)
 
 Construida sobre la v3.58: ningún carro, foto, set, id, guía ni precio cambió. Dos cambios para la tienda: agregar en un toque y editar sin bajar.

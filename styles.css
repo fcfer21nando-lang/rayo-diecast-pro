@@ -362,3 +362,13 @@ dialog .actions.modalfoot{position:sticky;bottom:-22px;z-index:5;background:#111
 .quickadd:active{transform:scale(.92)}
 #toast.hasactions{pointer-events:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center}
 #toast.hasactions .small{background:#27303c;color:#dce2eb}
+
+.packphotos{position:relative}
+.packphotos img{width:100%;height:95px;object-fit:contain;object-position:center;border-radius:6px;background:#171c24}
+.packdots{position:absolute;bottom:5px;left:50%;transform:translateX(-50%);display:flex;gap:5px}
+.packdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45);border:1px solid rgba(0,0,0,.35)}
+.packdots i.on{background:#fff}
+.packphotos.detailpack img{height:auto;max-height:340px}
+.packmembers{display:grid;gap:6px;margin:6px 0 10px}
+.packmember{display:flex;flex-direction:column;gap:1px;background:#171c24;border:1px solid #2a3342;border-radius:8px;padding:7px 10px}
+.packmember small{color:#9aa7ba}
