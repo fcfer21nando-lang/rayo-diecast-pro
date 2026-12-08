@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.63 (calendario de lanzamientos + comparar precios por tienda)
+
+Construida sobre la v3.62. Parte 1 pedida por Fernando: saber qué viene antes de ir a la tienda y comparar precios entre tiendas sin inventar datos.
+
+- **📅 Próximos lanzamientos.** Nueva sección (pestaña Lanzamientos y menú Más) con el calendario de lo que va a salir: Premium 2027 Mix 1 (S), Mix 2 (T), Fast Life 2027 Silver (JVJ09) y Nitro Grid (Mix R), cada uno con sus 5 carros con foto y código, dónde se va a vender y su botón **🔔 Avísame**. Al tocarlo se crean los deseos con alerta de los carros del set y el set queda seguido: aviso en la campana el día que salga (si hay fecha confirmada), cuando aparezcan en tienda y cuando estén en tu precio.
+- **Fechas honestas.** Ningún lanzamiento tiene fecha oficial confirmada todavía, así que todos muestran **Fecha por confirmar**. Donde una tienda reportó una ventana estimada (preventa), se muestra etiquetada como ventana reportada, no como fecha oficial. Nunca se inventa una fecha.
+- **🏪 Comparar precios por tienda.** En la ficha de cada carro, junto al precio en vivo, sale la comparación lado a lado: Mercari (principal), eBay y Whatnot, con mediana, número de ventas, rango, fecha y fuente. Solo ventas reales verificadas, nunca precios de lista. Si una tienda no tiene ventas verificadas de ese carro, muestra **Sin ventas**. Cuando dos o más tiendas tienen ventas, marca **💲 Más barato para comprar** y **🏷️ Te pagarían más al vender**. Hoy solo Mercari tiene ventas verificadas cargadas; eBay y Whatnot quedan listos para cuando haya ventas verificadas que cargar.
+- **Conteos.** Sin cambios: 340 entradas, 321 tarjetas visibles, 58 sets, 249 con guía (91 sin estimar). Índice del cron: 340. FOTOS.txt: 322.
+- **Versión:** encabezado/pie V3.63, caché del service worker `rayo-diecast-v3.63`, respaldo JSON versión 3.63. Mismo IndexedDB `rayo-diecast-v1`.
+
 # Rayo Diecast Pro — v3.62 (8 sets de Fast & Furious que faltaban)
 
 Construida sobre la v3.61. Fernando pidió agregar los 8 sets de Fast & Furious que no estaban en la app, cada carro con su código Toy y su foto individual de blíster real, buscable por código en catálogo, Cacería y Sets, sin inventar precios: sin ventas verificadas, quedan sin estimar.

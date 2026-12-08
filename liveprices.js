@@ -114,3 +114,9 @@ window.LIVE_PRICES = {
 "trackhawk-23a":{"median":11.4,"low":3,"high":16,"n":25,"prices":[3,16,7,15],"fetched":"2026-11-25","source":"Mercari","lastSale":null,"history":[{"d":"2026-11-25","m":11.4}]},
 "veyron-course25":{"median":2.69,"low":2.69,"high":2.69,"n":1,"prices":[2.69],"fetched":"2026-12-04","source":"Mercari","lastSale":null,"history":[{"d":"2026-12-04","m":2.69}]}
 };
+
+/* v3.63: ventas verificadas por tienda para comparar en la ficha.
+   Formato: window.STORE_SALES = { "<carId>": { "eBay": {median,low,high,n,fetched,source,lastSale}, "Whatnot": {...} } }
+   Solo ventas reales completadas y verificadas, con fecha y fuente. Nunca precios
+   de lista. Sin registro = la ficha muestra "Sin ventas" para esa tienda. */
+window.STORE_SALES = window.STORE_SALES || {};

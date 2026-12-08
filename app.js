@@ -10,7 +10,7 @@ function showQuickAddToast(name,id){let t=$("toast");clearTimeout(timer);if(quic
 function quickAddBtnHtml(c){return `<button type="button" class="quickadd" data-quickadd="${c.id}" title="Agregar al garaje">＋</button>`}
 function openDB(){return new Promise((ok,no)=>{let r=indexedDB.open(DB,1);r.onupgradeneeded=()=>{let d=r.result;d.createObjectStore("cars",{keyPath:"id"});d.createObjectStore("wishes",{keyPath:"id"})};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
 function all(s){return new Promise((ok,no)=>{let r=db.transaction(s).objectStore(s).getAll();r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}function put(s,v){return new Promise((ok,no)=>{let r=db.transaction(s,"readwrite").objectStore(s).put(v);r.onsuccess=()=>{try{if(window.RDP_SYNC&&!RDP_SYNC.applying)RDP_SYNC.onLocalPut(s,v)}catch(e){}ok()};r.onerror=()=>no(r.error)})}function del(s,id){return new Promise(ok=>{let r=db.transaction(s,"readwrite").objectStore(s).delete(id);r.onsuccess=()=>{try{if(window.RDP_SYNC&&!RDP_SYNC.applying)RDP_SYNC.onLocalDelete(s,id)}catch(e){}ok()}})}
-async function refresh(){let cs=await all("cars"),ws=await all("wishes"),sum=cs.reduce((a,c)=>a+(+c.price||0)+(+c.ship||0)+(+c.tax||0),0);$("count").textContent=cs.length;$("spent").innerHTML=money(sum);$("wcount").textContent=ws.length;$("total").innerHTML=money(sum);$("average").innerHTML=money(cs.length?sum/cs.length:0);$("shipping").innerHTML=money(cs.reduce((a,c)=>a+(+c.ship||0),0));try{await backfillEstValues(cs)}catch(e){console.warn("refresh: backfillEstValues falló",e)}let estCars=cs.filter(c=>effectiveEst(c)!=null),estSum=estCars.reduce((a,c)=>a+effectiveEst(c).value,0),gain=estSum-sum;let et=$("estTotal"),ec=$("estCountText"),eg=$("estGain");if(et)et.innerHTML=money(estSum);if(ec)ec.textContent=estCars.length?estCars.length+" de "+cs.length+" carro(s) con valor estimado.":"Sin carros con valor estimado.";if(eg){eg.innerHTML=(gain>=0?"+":"−")+money(Math.abs(gain));eg.style.color=gain>=0?"#b7e39a":"#ff9299"}try{localStorage.setItem("rdp_garage_count",String(cs.length))}catch(e){}let _sb=$("shareBtn"),_sh=$("shareHint");if(_sb){_sb.disabled=!cs.length;_sb.classList.toggle("disabled",!cs.length)}if(_sh){_sh.textContent=cs.length?"":"Agrega carros a tu garaje para poder compartir tu colección.";_sh.classList.toggle("hidden",!!cs.length)}garageCars=cs;wishList=ws;let _safe=fn=>{try{fn()}catch(e){console.warn("refresh: una sección no se pudo actualizar",e)}};_safe(()=>updateGarageSummary(cs,sum,estSum,gain));_safe(()=>updateHomePanels(cs,ws));_safe(()=>populateSetFilter());_safe(()=>renderCars(cs));_safe(()=>renderWishes(ws));_safe(()=>renderSets(cs));_safe(()=>renderHunt());_safe(()=>renderCharts(cs));_safe(()=>renderMovers());_safe(()=>renderReviewStatus());_safe(()=>renderTrade());_safe(()=>renderGarageViews());_safe(()=>updateAlertBell());_safe(()=>checkAlerts())}
+async function refresh(){let cs=await all("cars"),ws=await all("wishes"),sum=cs.reduce((a,c)=>a+(+c.price||0)+(+c.ship||0)+(+c.tax||0),0);$("count").textContent=cs.length;$("spent").innerHTML=money(sum);$("wcount").textContent=ws.length;$("total").innerHTML=money(sum);$("average").innerHTML=money(cs.length?sum/cs.length:0);$("shipping").innerHTML=money(cs.reduce((a,c)=>a+(+c.ship||0),0));try{await backfillEstValues(cs)}catch(e){console.warn("refresh: backfillEstValues falló",e)}let estCars=cs.filter(c=>effectiveEst(c)!=null),estSum=estCars.reduce((a,c)=>a+effectiveEst(c).value,0),gain=estSum-sum;let et=$("estTotal"),ec=$("estCountText"),eg=$("estGain");if(et)et.innerHTML=money(estSum);if(ec)ec.textContent=estCars.length?estCars.length+" de "+cs.length+" carro(s) con valor estimado.":"Sin carros con valor estimado.";if(eg){eg.innerHTML=(gain>=0?"+":"−")+money(Math.abs(gain));eg.style.color=gain>=0?"#b7e39a":"#ff9299"}try{localStorage.setItem("rdp_garage_count",String(cs.length))}catch(e){}let _sb=$("shareBtn"),_sh=$("shareHint");if(_sb){_sb.disabled=!cs.length;_sb.classList.toggle("disabled",!cs.length)}if(_sh){_sh.textContent=cs.length?"":"Agrega carros a tu garaje para poder compartir tu colección.";_sh.classList.toggle("hidden",!!cs.length)}garageCars=cs;wishList=ws;let _safe=fn=>{try{fn()}catch(e){console.warn("refresh: una sección no se pudo actualizar",e)}};_safe(()=>updateGarageSummary(cs,sum,estSum,gain));_safe(()=>updateHomePanels(cs,ws));_safe(()=>populateSetFilter());_safe(()=>renderCars(cs));_safe(()=>renderWishes(ws));_safe(()=>renderSets(cs));_safe(()=>renderHunt());_safe(()=>renderCharts(cs));_safe(()=>renderMovers());_safe(()=>renderReviewStatus());_safe(()=>renderTrade());_safe(()=>renderReleases());_safe(()=>renderGarageViews());_safe(()=>updateAlertBell());_safe(()=>checkAlerts())}
 function dupCount(cid,cs){return (cs||[]).filter(c=>c.catalogId&&c.catalogId===cid).length}
 function isChaseCar(c){let cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;return cat?!!cat.chase:/chase/i.test((c.variation||"")+" "+(c.series||""))}
 function carTotal(c){return (+c.price||0)+(+c.ship||0)+(+c.tax||0)}
@@ -61,8 +61,53 @@ function liveUpdateHtml(c){let seen=liveSeenPrice(c.id);return `<div class="live
 function liveChartPointsHtml(c){let lp=livePriceOf(c);if(!lp||!lp.history||!lp.history.length)return '<p class="hint">Aún no hay historial: con cada revisión de precios se añade un punto.</p>';
   return lp.history.map(h=>`<p class="hint">${fmtDate(h.d)} · mediana ${money(h.m)}${lp.n?(" · "+lp.n+" venta"+(lp.n===1?"":"s")+" verificadas"):""}</p>`).join("")+`<p class="hint">Ventas individuales: ${lp.prices.map(p=>money(p)).join(", ")} (Mercari no muestra la fecha de cada venta).</p>`}
 function createAlertBtnHtml(c){let inW=(wishList||[]).some(w=>w.catalogId===c.id);return `<div class="actions"><button type="button" class="small" data-createalert="${c.id}"${inW?" disabled":""}>${inW?"♥ En deseos":"🔔 Crear alerta"}</button></div>`}
+
+/* ===== v3.63 COMPARAR PRECIOS POR TIENDA + CALENDARIO DE LANZAMIENTOS ===== */
+function storeSalesOf(c){let s=priceSourceCar(c);if(!s)return{};return (window.STORE_SALES&&window.STORE_SALES[s.id])||{}}
+function storeCompareHtml(c){
+  let lp=livePriceOf(c),others=storeSalesOf(c);
+  let rows=[{store:"Mercari",rec:lp,main:true},{store:"eBay",rec:others["eBay"]||null},{store:"Whatnot",rec:others["Whatnot"]||null}];
+  let withData=rows.filter(r=>r.rec&&r.rec.median!=null);
+  let cheapest=withData.length>1?withData.reduce((a,b)=>b.rec.median<a.rec.median?b:a):null;
+  let bestSell=withData.length>1?withData.reduce((a,b)=>b.rec.median>a.rec.median?b:a):null;
+  let body=rows.map(r=>{
+    if(!r.rec||r.rec.median==null)return `<div class="storecol"><b>${r.store}${r.main?" · principal":""}</b><p class="hint">Sin ventas</p></div>`;
+    let rec=r.rec,tags="";
+    if(cheapest&&cheapest.store===r.store)tags+=' <span class="tag">💲 Más barato para comprar</span>';
+    if(bestSell&&bestSell.store===r.store&&bestSell.store!==(cheapest&&cheapest.store))tags+=' <span class="tag">🏷️ Te pagarían más al vender</span>';
+    let fecha=rec.lastSale?("Última venta: "+fmtDate(rec.lastSale)+" · "):"";
+    let rev=rec.fetched?("Revisado: "+fmtDate(rec.fetched)):"";
+    return `<div class="storecol"><b>${r.store}${r.main?" · principal":""}</b>${tags}<p>${money(rec.median)} <small>mediana · ${rec.n} venta${rec.n===1?"":"s"} · ${money(rec.low)}–${money(rec.high)}</small></p><p class="hint">${fecha}${rev}${rec.source?(" · Fuente: "+esc(rec.source)):""}</p></div>`;
+  }).join("");
+  let note=withData.length>1?"Compara medianas de ventas reales completadas (precio del artículo, sin envío). Nunca precios de lista.":(withData.length===1?"Solo "+withData[0].store+" tiene ventas verificadas de este carro por ahora; las demás tiendas muestran Sin ventas en vez de inventar un precio.":"Ninguna tienda tiene ventas verificadas de este carro todavía.");
+  return `<div class="detailset" data-storecompare><h3>🏪 Comparar precios por tienda</h3><div class="storecompare">${body}</div><p class="hint">${note} El precio en vivo de Mercari sigue siendo el principal.</p></div>`;
+}
+function releaseSubscribed(rel){let st=(window.SETS||[]).find(x=>x.id===rel.setId);if(!st)return false;let ids=st.members.map(m=>m.id);return followedSets().includes(rel.setId)||ids.every(id=>(wishList||[]).some(w=>w.catalogId===id))}
+function renderReleases(){
+  let el=$("releasesList");if(!el)return;
+  let rels=(window.RELEASES||[]).slice().sort((a,b)=>(a.date||"9999")<(b.date||"9999")?-1:1);
+  el.innerHTML=rels.map(rel=>{
+    let st=(window.SETS||[]).find(x=>x.id===rel.setId);
+    let cars=st?st.members.map(m=>(window.CATALOG||[]).find(c=>c.id===m.id)).filter(Boolean):[];
+    let sub=releaseSubscribed(rel);
+    let fecha=rel.date?("📅 Sale el "+fmtDate(rel.date)):"📅 Fecha por confirmar";
+    return `<article class="panel" data-release="${rel.id}"><h3>${esc(rel.name)}</h3><p><b>${fecha}</b>${rel.window?(" · "+esc(rel.window)):""}</p><p class="hint">Dónde: ${esc(rel.where||"Por confirmar")}</p><div class="catgrid">${cars.map(c=>`<div class="setmember" data-detail="${c.id}">${cardPhotoHtml(c)}<b>${esc(c.name)}</b><small>${esc(c.casting||"")}</small></div>`).join("")}</div><div class="actions" style="justify-content:flex-start"><button type="button" class="small" data-release-notify="${rel.id}"${sub?" disabled":""}>${sub?"🔔 Ya te aviso":"🔔 Avísame"}</button></div></article>`;
+  }).join("")||'<p class="hint">No hay lanzamientos anunciados por ahora.</p>';
+  el.querySelectorAll("[data-release-notify]").forEach(b=>b.onclick=async()=>{b.disabled=true;await subscribeRelease(b.dataset.releaseNotify)});
+  el.querySelectorAll("[data-detail]").forEach(d=>d.onclick=()=>openOwnedOrCatalogDetail(d.dataset.detail));
+}
+async function subscribeRelease(relId){
+  let rel=(window.RELEASES||[]).find(r=>r.id===relId);if(!rel)return;
+  let st=(window.SETS||[]).find(x=>x.id===rel.setId);if(!st)return;
+  let ws=await all("wishes"),added=0;
+  for(let m of st.members){let c=(window.CATALOG||[]).find(x=>x.id===m.id);if(!c)continue;
+    if(!ws.some(w=>w.catalogId===c.id)){await put("wishes",{id:uid(),name:c.name,series:st.name,target:null,catalogId:c.id});added++}}
+  let f=followedSets();if(!f.includes(rel.setId)){f.push(rel.setId);saveJSON(FOLLOWED_KEY,f)}
+  await refresh();renderReleases();
+  toast(added?("🔔 Te aviso: "+added+" deseo(s) con alerta creado(s) para "+rel.name):"🔔 Ya te aviso de "+rel.name);
+}
 function liveBlockHtml(c,days){let lp=livePriceOf(c);
-  if(!lp){let g=guideEstFor(c.id);return `<div class="detailset" data-liveblock><h3>📈 Precio en vivo</h3><p class="hint">Sin ventas recientes. ${g?("Solo queda la guía estimada ("+money(g.value)+"), etiquetada como estimado, no en vivo."):"Tampoco hay guía estimada para este carro."}</p>${createAlertBtnHtml(c)}<div class="livechartwrap">${liveChartPointsHtml(c)}</div>${liveUpdateHtml(c)}</div>`}
+  if(!lp){let g=guideEstFor(c.id);return `<div class="detailset" data-liveblock><h3>📈 Precio en vivo</h3><p class="hint">Sin ventas recientes. ${g?("Solo queda la guía estimada ("+money(g.value)+"), etiquetada como estimado, no en vivo."):"Tampoco hay guía estimada para este carro."}</p>${createAlertBtnHtml(c)}<div class="livechartwrap">${liveChartPointsHtml(c)}</div>${liveUpdateHtml(c)}</div>${storeCompareHtml(c)}`}
   let rangeDays=days||detailRangeDays||30;
   let hist=lp.history||[];
   let cutoff=localDate(new Date(Date.now()-rangeDays*86400000));
@@ -70,8 +115,8 @@ function liveBlockHtml(c,days){let lp=livePriceOf(c);
   let rangeBtns=`<div class="actions"><button type="button" class="small${rangeDays===30?" active":""}" data-livechart-range="30">30 días</button> <button type="button" class="small${rangeDays===90?" active":""}" data-livechart-range="90">90 días</button></div>`;
   let dist1=`<div class="livedist"><b>Distribución de las ${lp.n} venta${lp.n===1?"":"s"}${hist.length?(" · "+fmtDate(hist[0].d)):""}:</b> Mín ${usd(lp.low)} · Mediana ${usd(lp.median)} · Máx ${usd(lp.high)}. Todas son del mismo día, por eso no hay línea de tiempo: con la próxima revisión de precios se dibujará la gráfica.</div><div class="livechartpts">${liveChartPointsHtml(c)}</div>`;
   let head=`<div class="detailset" data-liveblock><h3>📈 Precio en vivo ${liveBadge(c)}</h3><p>${livePriceLine(c)}</p>${wishDecisionHtml(c)}${createAlertBtnHtml(c)}<p class="hint">Ventas reales completadas en ${esc(lp.source)} (precio del artículo, sin envío). La mediana es el precio en vivo; la guía estimada se muestra aparte y no se mezcla.</p><div class="livechartwrap">`;
-  if(hist.length<2)return head+rangeBtns+dist1+`</div>${liveUpdateHtml(c)}</div>`;
-  if(inRange.length<2)return head+rangeBtns+`<div class="livedist"><b>Distribución de las ${lp.n} ventas:</b> Mín ${usd(lp.low)} · Mediana ${usd(lp.median)} · Máx ${usd(lp.high)}.</div><div class="livechartpts">${liveChartPointsHtml(c)}</div><p class="hint">En los últimos ${rangeDays} días solo hay ${inRange.length} punto${inRange.length===1?"":"s"} de precio, por eso aquí no hay línea: prueba con 90 días.</p></div>${liveUpdateHtml(c)}</div>`;
+  if(hist.length<2)return head+rangeBtns+dist1+`</div>${liveUpdateHtml(c)}</div>${storeCompareHtml(c)}`;
+  if(inRange.length<2)return head+rangeBtns+`<div class="livedist"><b>Distribución de las ${lp.n} ventas:</b> Mín ${usd(lp.low)} · Mediana ${usd(lp.median)} · Máx ${usd(lp.high)}.</div><div class="livechartpts">${liveChartPointsHtml(c)}</div><p class="hint">En los últimos ${rangeDays} días solo hay ${inRange.length} punto${inRange.length===1?"":"s"} de precio, por eso aquí no hay línea: prueba con 90 días.</p></div>${liveUpdateHtml(c)}</div>${storeCompareHtml(c)}`;
   return head+`<canvas class="livechart" data-livechart="${c.id}" width="460" height="130"></canvas><div class="livechartpts">${liveChartPointsHtml(c)}</div>${rangeBtns}</div>${liveUpdateHtml(c)}</div>`}
 function drawLiveChart(c,days){let cv=document.querySelector('canvas[data-livechart="'+c.id+'"]');if(!cv)return;let lp=livePriceOf(c);if(!lp)return;
   let pts=(lp.history||[]).map(h=>({d:h.d,v:h.m}));
@@ -188,7 +233,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.62";
+const APP_VERSION="3.63";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}
@@ -298,6 +343,7 @@ function checkAlerts(force){
           let a=pushAlert({key:"launch:"+setId+":"+added.join(","),type:"launch",carId:added[0],setId:setId,title:"🆕 Nuevo en "+st2.name,body:"Llegó: "+names.join(", ")+(th.length?" · Incluye "+th.map(c=>c.name+(c.chase?" (Chase)":c.hunt==="STH"?" (STH)":" (TH)")).join(", "):""),oldPrice:null,newPrice:null,source:"Catálogo"});if(a)made.push(a)}}
       snap[setId]=cur;});
     saveJSON(FOLLOW_SNAP_KEY,snap);
+    (window.RELEASES||[]).forEach(rel=>{if(!rel.date||today<rel.date)return;let st3=(window.SETS||[]).find(x=>x.id===rel.setId);if(!st3)return;let ids=st3.members.map(m=>m.id);let sub=followedSets().includes(rel.setId)||ids.some(id=>(wishList||[]).some(w=>w.catalogId===id));if(!sub)return;let a=pushAlert({key:"release:"+rel.id+":"+rel.date,type:"launch",carId:ids[0],setId:rel.setId,title:"📅 Hoy sale: "+rel.name,body:"Fecha de lanzamiento: "+fmtDate(rel.date)+(rel.where?(" · Dónde: "+rel.where):""),oldPrice:null,newPrice:null,source:"Calendario de lanzamientos"});if(a)made.push(a)});
   }
 {snapshotLiveHistory();try{localStorage.setItem(ALERT_CHECK_KEY,today)}catch(e){}}
   return made;
@@ -592,7 +638,7 @@ function toggleMoreMenu(){let m=$("moreMenu");if(m)m.classList.toggle("hidden")}
 $("moreBtn").onclick=e=>{e.stopPropagation();toggleMoreMenu()};
 let _mbh=$("moreBtnHeader");if(_mbh)_mbh.onclick=e=>{e.stopPropagation();toggleMoreMenu()};
 document.addEventListener("click",e=>{let m=$("moreMenu");if(m&&!e.target.closest("#moreMenu")&&!e.target.closest("#moreBtn")&&!e.target.closest("#moreBtnHeader"))m.classList.add("hidden")});
-document.querySelectorAll("[data-more]").forEach(b=>b.onclick=()=>{let k=b.dataset.more;if(k==="trade")showView("trade");else if(k==="collections")showView("collections");else if(k==="finance")showView("finance");else if(k==="backup")$("export").click();else if(k==="session"){if(window.RDP_SYNC&&RDP_SYNC.openDialog)RDP_SYNC.openDialog();else $("cloudBtn").click()}});
+document.querySelectorAll("[data-more]").forEach(b=>b.onclick=()=>{let k=b.dataset.more;if(k==="releases")showView("releases");else if(k==="trade")showView("trade");else if(k==="collections")showView("collections");else if(k==="finance")showView("finance");else if(k==="backup")$("export").click();else if(k==="session"){if(window.RDP_SYNC&&RDP_SYNC.openDialog)RDP_SYNC.openDialog();else $("cloudBtn").click()}});
 $("financeCard").onclick=()=>showView("finance");
 $("financeBack").onclick=()=>showView("garage");
 $("tradeBack").onclick=()=>showView("garage");

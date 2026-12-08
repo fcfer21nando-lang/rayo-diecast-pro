@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v3.62 — Catálogo de 340 entradas (321 tarjetas: los carros de pack cerrado
+/* RAYO DIECAST PRO v3.63 — Catálogo de 340 entradas (321 tarjetas: los carros de pack cerrado
    se juntan en una sola tarjeta por pack), 58 sets, 249 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
@@ -484,4 +484,14 @@ window.SETS=[
 {id:"ff-re22m5",name:"Fast & Furious 2022 · Replica Entertainment Mix 5",note:"Replica Entertainment 2022.",members:[{id:"eclipse-re22m5"},{id:"240sx-s14-re22m5"},{id:"skyline-bcnr33-re22m5"},{id:"skyline-bnr34-re22m5"},{id:"nsx17-re22m5"}]},
 {id:"ff-jmn13",name:"Fast & Furious 2026 · Brian O'Conner Bundle (JMN13)",note:"Caja cerrada de 5 carros (diorama).",members:[{id:"lightning-jmn13"},{id:"skyline-bnr34-jmn13"},{id:"skyline-ht2000-jmn13"},{id:"escort-jmn13"},{id:"supra-jmn13"}]},
 {id:"silver-fastlife27",name:"Fast & Furious 2027 · Silver Series · Fast Life (JVJ09)",note:"Silver Series 2027, surtido JVJ09.",members:[{id:"audi-quattro-fl27"},{id:"silvia-lb-fl27"},{id:"gtr-nismo-fl27"},{id:"camaro68-fl27"},{id:"challenger-demon-fl27"}]},
+];
+
+/* v3.63: calendario de próximos lanzamientos. date = fecha oficial confirmada
+   (null = "Fecha por confirmar", nunca se inventa). window = ventana reportada
+   por tiendas/distribuidores, etiquetada como reportada, no oficial. */
+window.RELEASES=[
+{id:"rel-ff-27s",setId:"ff-27s",name:"Fast & Furious Premium 2027 · Mix 1 (S)",date:null,window:"Ventana reportada: preventa con llegada estimada en el 4.º trimestre de 2026 (no es fecha oficial)",where:"Tiendas que venden Premium (Walmart, Target y similares)"},
+{id:"rel-ff-27t",setId:"ff-27t",name:"Fast & Furious Premium 2027 · Mix 2 (T)",date:null,window:"Ventana reportada: preventa con llegada estimada en el 1.er trimestre de 2027 (no es fecha oficial)",where:"Tiendas que venden Premium (Walmart, Target y similares)"},
+{id:"rel-silver-fastlife27",setId:"silver-fastlife27",name:"Fast & Furious 2027 · Silver Series · Fast Life (JVJ09)",date:null,window:"Ventana reportada: llegada estimada en diciembre de 2026 según una tienda (no es fecha oficial)",where:"Walmart (EE. UU.)"},
+{id:"rel-silver-nitro27",setId:"silver-nitro27",name:"Fast & Furious 2027 · Silver Series · Nitro Grid (Mix R)",date:null,window:"",where:"Tiendas que venden Silver Series"},
 ];
