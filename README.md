@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.61 (set Motor City Muscle 2020 + minimizar el resumen)
+
+Construida sobre la v3.60. Fernando notó que su Lightning de Whatnot no era la de la app: la suya es la tarjeta Motor City Muscle 2020 (GJR68) y la del catálogo era la reedición 2024 (HYP75). Pidió agregar todo el set y una forma de minimizar el resumen del garaje, porque era demasiado lo que bajaba para llegar a sus autos.
+
+- **Set nuevo: Fast & Furious 2020 · Motor City Muscle** (Premium, GBW75), en el grupo Fast & Furious 2015–2021: Ford F-150 SVT Lightning (GJR68, 1/5), '72 Ford Gran Torino Sport (GJR70, 2/5), '87 Buick Grand National GNX (GJR71, 3/5), '66 Chevy Nova (GJR72, 4/5) y '61 Impala (GJR69, 5/5). Cada uno con foto real de su tarjeta Motor City Muscle, verificada una por una. La Lightning 2024 (HYP75) sigue como tarjeta aparte: mismo carro, otra tarjeta.
+- **Sin estimar, por ahora.** No se encontraron 2+ ventas limpias verificadas por carro (solo precios pedidos y ventas del set completo), así que los 5 entran "sin estimar" en vez de inventar una guía. La rotación semanal de precios los va a cubrir.
+- **Botón "▾ Minimizar resumen".** Arriba de las tarjetas del garaje: un toque oculta todo el resumen (autos/inversión, tarjeta de finanzas, En tienda hoy, Progreso de sets y autos recientes) y deja el garaje directo; el botón cambia a "▸ Mostrar resumen". La preferencia se recuerda en el teléfono y se sincroniza a la nube con el resto de ajustes.
+- **Conteos.** Catálogo: 300 entradas, 286 tarjetas visibles, 50 sets, 249 con guía (51 sin estimar). Índice del cron: 300 entradas. FOTOS.txt: 287 fotos.
+- **Versión:** encabezado/pie V3.61, caché del service worker `rayo-diecast-v3.61`, respaldo JSON versión 3.61. Pruebas automáticas: suite completa sin fallos hasta la sección de recarga (dom2 agotó el tiempo por contención de la VM, igual que en la fuente; la recarga se verifica aparte con reload-only en la copia del ZIP), incluida la sección v3.61 (set de 5, búsqueda "Motor City", minimizar/mostrar con memoria). Mismo IndexedDB `rayo-diecast-v1`, mismo formato del link de colección.
+
 # Rayo Diecast Pro — v3.60 (el 10-pack como una sola tarjeta, con dos fotos)
 
 Construida sobre la v3.59. Los carros que solo vienen en pack cerrado ya no salen como tarjetas sueltas repetidas con la misma foto de la caja: se juntan en una sola tarjeta por pack.

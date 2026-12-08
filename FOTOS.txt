@@ -1,4 +1,4 @@
-Fotos del catálogo de Rayo Diecast Pro V3.60 — 282 fotos (solo lista, las imágenes NO están en este repositorio).
+Fotos del catálogo de Rayo Diecast Pro V3.61 — 287 fotos (solo lista, las imágenes NO están en este repositorio).
 Cada línea es la ruta tal como aparece en catalog.js (campo photo).
 
 assets/catalog/180sx.jpg
@@ -110,10 +110,12 @@ assets/catalog/gallardo.jpg
 assets/catalog/giulia-gta-23c.jpg
 assets/catalog/giulia-gta.jpg
 assets/catalog/gladiator-fleet21.jpg
+assets/catalog/gnx-mcm20.jpg
 assets/catalog/golf-mk1-gulf25.jpg
 assets/catalog/golf-mk1-tooned-26.jpg
 assets/catalog/gr-supra-25l.jpg
 assets/catalog/gran-torino-24f.jpg
+assets/catalog/gran-torino-mcm20.jpg
 assets/catalog/grandnational-decades24.jpg
 assets/catalog/gt3rs-racing24.jpg
 assets/catalog/gt40-15ff.jpg
@@ -124,6 +126,7 @@ assets/catalog/honda-del-sol.jpg
 assets/catalog/hummer-decades24.jpg
 assets/catalog/ice-charger-21ff.jpg
 assets/catalog/impala61-19ff.jpg
+assets/catalog/impala61-mcm20.jpg
 assets/catalog/impala66-racing24.jpg
 assets/catalog/impala66.jpg
 assets/catalog/impreza-dream26.jpg
@@ -141,6 +144,7 @@ assets/catalog/lancer-evo9-nitro27.jpg
 assets/catalog/lancer-evo9.jpg
 assets/catalog/landrover-s2.jpg
 assets/catalog/lexus-lfa.jpg
+assets/catalog/lightning-mcm20.jpg
 assets/catalog/lightning.jpg
 assets/catalog/lm002-25l.jpg
 assets/catalog/lykan-23b.jpg
@@ -169,14 +173,15 @@ assets/catalog/mustang92.jpg
 assets/catalog/nova-ss-23d.jpg
 assets/catalog/nova-wagon.jpg
 assets/catalog/nova66-course25.jpg
+assets/catalog/nova66-mcm20.jpg
 assets/catalog/nova70-decades24.jpg
 assets/catalog/nsx-24e.jpg
 assets/catalog/nsx.jpg
 assets/catalog/pack-exotics5-2018.jpg
 assets/catalog/pack-exotics5-2019.jpg
 assets/catalog/pack-hkf08-bundle.jpg
-assets/catalog/pack-jct92-10pack.jpg
 assets/catalog/pack-jct92-10pack-open.jpg
+assets/catalog/pack-jct92-10pack.jpg
 assets/catalog/pack-motorshow-2022.jpg
 assets/catalog/pantera-racing24.jpg
 assets/catalog/plymouth-gtx-21ff.jpg

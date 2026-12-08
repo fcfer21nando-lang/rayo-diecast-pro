@@ -19,7 +19,7 @@ const FIREBASE_CONFIG = {
   messagingSenderId: "630143800764",
   appId: "1:630143800764:web:5710a85575b1a5248f07b9"
 };
-const SETTINGS_KEYS = ["rdp_hide_values", "rdp_hunt_found", "rdp_sets_collapsed", "rdp_custom_collections", "rdp_trade_draft", "rdp_value_history", "rdp_sightings", "rdp_alert_settings", "rdp_muted_alerts", "rdp_followed_sets", "rdp_hunt_notify"];
+const SETTINGS_KEYS = ["rdp_hide_values", "rdp_hunt_found", "rdp_sets_collapsed", "rdp_custom_collections", "rdp_trade_draft", "rdp_value_history", "rdp_sightings", "rdp_alert_settings", "rdp_muted_alerts", "rdp_followed_sets", "rdp_hunt_notify", "rdp_home_summary_collapsed"];
 const SETTINGS_DOC = "settings";
 const PHOTO_FIELDS = ["frontPhoto", "photo"];
 
