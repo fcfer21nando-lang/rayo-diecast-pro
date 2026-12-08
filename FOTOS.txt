@@ -1,7 +1,9 @@
-Fotos del catálogo de Rayo Diecast Pro V3.61 — 287 fotos (solo lista, las imágenes NO están en este repositorio).
+Fotos del catálogo de Rayo Diecast Pro V3.62 — 322 fotos (solo lista, las imágenes NO están en este repositorio).
 Cada línea es la ruta tal como aparece en catalog.js (campo photo).
 
 assets/catalog/180sx.jpg
+assets/catalog/240sx-s14-ft20.jpg
+assets/catalog/240sx-s14-re22m5.jpg
 assets/catalog/350z-15ff.jpg
 assets/catalog/350z-racing24.jpg
 assets/catalog/350z-td26.jpg
@@ -13,8 +15,10 @@ assets/catalog/4runner-chase.jpg
 assets/catalog/ae86-trueno-24e.jpg
 assets/catalog/alpha5-villains25.jpg
 assets/catalog/amg-gt-20ff.jpg
+assets/catalog/audi-quattro-fl27.jpg
 assets/catalog/aventador.jpg
 assets/catalog/bentley-gt3.jpg
+assets/catalog/bmw-m3-27t.jpg
 assets/catalog/bmw-m3-e46-23c.jpg
 assets/catalog/bmw-m3-e46-24f.jpg
 assets/catalog/bmw-m5-23d.jpg
@@ -25,6 +29,7 @@ assets/catalog/buick-gn-15ff.jpg
 assets/catalog/buick-grand-national-19ff.jpg
 assets/catalog/camaro67-19mm.jpg
 assets/catalog/camaro67-offroad-23a.jpg
+assets/catalog/camaro68-fl27.jpg
 assets/catalog/camaro69-23b.jpg
 assets/catalog/camaro69-dream26.jpg
 assets/catalog/camaro69-tooned25.jpg
@@ -33,6 +38,7 @@ assets/catalog/caprice87.jpg
 assets/catalog/cayman-women24.jpg
 assets/catalog/ccxr-25l.jpg
 assets/catalog/celica-raceoff26.jpg
+assets/catalog/challenger-demon-fl27.jpg
 assets/catalog/challenger-drift-21ff.jpg
 assets/catalog/challenger-ff.jpg
 assets/catalog/charger-chase.jpg
@@ -41,9 +47,12 @@ assets/catalog/charger-hellcat-wb-23b.jpg
 assets/catalog/charger-hellcat.jpg
 assets/catalog/charger-matte-15ff.jpg
 assets/catalog/charger68-dom24.jpg
+assets/catalog/charger68-re22m3.jpg
+assets/catalog/charger70-ff20.jpg
 assets/catalog/charger70-gulf25.jpg
 assets/catalog/charger70-silver-anniv26.jpg
 assets/catalog/charger70-tooned-26.jpg
+assets/catalog/chaser-27s.jpg
 assets/catalog/chaser-jzx100.jpg
 assets/catalog/chevelle-dom24.jpg
 assets/catalog/chevelle-gray-19mm.jpg
@@ -52,8 +61,10 @@ assets/catalog/chevelle-red-19mm.jpg
 assets/catalog/chevelle.jpg
 assets/catalog/chevy-c10.jpg
 assets/catalog/civic-eg-course25.jpg
+assets/catalog/civic-eg-ft20.jpg
 assets/catalog/civic-eg-nitro27.jpg
 assets/catalog/civic-eg-raceoff26.jpg
+assets/catalog/civic-ej1-27t.jpg
 assets/catalog/civic-ej1-silver-anniv26.jpg
 assets/catalog/civic-ej1.jpg
 assets/catalog/corvette-grand-sport-21ff.jpg
@@ -73,6 +84,7 @@ assets/catalog/eclipse-brian25.jpg
 assets/catalog/eclipse-chase.jpg
 assets/catalog/eclipse-faststars.jpg
 assets/catalog/eclipse-nitro27.jpg
+assets/catalog/eclipse-re22m5.jpg
 assets/catalog/eclipse-silver-anniv26.jpg
 assets/catalog/elcamino-decades24.jpg
 assets/catalog/elite64-ae86-levin.jpg
@@ -95,6 +107,8 @@ assets/catalog/escort-brian25.jpg
 assets/catalog/evo7-remix25.jpg
 assets/catalog/fairlane-villains25.jpg
 assets/catalog/firebird-19mm.jpg
+assets/catalog/firebird77-re22m3.jpg
+assets/catalog/fj-cruiser-27s.jpg
 assets/catalog/fj-cruiser.jpg
 assets/catalog/fj43-24g.jpg
 assets/catalog/fj60-23b.jpg
@@ -110,7 +124,9 @@ assets/catalog/gallardo.jpg
 assets/catalog/giulia-gta-23c.jpg
 assets/catalog/giulia-gta.jpg
 assets/catalog/gladiator-fleet21.jpg
+assets/catalog/gnx-27s.jpg
 assets/catalog/gnx-mcm20.jpg
+assets/catalog/gnx-re22m3.jpg
 assets/catalog/golf-mk1-gulf25.jpg
 assets/catalog/golf-mk1-tooned-26.jpg
 assets/catalog/gr-supra-25l.jpg
@@ -120,12 +136,15 @@ assets/catalog/grandnational-decades24.jpg
 assets/catalog/gt3rs-racing24.jpg
 assets/catalog/gt40-15ff.jpg
 assets/catalog/gt40-women24.jpg
+assets/catalog/gtr-nismo-fl27.jpg
+assets/catalog/gtx71-ff20.jpg
 assets/catalog/head-starter-tooned25.jpg
 assets/catalog/hellcat-wb-fleet21.jpg
 assets/catalog/honda-del-sol.jpg
 assets/catalog/hummer-decades24.jpg
 assets/catalog/ice-charger-21ff.jpg
 assets/catalog/impala61-19ff.jpg
+assets/catalog/impala61-27t.jpg
 assets/catalog/impala61-mcm20.jpg
 assets/catalog/impala66-racing24.jpg
 assets/catalog/impala66.jpg
@@ -135,6 +154,7 @@ assets/catalog/integra-gsr-24g.jpg
 assets/catalog/integra-nitro27.jpg
 assets/catalog/integra-sedan-remix25.jpg
 assets/catalog/integra96-course25.jpg
+assets/catalog/jaguar-xe-ff20.jpg
 assets/catalog/jetta-19of.jpg
 assets/catalog/jetta-decades24.jpg
 assets/catalog/jetta-raceoff26.jpg
@@ -145,6 +165,7 @@ assets/catalog/lancer-evo9.jpg
 assets/catalog/landrover-s2.jpg
 assets/catalog/lexus-lfa.jpg
 assets/catalog/lightning-mcm20.jpg
+assets/catalog/lightning-re22m3.jpg
 assets/catalog/lightning.jpg
 assets/catalog/lm002-25l.jpg
 assets/catalog/lykan-23b.jpg
@@ -158,6 +179,7 @@ assets/catalog/maxima-dream26.jpg
 assets/catalog/mclaren-720s-20ff.jpg
 assets/catalog/mclaren-720s.jpg
 assets/catalog/mclaren-senna.jpg
+assets/catalog/mclaren720s-27t.jpg
 assets/catalog/mercedes-500-sel-24g.jpg
 assets/catalog/mercedes-500-sel.jpg
 assets/catalog/monte-carlo-19ff.jpg
@@ -175,13 +197,17 @@ assets/catalog/nova-wagon.jpg
 assets/catalog/nova66-course25.jpg
 assets/catalog/nova66-mcm20.jpg
 assets/catalog/nova70-decades24.jpg
+assets/catalog/nova70-re22m3.jpg
 assets/catalog/nsx-24e.jpg
 assets/catalog/nsx.jpg
+assets/catalog/nsx17-ff20.jpg
+assets/catalog/nsx17-re22m5.jpg
 assets/catalog/pack-exotics5-2018.jpg
 assets/catalog/pack-exotics5-2019.jpg
 assets/catalog/pack-hkf08-bundle.jpg
 assets/catalog/pack-jct92-10pack-open.jpg
 assets/catalog/pack-jct92-10pack.jpg
+assets/catalog/pack-jmn13-brian.jpg
 assets/catalog/pack-motorshow-2022.jpg
 assets/catalog/pantera-racing24.jpg
 assets/catalog/plymouth-gtx-21ff.jpg
@@ -191,14 +217,17 @@ assets/catalog/porsche-718-gt4-23a.jpg
 assets/catalog/porsche-911-38-24g.jpg
 assets/catalog/porsche-911-38.jpg
 assets/catalog/porsche-911-rs27.jpg
+assets/catalog/porsche718-27t.jpg
 assets/catalog/road-runner-td26.jpg
 assets/catalog/roadrunner-25l.jpg
 assets/catalog/rx3-tooned-26.jpg
 assets/catalog/rx7-19ff.jpg
 assets/catalog/rx7-19of.jpg
+assets/catalog/rx7-95-ff20.jpg
 assets/catalog/rx7-chase.jpg
 assets/catalog/rx7-dom24.jpg
 assets/catalog/rx7-fd-23a.jpg
+assets/catalog/rx7-fd-ft20.jpg
 assets/catalog/rx7-fd.jpg
 assets/catalog/rx7-nitro27.jpg
 assets/catalog/rx7-raceoff26.jpg
@@ -207,6 +236,7 @@ assets/catalog/rx8-women24.jpg
 assets/catalog/s2000-fleet21.jpg
 assets/catalog/s2000-raceoff26.jpg
 assets/catalog/s2000-remix25.jpg
+assets/catalog/s2000-suki-27s.jpg
 assets/catalog/s2000-villains25.jpg
 assets/catalog/s2000-women24.jpg
 assets/catalog/sesto-2014-grey.jpg
@@ -221,21 +251,25 @@ assets/catalog/sesto-2024-white.jpg
 assets/catalog/sesto-2024-zamac.jpg
 assets/catalog/silverado-tooned-5pack25.jpg
 assets/catalog/silverado-tooned-gulf25.jpg
+assets/catalog/silvia-lb-fl27.jpg
 assets/catalog/silvia-s13-td26.jpg
 assets/catalog/silvia-s14-19of.jpg
 assets/catalog/silvia-s14-25l.jpg
 assets/catalog/silvia-s15-19fi.jpg
 assets/catalog/silvia-s15-24f.jpg
+assets/catalog/silvia-s15-ft20.jpg
 assets/catalog/silvia-s15-td26.jpg
 assets/catalog/silvia-s15.jpg
 assets/catalog/silvia15-remix25.jpg
 assets/catalog/skyline-bcnr33-19of.jpg
+assets/catalog/skyline-bcnr33-re22m5.jpg
 assets/catalog/skyline-bnr32-19fi.jpg
 assets/catalog/skyline-bnr32-24e.jpg
 assets/catalog/skyline-bnr32.jpg
 assets/catalog/skyline-bnr34-19fi.jpg
 assets/catalog/skyline-bnr34-21ff.jpg
 assets/catalog/skyline-bnr34-23a.jpg
+assets/catalog/skyline-bnr34-re22m5.jpg
 assets/catalog/skyline33-racing24.jpg
 assets/catalog/skyline34-brian25.jpg
 assets/catalog/sls-black-series.jpg
@@ -288,3 +322,4 @@ assets/catalog/trackhawk.jpg
 assets/catalog/veyron-course25.jpg
 assets/catalog/viper-srt10.jpg
 assets/catalog/wrx-15ff.jpg
+assets/catalog/wrx-sti-ft20.jpg

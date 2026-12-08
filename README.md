@@ -1,3 +1,19 @@
+# Rayo Diecast Pro — v3.62 (8 sets de Fast & Furious que faltaban)
+
+Construida sobre la v3.61. Fernando pidió agregar los 8 sets de Fast & Furious que no estaban en la app, cada carro con su código Toy y su foto individual de blíster real, buscable por código en catálogo, Cacería y Sets, sin inventar precios: sin ventas verificadas, quedan sin estimar.
+
+- **Premium 2027 · Mix 1 (S)** (`ff-27s`): el MR-S JRN88 ya estaba y no se duplicó; se agregaron '87 Buick Regal GNX (JRN94, 2/5), Toyota Chaser JZX100 amarillo (JRN98, 3/5), Honda S2000 rosa de Suki (JRN99, 4/5) y Toyota FJ Cruiser negro mate (JRP00, 5/5), con fotos promo reales de blíster.
+- **Premium 2027 · Mix 2 (T)** (`ff-27t`): McLaren 720S (JRP04, 1/5), BMW M3 blanco (JRP05, 2/5), 1961 Impala rojo (JRN95, 3/5), 1993 Honda Civic Coupe EX EJ1 negro (JRP01, 4/5) y Porsche 718 Cayman GT4 blanco (JRP02, 5/5). El orden 1/5–5/5 es el impreso en las tarjetas, verificado en las fotos.
+- **Premium 2020 · Fast Tuners** (`ff-ft20`): Mazda RX-7 FD (GJR65), Nissan Silvia S15 (GJR63), Nissan 240SX S14 dorado (GJR64), Honda Civic EG amarillo (GJR67) y 2016 Subaru WRX STI blanco (GJR66), fotos reales de tarjeta.
+- **Premium 2020 · Full Force** (`ff-ff20`): '95 Mazda RX-7 (GJR76), '17 Acura NSX (GJR75), '71 Plymouth GTX (GJR42), Jaguar XE SV Project 8 azul (GJR74) y '70 Dodge Charger R/T (GJR73), fotos reales de tarjeta.
+- **2022 Replica Entertainment · Mix 3** (`ff-re22m3`): '99 Ford F-150 SVT Lightning (HCP15), '87 Buick Regal GNX (HCP16), '77 Pontiac Firebird T/A (HCP13), '68 Dodge Charger (HCP17) y '70 Chevrolet Nova SS (HCP14), fotos reales de tarjeta.
+- **2022 Replica Entertainment · Mix 5** (`ff-re22m5`): '95 Mitsubishi Eclipse verde (HCP29), Nissan 240SX S14 vino (HCP27), Nissan Skyline GT-R BCNR33 amarillo (HCP26), Nissan Skyline GT-R BNR34 plata (HCP28) y '17 Acura NSX (HCP30), fotos reales de tarjeta.
+- **Brian O'Conner Bundle 2026 (JMN13)** (`ff-jmn13`): caja cerrada de 5 como una sola tarjeta de pack, igual que el 10-pack, con foto real de la caja; adentro van la Lightning roja, el Skyline GT-R V-Spec II BNR34 azul, el Skyline HT 2000 GT-R 1971 negro, el Escort RS1600 azul claro y la Supra blanca. Tener el pack cuenta como tener los 5 en Sets.
+- **Fast Life 2027 · Silver Series (JVJ09)** (`silver-fastlife27`): 1984 Audi Sport Quattro rojo (JVJ15, 1/5), LB Super Silhouette Nissan Silvia S15 (JVJ11, 2/5), Nissan GT-R NISMO GT3 azul (JVJ12, 3/5), Custom 1968 Camaro azul claro (JVJ13, 4/5) y 2018 Dodge Challenger SRT Demon naranja (JVJ14, 5/5), fotos promo reales de blíster.
+- **Sin estimar.** Ningún carro nuevo trae guía ni precio en vivo inventado: los 40 entran "sin estimar" y la rotación semanal de precios los va a cubrir.
+- **Conteos.** Catálogo: 340 entradas, 321 tarjetas visibles, 58 sets, 249 con guía (91 sin estimar). Índice del cron: 340 entradas. FOTOS.txt: 322 fotos.
+- **Versión:** encabezado/pie V3.62, caché del service worker `rayo-diecast-v3.62`, respaldo JSON versión 3.62. Mismo IndexedDB `rayo-diecast-v1`, mismo formato del link de colección.
+
 # Rayo Diecast Pro — v3.61 (set Motor City Muscle 2020 + minimizar el resumen)
 
 Construida sobre la v3.60. Fernando notó que su Lightning de Whatnot no era la de la app: la suya es la tarjeta Motor City Muscle 2020 (GJR68) y la del catálogo era la reedición 2024 (HYP75). Pidió agregar todo el set y una forma de minimizar el resumen del garaje, porque era demasiado lo que bajaba para llegar a sus autos.
