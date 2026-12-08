@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v3.56 — Catálogo de 293 carros, 49 sets, 247 con guía de valor estimado.
+/* RAYO DIECAST PRO v3.57 — Catálogo de 293 carros, 49 sets, 247 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
    los 30 mainline 2026 y en el Super Treasure Hunt 2020 (sesto-2020-sth).

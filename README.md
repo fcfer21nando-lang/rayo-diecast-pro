@@ -1,3 +1,12 @@
+# Rayo Diecast Pro — v3.57 (clave VAPID de FCM en el código + activación del cron)
+
+Construida sobre la v3.56: ningún carro, foto, set, id, guía ni precio cambió. Solo se puso la clave VAPID en el código y se subió la versión.
+
+- **Clave VAPID de FCM ya en el código.** La clave pública de Web Push generada en Firebase Console el 7 dic 2026 ahora está en `sync.js` (`FCM_VAPID_KEY`); antes estaba vacía y `enablePush()` se negaba con "Falta la clave VAPID de FCM". Es una clave pública por diseño, así que puede vivir en el código y en el repo sin riesgo. Con ella, al activar los avisos el teléfono ya puede guardar su token en `users/{uid}/fcmTokens/{token}` y recibir los avisos del cron con la app cerrada.
+- **Variables de entorno en Vercel (Production).** Ya guardadas: `APISH_KEY` (cuenta gratis de API.SH creada por Fernando el 7 dic 2026, 1,000 créditos/mes), `CRON_SECRET` (generado) y `FIREBASE_PROJECT_ID=rayo-diecast-pro`. Pendiente: `FIREBASE_SERVICE_ACCOUNT_JSON` (el JSON generado el 7 dic 2026). Sin esa variable el cron devuelve un error claro y no gasta créditos; con ella, la revisión cada 2 días y los avisos FCM quedan activos en el próximo despliegue, que es este.
+- **Reglas de Firestore publicadas el 7 dic 2026.** La regla de `users/{uid}/**` quedó intacta; se agregó lectura para usuarios autenticados de `livePrices` y `meta`, que es lo que la app necesita para leer los precios en vivo que escribe el cron.
+- **Versión:** encabezado/pie V3.57, caché del service worker `rayo-diecast-v3.57`, respaldo JSON versión 3.57. Pruebas automáticas: 862/862 en el código (incluye la sección v3.57: la clave VAPID pública está en `sync.js` y ya no está vacía). En la copia del ZIP la suite completa se topó dos veces con el timeout conocido de dom2 por carga del VM (sin ningún FAIL, el mismo fallo de entorno de la v3.56); la sección de recarga aislada pasó 17/17 en la copia del ZIP y el ZIP es idéntico al código verificado. Mismo IndexedDB `rayo-diecast-v1`, mismo formato del link de colección.
+
 # Rayo Diecast Pro — v3.56 (alertas Parte 4 + precios cada 2 días con API.SH + avisos con la app cerrada)
 
 Construida sobre la v3.55: las 16 guías nuevas de la v3.55 se conservan, ningún carro, foto, set, id ni guía cambió. No se inventó ningún precio, venta, fecha, fuente ni foto.

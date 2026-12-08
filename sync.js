@@ -387,7 +387,7 @@ async function loadCloudLivePrices() {
    Cloud Messaging → Web Push certificates). Mientras esté vacía, el botón solo
    activa los avisos locales con la app abierta. El token se guarda en
    users/{uid}/fcmTokens/{token}; el cron lo usa para mandar los avisos. */
-const FCM_VAPID_KEY = "";
+const FCM_VAPID_KEY = "BGGBsJKxKFp8gpR2qAkzza3XjFsGMsYaNas1hQ5Bpvlnsq_WOCSAxt1MYWB80VsHObdAC9kiheGVj1R4FPu8xfk";
 function say(m) { if (window.toast) window.toast(m); }
 RDP_SYNC.enablePush = async function () {
   if (!FCM_VAPID_KEY) { say("Falta la clave VAPID de FCM: se activa cuando se configure en la consola"); return false; }
