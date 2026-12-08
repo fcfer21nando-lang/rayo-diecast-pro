@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v3.66 (arreglo del cron de precios)
+
+- **Arreglo:** la primera corrida real del cron `/api/cron/refresh-prices` (08/12/2026 ~05:25 PST) terminó en error 500 sin usar créditos de API.SH: buscaba `catalog-index.json` dentro de `api/cron/` cuando vive en `api/`. Ruta corregida a `../catalog-index.json`; el módulo ahora carga sin error (probado localmente). La próxima corrida es el 09/12/2026 05:00 PST; ahí se verifica que escriba precios en vivo.
+- Sin cambios en la app: mismos 340 entradas, 321 tarjetas, 58 sets, 249 con guía. FOTOS.txt: 322.
+- **Versión:** V3.66, caché `rayo-diecast-v3.66`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.65 (comparar precios, etiquetas en formulario, vuelo al garaje)
 
 Correcciones sobre la v3.64, sin tocar calendario, oscuro, bento, vistas ni cuadrícula/lista.

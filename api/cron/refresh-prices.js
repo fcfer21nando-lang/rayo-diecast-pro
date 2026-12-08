@@ -12,7 +12,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const INDEX = JSON.parse(fs.readFileSync(path.join(__dirname, "catalog-index.json"), "utf8"));
+const INDEX = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "catalog-index.json"), "utf8"));
 const BY_ID = new Map(INDEX.map((c) => [c.id, c]));
 const FREE_CREDITS_PER_MONTH = 1000;
 const REVIEW_GAP_MS = 2 * 24 * 3600 * 1000;
