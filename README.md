@@ -1,3 +1,19 @@
+# Rayo Diecast Pro — v3.64 (paquete visual, Parte 2)
+
+Construida sobre la v3.63.
+
+- **Modo oscuro como base.** La app nace en oscuro con acento rojo/naranja Hot Wheels; el modo claro quedó como opción en Configuración (se recuerda tu elección).
+- **Cristal solo donde importa.** Vidrio esmerilado en la barra de navegación de abajo, en las fichas que se abren y en las alertas. Nunca sobre el texto principal.
+- **Pantalla principal en bloques (bento).** Bloque grande con el valor total del garaje, bloque con cuántos te faltan del set que estás cazando, bloque del próximo lanzamiento y accesos chicos a Cacería y Deseos. Todo de un vistazo.
+- **Animaciones que confirman.** La foto de la ficha crece al abrir; al dar + el carro vuela hasta el garaje y el contador rebota; las tarjetas entran en cascada; deslizar un carro lo mueve con el dedo y se inclina (izquierda borra con confirmación, derecha marca “para intercambio”, si sueltas antes regresa); completar un set o encontrar un TH/STH celebra con palomita dibujada y vibración corta. Animaciones cortas (menos de 600 ms).
+- **Vistas guardadas completas.** Cada vista guarda su filtro, su orden y si se ve en cuadrícula o lista; se abre con un toque.
+- **Etiquetas con color.** regalo, para intercambio, repetido y grail; un carro puede tener varias, se ponen desde su ficha y buscar por etiqueta trae todos los que la tienen.
+- **Listas inteligentes.** TH que me faltan, Bajaron esta semana y Más de $20, siempre al día sin llenarlas a mano.
+- **Cuadrícula o lista.** Botón para pasar de fotos a lista con detalles (precio, condición, dónde está guardado).
+- **Ordenar y seleccionar varios.** Arrastra desde ⠿ para ordenar a tu gusto (orden Manual) y selecciona varios para etiquetarlos, moverlos de caja o borrarlos en un solo paso.
+- **Conteos sin cambio:** 340 entradas, 321 tarjetas, 58 sets, 249 con guía. FOTOS.txt: 322.
+- **Versión:** V3.64, caché `rayo-diecast-v3.64`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.63 (calendario de lanzamientos + comparar precios por tienda)
 
 Construida sobre la v3.62. Parte 1 pedida por Fernando: saber qué viene antes de ir a la tienda y comparar precios entre tiendas sin inventar datos.
