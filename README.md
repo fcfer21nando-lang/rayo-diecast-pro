@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.68 (filtros que se guardan, agrupar por tienda)
+
+- **💊 Los filtros de Cacería se guardan al recargar.** F&F + Me falta + En tienda (o la combinación que dejes) sigue activa con sus pastillitas al volver a abrir la app; se guarda en los datos locales como el resto.
+- **🏪 Agrupar por tienda.** En Cacería y en el garaje, nueva opción “Agrupar por tienda” usando la tienda donde se vio o se compró cada carro (Target, Walmart…); los que no tienen tienda registrada van a “Sin tienda registrada”. La agrupación elegida se guarda al recargar.
+- Sin romper búsquedas recientes, sugerencias, filtros combinados, agrupar, aviso de duplicados ni modo cacería. Conteos sin cambio: 340/321/58, 249 con guía. FOTOS.txt: 322.
+- **Versión:** V3.68, caché `rayo-diecast-v3.68`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.67 (búsquedas, filtros, agrupar, duplicados, agregar varios)
 
 - **🕘 Búsquedas recientes y sugerencias.** Al tocar la barra de búsqueda (garaje, cacería y catálogo) salen las últimas búsquedas para tocar una y volver sin escribir; al escribir sugiere por nombre, código Toy y serie (escribe “JHW” y sugiere el Supra JHW78).
