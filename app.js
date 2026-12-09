@@ -149,6 +149,8 @@ const HUNT_FILTER_LABELS={in:"🛒 En tienda",wish:"♥ Deseos",missing:"Me falt
 function renderHuntPills(){let box=$("huntPills");if(!box)return;
   box.innerHTML=[...huntFiltersCur].map(k=>`<button type="button" class="chip pill" data-huntpill="${k}">${HUNT_FILTER_LABELS[k]||k} ✕</button>`).join("");
   box.querySelectorAll("[data-huntpill]").forEach(b=>b.onclick=()=>{huntFiltersCur.delete(b.dataset.huntpill);saveHuntFilters();syncHuntFilterButtons();
+renderHunt()})}
+function syncHuntFilterButtons(){document.querySelectorAll("[data-huntfilter]").forEach(b=>{let k=b.dataset.huntfilter;b.classList.toggle("active",k==="all"?!huntFiltersCur.size:huntFiltersCur.has(k))})}
 if($("packCompareBtn"))$("packCompareBtn").onclick=()=>{let el=$("packCompare");el.innerHTML=packCompareHtml();el.classList.toggle("hidden")};
 document.addEventListener("click",async e=>{
   if(e.target&&e.target.id==="packAlertBtn"){
@@ -161,8 +163,7 @@ document.addEventListener("click",async e=>{
     toast("🔔 Alerta puesta: te aviso si "+c.name+" baja de "+money(v));
     openCarDetail(c.id);
   }
-});renderHunt()})}
-function syncHuntFilterButtons(){document.querySelectorAll("[data-huntfilter]").forEach(b=>{let k=b.dataset.huntfilter;b.classList.toggle("active",k==="all"?!huntFiltersCur.size:huntFiltersCur.has(k))})}
+});
 let huntModeOn=false,huntModeAdded=[];
 function updateHuntModeUI(){let b=$("huntModeBtn"),c=$("huntModeCount"),d=$("huntModeDone");
   if(b)b.textContent=huntModeOn?"🎯 Modo cacería ACTIVO":"🎯 Modo cacería: agregar varios";
@@ -410,7 +411,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.70";
+const APP_VERSION="3.71";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}
@@ -878,7 +879,7 @@ function wireCloudBtn(){let b=$("cloudBtn");if(!b)return;b.onclick=()=>{if(windo
 
 /* v3.60: fotos del pack (cerrada/abierta) — toque o deslizar cambia, puntitos indican */
 function packPhotoShow(ph,idx){let cat=(window.CATALOG||[]).find(x=>x.id===ph.getAttribute("data-packphotos"));if(!cat||!cat.photos||cat.photos.length<2)return;idx=((idx%cat.photos.length)+cat.photos.length)%cat.photos.length;ph.setAttribute("data-idx",idx);let img=ph.querySelector("img");if(img)img.src=cat.photos[idx];ph.querySelectorAll(".packdots i").forEach((d,i)=>d.classList.toggle("on",i===idx))}
-document.addEventListener("click",function(e){let ph=e.target.closest?e.target.closest("[data-packphotos]"):null;if(!ph)return;if(typeof batchMode!=="undefined"&&batchMode)return;if(typeof setBatchMode!=="undefined"&&setBatchMode)return;if(ph._swipedAt&&Date.now()-ph._swipedAt<400)return;e.stopPropagation();e.preventDefault();let dot=e.target.closest(".packdots i");if(dot)packPhotoShow(ph,[...ph.querySelectorAll(".packdots i")].indexOf(dot));else packPhotoShow(ph,(+ph.getAttribute("data-idx")||0)+1)},true);
+document.addEventListener("click",function(e){let ph=e.target.closest?e.target.closest("[data-packphotos]"):null;if(!ph)return;if(typeof batchMode!=="undefined"&&batchMode)return;if(typeof setBatchMode!=="undefined"&&setBatchMode)return;if(ph._swipedAt&&Date.now()-ph._swipedAt<400)return;e.stopPropagation();e.preventDefault();if(!ph.classList.contains("detailpack")){openCarDetail(ph.getAttribute("data-packphotos"));return}let dot=e.target.closest(".packdots i");if(dot)packPhotoShow(ph,[...ph.querySelectorAll(".packdots i")].indexOf(dot));else packPhotoShow(ph,(+ph.getAttribute("data-idx")||0)+1)},true);
 let _packTouch=null;
 document.addEventListener("touchstart",function(e){let ph=e.target.closest?e.target.closest("[data-packphotos]"):null;_packTouch=ph?{ph:ph,x:e.touches[0].clientX}:null},{passive:true});
 document.addEventListener("touchend",function(e){if(!_packTouch)return;let ph=_packTouch.ph,dx=e.changedTouches[0].clientX-_packTouch.x;_packTouch=null;if(Math.abs(dx)<30)return;packPhotoShow(ph,(+ph.getAttribute("data-idx")||0)+(dx<0?1:-1));ph._swipedAt=Date.now()},{passive:true});

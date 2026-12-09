@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.71 (arreglos: Comparar packs, alerta en ficha, abrir ficha del pack)
+
+- **📦 Comparar packs funciona.** El botón de Sets abre los 3 packs lado a lado con el más barato y el Suki rosa marcados. (El cableado había quedado dentro de otra función y nunca se activaba.)
+- **🔔 PONER ALERTA guarda la meta.** Escribir el precio en la ficha del pack y pulsar guarda el deseo con meta, muestra la alerta activa en la ficha y dispara la campana si ya está en tu precio.
+- **👆 Tocar la foto/tarjeta del pack abre su ficha** en catálogo, Sets y Cacería; dentro de la ficha, tocar la foto sigue cambiando caja cerrada/abierta.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.71, caché `rayo-diecast-v3.71`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.70 (precio en vivo de packs, comparar packs, alerta 2024)
 
 - **💲 Precio en vivo de cada pack.** Solo ventas del pack completo caja cerrada, nunca carros sueltos. Verificado 08/12/2026 en eBay: 2024 HVX27 mediana $65 (1 venta, 24/04/2026); 2025 JCT92 mediana $41.39 (3 ventas, $28–$48.99, última 24/05/2026); 2026 JMH16 sin ventas verificadas = “sin ventas recientes”, sin inventar precio. La tabla COMPARAR PRECIOS de la ficha lo muestra con fuente y fecha.
