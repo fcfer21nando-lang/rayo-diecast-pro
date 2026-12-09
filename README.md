@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.78 (sugerencias sin tapar, primera tarjeta completa)
+
+- **🔎 Desplegable de sugerencias debajo de las pastillitas**, siempre visibles y tocables por encima; scroll interno con muchas.
+- **👆 Al tocar/enfocar el buscador con texto ya escrito, las sugerencias vuelven a salir** sin reescribir.
+- **🃏 Primera tarjeta completa en la primera pantalla**: con el resumen minimizado se ocultan héroe y tarjetas de valor (mejora aprobada; vuelven con MOSTRAR RESUMEN).
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.78, caché `rayo-diecast-v3.78`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.77 (buscar sin saltar, sugerencias del garaje, diálogo duplicado)
 
 - **🔎 Buscar desde la barra fija sin saltar al inicio**; sugerencias con scroll interno, se cierran al bajar (mejora aprobada) y no tapan las pastillitas.
