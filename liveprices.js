@@ -122,5 +122,10 @@ window.LIVE_PRICES = {
 window.STORE_SALES = {
   /* Venta real completada en eBay, verificada 08/12/2026: Supra Chase JHW78
      vendido el 14/11/2026 en $45.49 + $7.49 de envío = $52.98 entregado. */
-  "supra-chase": { "eBay": { median: 45.49, low: 45.49, high: 45.49, n: 1, delivered: 52.98, fetched: "2026-12-08", source: "eBay, venta completada", lastSale: "2026-11-14" } }
+  "supra-chase": { "eBay": { median: 45.49, low: 45.49, high: 45.49, n: 1, delivered: 52.98, fetched: "2026-12-08", source: "eBay, venta completada", lastSale: "2026-11-14" } },
+  /* Packs completos caja cerrada, ventas completadas eBay verificadas 08/12/2026.
+     HVX27: 1 venta $65 (24/04/2026). JCT92: 3 ventas $28 / $41.39 / $48.99.
+     JMH16: sin ventas verificadas del pack completo = sin registro. */
+  "pack-hvx27-10pack": { "eBay": { median: 65, low: 65, high: 65, n: 1, fetched: "2026-12-08", source: "eBay, venta completada del pack completo", lastSale: "2026-04-24" } },
+  "pack-jct92-10pack": { "eBay": { median: 41.39, low: 28, high: 48.99, n: 3, fetched: "2026-12-08", source: "eBay, ventas completadas del pack completo", lastSale: "2026-05-24" } }
 };

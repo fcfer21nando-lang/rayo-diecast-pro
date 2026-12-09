@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.70 (precio en vivo de packs, comparar packs, alerta 2024)
+
+- **💲 Precio en vivo de cada pack.** Solo ventas del pack completo caja cerrada, nunca carros sueltos. Verificado 08/12/2026 en eBay: 2024 HVX27 mediana $65 (1 venta, 24/04/2026); 2025 JCT92 mediana $41.39 (3 ventas, $28–$48.99, última 24/05/2026); 2026 JMH16 sin ventas verificadas = “sin ventas recientes”, sin inventar precio. La tabla COMPARAR PRECIOS de la ficha lo muestra con fuente y fecha.
+- **📦 Comparar packs.** Botón en Sets: los 3 en columnas con foto, año, código, precio en vivo o sin ventas, guía y sus 10 carros; marca el más barato y el que trae el S2000 rosa de Suki (2024).
+- **🔔 Alerta del 10-pack 2024.** En la ficha del pack: “Avísame si baja de $___”; al bajar el precio en vivo de ese monto sale en el centro de alertas y la campana, una sola vez por cambio, igual que los carros sueltos.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.70, caché `rayo-diecast-v3.70`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.69 (10-pack 2024 y 2026, búsqueda y fotos del pack)
 
 - **📦 Los 10-pack que faltaban.** 10-pack 2024 (HVX27) con el S2000 rosa de Suki y 10-pack 2026 (JMH16, Tokyo Drift + Dream Lineup), cada uno como una sola tarjeta de pack con sus 10 carros adentro como lista, foto real de la caja cerrada y de la abierta. Sin guía ni precio en vivo inventados: sin estimar. El décimo carro del 2024 es el 1950 Chevy Fleetline.
