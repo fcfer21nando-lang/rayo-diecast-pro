@@ -444,3 +444,6 @@ body.light .bento .bbig{background:linear-gradient(135deg,#ffe0d6,#fff)}
 .suggestbox button{font-size:12px}
 .grouphead{grid-column:1/-1;font:800 15px 'Barlow Condensed';letter-spacing:1px;color:var(--gold);padding:10px 2px 2px;border-bottom:1px solid var(--line)}
 .pill{display:inline-flex;gap:6px;align-items:center}
+
+.packcaption{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;padding:3px 8px;border-radius:999px}
+.packphotos.detailpack .packdots i{width:11px;height:11px}

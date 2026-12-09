@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.69 (10-pack 2024 y 2026, búsqueda y fotos del pack)
+
+- **📦 Los 10-pack que faltaban.** 10-pack 2024 (HVX27) con el S2000 rosa de Suki y 10-pack 2026 (JMH16, Tokyo Drift + Dream Lineup), cada uno como una sola tarjeta de pack con sus 10 carros adentro como lista, foto real de la caja cerrada y de la abierta. Sin guía ni precio en vivo inventados: sin estimar. El décimo carro del 2024 es el 1950 Chevy Fleetline.
+- **🔎 Buscar “10-pack” sí sale.** La búsqueda encuentra los packs por “10-pack”, “10 pack” y por código (JCT92, HVX27, JMH16) en catálogo, Cacería, Sets y formulario de agregar.
+- **🖼️ La ficha del pack muestra las dos fotos.** Caja cerrada y caja abierta con puntitos, toque o deslizar para cambiar, con letrero que lo indica.
+- Conteos: 342 entradas, 323 tarjetas visibles, 60 sets, 249 con guía, 93 sin estimar. FOTOS.txt: 326.
+- **Versión:** V3.69, caché `rayo-diecast-v3.69`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.68 (filtros que se guardan, agrupar por tienda)
 
 - **💊 Los filtros de Cacería se guardan al recargar.** F&F + Me falta + En tienda (o la combinación que dejes) sigue activa con sus pastillitas al volver a abrir la app; se guarda en los datos locales como el resto.

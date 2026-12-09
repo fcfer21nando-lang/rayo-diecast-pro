@@ -1,4 +1,4 @@
-Fotos del catálogo de Rayo Diecast Pro V3.68 — 322 fotos (solo lista, las imágenes NO están en este repositorio).
+Fotos del catálogo de Rayo Diecast Pro V3.69 — 326 fotos (solo lista, las imágenes NO están en este repositorio).
 Cada línea es la ruta tal como aparece en catalog.js (campo photo).
 
 assets/catalog/180sx.jpg
@@ -205,8 +205,12 @@ assets/catalog/nsx17-re22m5.jpg
 assets/catalog/pack-exotics5-2018.jpg
 assets/catalog/pack-exotics5-2019.jpg
 assets/catalog/pack-hkf08-bundle.jpg
+assets/catalog/pack-hvx27-10pack-open.jpg
+assets/catalog/pack-hvx27-10pack.jpg
 assets/catalog/pack-jct92-10pack-open.jpg
 assets/catalog/pack-jct92-10pack.jpg
+assets/catalog/pack-jmh16-10pack-open.jpg
+assets/catalog/pack-jmh16-10pack.jpg
 assets/catalog/pack-jmn13-brian.jpg
 assets/catalog/pack-motorshow-2022.jpg
 assets/catalog/pantera-racing24.jpg

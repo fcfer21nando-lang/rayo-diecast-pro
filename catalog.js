@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v3.68 — Catálogo de 340 entradas (321 tarjetas: los carros de pack cerrado
+/* RAYO DIECAST PRO v3.69 — Catálogo de 340 entradas (321 tarjetas: los carros de pack cerrado
    se juntan en una sola tarjeta por pack), 58 sets, 249 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
@@ -56,6 +56,8 @@ window.CATALOG=[
 {id:"integra",name:"Acura Integra GSR",series:"Silver Series",casting:"Silver Series 10-pack",variation:"Fast & Furious 10-pack 2025 · Rojo · = JBY40",chase:false,packOnly:true,pack:"10-pack 2025 (JCT92)",singleId:"integra96-course25",guideLow:4,guideHigh:6,photo:"assets/catalog/pack-jct92-10pack.jpg",set:"silver-10",inStores:true},
 {id:"datsun240z",name:"Datsun 240Z Custom",series:"Silver Series",casting:"Silver Series 10-pack",variation:"Fast & Furious 10-pack 2025 · Amarillo · = JBY41",chase:false,packOnly:true,pack:"10-pack 2025 (JCT92)",singleId:"datsun240z-course25",guideLow:4,guideHigh:6,photo:"assets/catalog/pack-jct92-10pack.jpg",set:"silver-10",inStores:true},
 {id:"nova66",name:"1966 Chevrolet Nova",series:"Silver Series",casting:"Silver Series 10-pack",variation:"Fast & Furious 10-pack 2025 · Champán metalflake · = JBY42",chase:false,packOnly:true,pack:"10-pack 2025 (JCT92)",singleId:"nova66-course25",guideLow:4,guideHigh:6,photo:"assets/catalog/pack-jct92-10pack.jpg",set:"silver-10",inStores:true},
+{id:"pack-hvx27-10pack",name:"Fast & Furious 10-pack 2024",series:"Silver Series",casting:"HVX27",variation:"10-pack 2024 · caja cerrada · 10 carros · S2000 rosa de Suki",chase:false,packCard:true,packMembers:["rx7-dom24","s2000-women24","rx8-women24","cayman-women24","gt40-15ff","jetta-decades24","hummer-decades24","lykan-dom24","fleetline-dom24","charger68-dom24"],photo:"assets/catalog/pack-hvx27-10pack.jpg",photos:["assets/catalog/pack-hvx27-10pack.jpg","assets/catalog/pack-hvx27-10pack-open.jpg"],set:"silver-10-2024",inStores:false},
+{id:"pack-jmh16-10pack",name:"Fast & Furious 10-pack 2026",series:"Silver Series",casting:"JMH16",variation:"10-pack 2026 · Tokyo Drift + Dream Lineup · caja cerrada · 10 carros",chase:false,packCard:true,packMembers:["350z-td26","silvia-s15-td26","monte-carlo-td26","road-runner-td26","silvia-s13-td26","impreza-dream26","fleetline-dream26","mustang-custom-dream26","camaro69-dream26","maxima-dream26"],photo:"assets/catalog/pack-jmh16-10pack.jpg",photos:["assets/catalog/pack-jmh16-10pack.jpg","assets/catalog/pack-jmh16-10pack-open.jpg"],set:"silver-10-2026",inStores:true},
 {id:"pack-jct92-10pack",name:"Fast & Furious 10-pack 2025",series:"Silver Series",casting:"JCT92",variation:"10-pack 2025 · caja cerrada · 10 carros",chase:false,packCard:true,packMembers:["supra-silver","eclipse-silver","escort","s2000","db9","fairlane","camaro73","integra","datsun240z","nova66"],guideLow:40,guideHigh:49,photo:"assets/catalog/pack-jct92-10pack.jpg",photos:["assets/catalog/pack-jct92-10pack.jpg","assets/catalog/pack-jct92-10pack-open.jpg"],set:"silver-10",inStores:true},
 {id:"eclipse-faststars",name:"1995 Mitsubishi Eclipse",series:"Premium",casting:"GBW75 · Fast Stars",variation:"Fast Stars 1/5 · Verde · No es el Chase 2026",chase:false,guideLow:30,guideHigh:36,photo:"assets/catalog/eclipse-faststars.jpg",set:"fast-stars",inStores:false},
 {id:"mustang92",name:"1992 Ford Mustang",series:"Premium",casting:"Fast Stars",variation:"Fast Stars 2/5 · Azul verdoso",chase:false,guideLow:8,guideHigh:15,photo:"assets/catalog/mustang92.jpg",set:"fast-stars",inStores:false},
@@ -446,6 +448,8 @@ window.SETS=[
 {id:"tooned-5pack25",name:"Tooned 5-Pack 2025",note:"Pack JBJ85. Fotos en paquete (Hot Wheels Wiki, página Tooned 5-Pack).",members:[{id:"surf-n-turf-tooned25"},{id:"silverado-tooned-5pack25"},{id:"poppa-wheelie-tooned25"},{id:"camaro69-tooned25"},{id:"head-starter-tooned25"}]},
 
 {id:"road-trip",name:"Car Culture · Road Trip",note:"El Chase 0/5 es extra: 5 regulares + 1 Chase.",members:[{id:"4runner-chase"},{id:"landrover-s2"},{id:"subaru-legacy"},{id:"g-class"},{id:"nova-wagon"},{id:"tacoma-trd"}]},
+{id:"silver-10-2024",name:"Silver Series · Fast & Furious 10-pack 2024 (HVX27)",note:"",members:[{id:"rx7-dom24"},{id:"s2000-women24"},{id:"rx8-women24"},{id:"cayman-women24"},{id:"gt40-15ff"},{id:"jetta-decades24"},{id:"hummer-decades24"},{id:"lykan-dom24"},{id:"fleetline-dom24"},{id:"charger68-dom24"}]},
+{id:"silver-10-2026",name:"Silver Series · Fast & Furious 10-pack 2026 (JMH16)",note:"",members:[{id:"350z-td26"},{id:"silvia-s15-td26"},{id:"monte-carlo-td26"},{id:"road-runner-td26"},{id:"silvia-s13-td26"},{id:"impreza-dream26"},{id:"fleetline-dream26"},{id:"mustang-custom-dream26"},{id:"camaro69-dream26"},{id:"maxima-dream26"}]},
 {id:"silver-10",name:"Silver Series · Fast & Furious 10-pack 2025 (JCT92)",note:"",members:[{id:"supra-silver"},{id:"eclipse-silver"},{id:"escort"},{id:"s2000"},{id:"db9"},{id:"fairlane"},{id:"camaro73"},{id:"integra"},{id:"datsun240z"},{id:"nova66"}]},
 {id:"fast-stars",name:"Premium · Fast Stars 2021",note:"",members:[{id:"eclipse-faststars"},{id:"mustang92"},{id:"trackhawk"},{id:"charger-faststars"},{id:"lykan"}]},
 {id:"hkf08",name:"Fast & Furious · Premium Bundle 3 (HKF08, 2023)",note:"",members:[{id:"lightning"},{id:"jetta"},{id:"maxima"},{id:"skyline-bcnr33"},{id:"silvia-s14"}]},
@@ -486,7 +490,7 @@ window.SETS=[
 {id:"silver-fastlife27",name:"Fast & Furious 2027 · Silver Series · Fast Life (JVJ09)",note:"Silver Series 2027, surtido JVJ09.",members:[{id:"audi-quattro-fl27"},{id:"silvia-lb-fl27"},{id:"gtr-nismo-fl27"},{id:"camaro68-fl27"},{id:"challenger-demon-fl27"}]},
 ];
 
-/* v3.68: calendario de próximos lanzamientos. date = fecha oficial confirmada
+/* v3.69: calendario de próximos lanzamientos. date = fecha oficial confirmada
    (null = "Fecha por confirmar", nunca se inventa). window = ventana reportada
    por tiendas/distribuidores, etiquetada como reportada, no oficial. */
 window.RELEASES=[
