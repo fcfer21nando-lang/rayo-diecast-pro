@@ -438,3 +438,9 @@ body.light .bento .bbig{background:linear-gradient(135deg,#ffe0d6,#fff)}
 .tagchecks{display:flex;gap:12px;flex-wrap:wrap}
 .flyclone{box-shadow:0 10px 30px rgba(0,0,0,.55);border:2px solid var(--gold);object-fit:cover;background:#171c24}
 .flyplus{position:fixed;z-index:201;color:#b7e39a;font:800 22px 'Barlow Condensed';pointer-events:none;text-shadow:0 2px 8px #000}
+
+/* v3.67 busquedas, pastillitas, grupos */
+.suggestbox{position:relative;z-index:60;background:var(--panel,#171c24);border:1px solid var(--line);border-radius:10px;padding:6px;display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.suggestbox button{font-size:12px}
+.grouphead{grid-column:1/-1;font:800 15px 'Barlow Condensed';letter-spacing:1px;color:var(--gold);padding:10px 2px 2px;border-bottom:1px solid var(--line)}
+.pill{display:inline-flex;gap:6px;align-items:center}

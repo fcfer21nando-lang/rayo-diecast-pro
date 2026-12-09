@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.67 (búsquedas, filtros, agrupar, duplicados, agregar varios)
+
+- **🕘 Búsquedas recientes y sugerencias.** Al tocar la barra de búsqueda (garaje, cacería y catálogo) salen las últimas búsquedas para tocar una y volver sin escribir; al escribir sugiere por nombre, código Toy y serie (escribe “JHW” y sugiere el Supra JHW78).
+- **💊 Filtros que se combinan y se ven.** En Cacería los filtros se suman: F&F + me falta + en tienda + menos de $10 + deseos, todos a la vez. Los activos se ven como pastillitas arriba y se quita una sola sin borrar las demás.
+- **🗂️ Agrupar por lo que quieras.** Garaje: por serie, año, caja/ubicación o set. Cacería: por serie, año o set. La agrupación elegida se guarda y sigue al recargar.
+- **⚠️ Duplicados a la vista.** Al agregar a mano o con el + un carro que ya está en el garaje, avisa antes de guardar: “Ya tienes N, ¿seguro que quieres otro?”.
+- **🎯 Agregar varios de un jalón.** Botón “Modo cacería: agregar varios” en Cacería: tocas + carro tras carro sin volver al inicio, lleva la cuenta y al terminar da el resumen con los agregados.
+- Conteos sin cambio: 340 entradas, 321 tarjetas, 58 sets, 249 con guía. FOTOS.txt: 322.
+- **Versión:** V3.67, caché `rayo-diecast-v3.67`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.66 (arreglo del cron de precios)
 
 - **Arreglo:** la primera corrida real del cron `/api/cron/refresh-prices` (08/12/2026 ~05:25 PST) terminó en error 500 sin usar créditos de API.SH: buscaba `catalog-index.json` dentro de `api/cron/` cuando vive en `api/`. Ruta corregida a `../catalog-index.json`; el módulo ahora carga sin error (probado localmente). La próxima corrida es el 09/12/2026 05:00 PST; ahí se verifica que escriba precios en vivo.
