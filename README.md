@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v3.72 (la tarjeta del pack en Sets abre su ficha)
+
+- **📦 En Sets, tocar el título o la foto del set 10-pack abre la ficha del pack** (2024 HVX27, 2025 JCT92 y 2026 JMH16), con sus dos fotos, precio en vivo, alerta y lista de 10 carros, igual que en Cacería y catálogo.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.72, caché `rayo-diecast-v3.72`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.71 (arreglos: Comparar packs, alerta en ficha, abrir ficha del pack)
 
 - **📦 Comparar packs funciona.** El botón de Sets abre los 3 packs lado a lado con el más barato y el Suki rosa marcados. (El cableado había quedado dentro de otra función y nunca se activaba.)
