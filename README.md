@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.73 (garaje compacto: filtros en un solo botón)
+
+- **🔎 Garaje desde arriba.** Arriba solo buscador, “?” de ayuda, Orden (visible, mejora aprobada por Fernando) y botón **Filtros** con conteo de activos. La hoja de Filtros guarda series, Chase/regular, agrupar y las pastillas “Solo duplicados” / “Solo con ventas verificadas”. Los filtros activos se ven como pastillitas con ✕.
+- **🧹 Sin “Buscar set…” en el garaje** (sigue en Sets) y sin el párrafo de ayuda de 3 líneas (queda el “?”).
+- Nada se pierde: mismos filtros, mismo guardado de carros.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.73, caché `rayo-diecast-v3.73`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.72 (la tarjeta del pack en Sets abre su ficha)
 
 - **📦 En Sets, tocar el título o la foto del set 10-pack abre la ficha del pack** (2024 HVX27, 2025 JCT92 y 2026 JMH16), con sus dos fotos, precio en vivo, alerta y lista de 10 carros, igual que en Cacería y catálogo.
