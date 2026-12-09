@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.77 (buscar sin saltar, sugerencias del garaje, diálogo duplicado)
+
+- **🔎 Buscar desde la barra fija sin saltar al inicio**; sugerencias con scroll interno, se cierran al bajar (mejora aprobada) y no tapan las pastillitas.
+- **🚗 Sugerencias del garaje solo de carros guardados**; en Cacería/catálogo sigue el catálogo completo.
+- **🃏 Primera tarjeta completa en la primera pantalla**: héroe y tarjetas de valor más compactos.
+- **⚠️ Diálogo de duplicado corregido**: “¿Agregar otro? Ya tienes N…”, botones Cancelar / Agregar duplicado (antes decía Eliminar).
+- **❓ Segundo toque en “?” cierra la ayuda siempre**; título sin solapar con la cabecera fija.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.77, caché `rayo-diecast-v3.77`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.76 (resumen minimizado, buscar sin saltar, barra inferior que se esconde)
 
 - **🧾 Resumen minimizado desde el inicio** en cada apertura, con MOSTRAR/MINIMIZAR RESUMEN.

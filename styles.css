@@ -476,3 +476,9 @@ body{padding-bottom:90px}
 .suggestbox{position:absolute;top:100%;left:0;right:0;max-height:180px;overflow-y:auto}
 #garageHelpBtn{min-width:44px}#filtersBtn{min-width:86px}
 .compactrow button{white-space:nowrap}
+
+.hero{margin:4px 0;padding:6px 12px}.hero h1{font-size:17px}
+.stats article{padding:6px}.stats strong{font-size:17px}
+.heading{margin-bottom:6px}.heading h2{font-size:22px}
+.suggestbox{z-index:35}
+body{scroll-padding-top:150px}
