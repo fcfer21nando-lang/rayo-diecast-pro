@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.79 (héroe oculto con resumen minimizado, panel sin código)
+
+- **🧾 Con el resumen minimizado se ocultan héroe completo y tarjetas de valor**; con MOSTRAR RESUMEN vuelven los dos. La línea minimizada muestra carros y valor total (mejora aprobada).
+- **💲 Panel “Más de $20” sin HTML visible**: muestra solo el valor.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.79, caché `rayo-diecast-v3.79`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.78 (sugerencias sin tapar, primera tarjeta completa)
 
 - **🔎 Desplegable de sugerencias debajo de las pastillitas**, siempre visibles y tocables por encima; scroll interno con muchas.

@@ -486,3 +486,5 @@ body{scroll-padding-top:150px}
 .summary-collapsed .hero,.summary-collapsed .stats{display:none}
 #filterChips{position:relative;z-index:45}
 .suggestbox{top:calc(100% + 34px);z-index:35;max-height:160px;overflow-y:auto}
+
+body.summary-collapsed .hero,body.summary-collapsed .stats{display:none}

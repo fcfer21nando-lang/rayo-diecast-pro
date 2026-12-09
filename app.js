@@ -266,7 +266,7 @@ function smartList(kind){
   smartKindCur=kind;
   let owned=ownedCatalogIds(garageCars),items=[];
   if(kind==="th")items=(window.CATALOG||[]).filter(c=>c.hunt&&!owned.has(c.id)).slice(0,30).map(c=>({c,note:c.hunt==="STH"?"Super Treasure Hunt":"Treasure Hunt"}));
-  else if(kind==="over20")items=garageCars.filter(c=>{let v=currentValueOf(c);return v&&v.value>20}).map(c=>({c:(window.CATALOG||[]).find(x=>x.id===c.catalogId)||c,note:"Vale "+money(currentValueOf(c).value)}));
+  else if(kind==="over20")items=garageCars.filter(c=>{let v=currentValueOf(c);return v&&v.value>20}).map(c=>({c:(window.CATALOG||[]).find(x=>x.id===c.catalogId)||c,note:"Vale $"+currentValueOf(c).value.toFixed(2)}));
   else if(kind==="drops"){let cut=localDate(new Date(Date.now()-7*86400000));
     items=(window.CATALOG||[]).filter(c=>{let lp=livePriceOf(c);if(!lp||!lp.history||lp.history.length<2)return false;let old=lp.history.filter(h=>h.d<=cut).pop()||lp.history[0];return old&&lp.median<old.m}).slice(0,30).map(c=>{let lp=livePriceOf(c);return{c,note:"Ahora "+money(lp.median)}});}
   let titles={th:"🔥 TH que me faltan",drops:"📉 Bajaron esta semana",over20:"💲 Carros de más de $20"};
@@ -408,7 +408,7 @@ $("hideValuesBtnShared").onclick=toggleHideValues;
 /* v3.61: minimizar/mostrar el resumen del garaje (se recuerda y se sincroniza) */
 const HOME_SUMMARY_KEY="rdp_home_summary_collapsed";
 let homeSummaryCollapsed=true;
-function applyHomeSummary(){let g=$("garage"),b=$("homeSummaryToggle");if(g)g.classList.toggle("summary-collapsed",homeSummaryCollapsed);if(b){b.textContent=homeSummaryCollapsed?"▸ Mostrar resumen":"▾ Minimizar resumen";b.setAttribute("aria-expanded",homeSummaryCollapsed?"false":"true")}try{localStorage.setItem(HOME_SUMMARY_KEY,homeSummaryCollapsed?"1":"0")}catch(e){}}
+function applyHomeSummary(){let g=$("garage"),b=$("homeSummaryToggle");document.body.classList.toggle("summary-collapsed",homeSummaryCollapsed);if(g)g.classList.toggle("summary-collapsed",homeSummaryCollapsed);if(b){let tv=$("finCardValue")?$("finCardValue").textContent:"";let cnt=$("count")?$("count").textContent:"0";b.textContent=homeSummaryCollapsed?("▸ Mostrar resumen · "+cnt+" carros"+(tv?" · vale "+tv:"")):"▾ Minimizar resumen";b.setAttribute("aria-expanded",homeSummaryCollapsed?"false":"true")}try{localStorage.setItem(HOME_SUMMARY_KEY,homeSummaryCollapsed?"1":"0")}catch(e){}}
 function toggleHomeSummary(){homeSummaryCollapsed=!homeSummaryCollapsed;applyHomeSummary()}
 if($("homeSummaryToggle"))$("homeSummaryToggle").onclick=toggleHomeSummary;
 applyHomeSummary();
@@ -418,7 +418,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.78";
+const APP_VERSION="3.79";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}
@@ -577,7 +577,7 @@ function updateGarageSummary(cs,sum,estSum,gain){
   cs.forEach(c=>{let adj=adjustedValueOf(c);
     if(adj){liveSum+=adj.value;if(adj.source==="live")liveN++;else guideN++;if(carTotal(c)>0){paidKnown+=carTotal(c);liveKnown+=adj.value}else noPrice++}});
   let liveGain=liveKnown-paidKnown;/* v3.58: los carros con precio $0 (agregado rápido sin precio) no cuentan en la ganancia: antes $0 se leía como "pagaste $0" y la ganancia salía inflada. */
-  let fi=$("finCardInvested"),fv=$("finCardValue"),fg=$("finCardGain");if(fi)fi.innerHTML=money(sum);if(fv)fv.innerHTML=money(liveSum);if(fg){fg.innerHTML=(liveGain>=0?"+":"−")+money(Math.abs(liveGain));fg.style.color=liveGain>=0?"#b7e39a":"#ff9299"}
+  let fi=$("finCardInvested"),fv=$("finCardValue"),fg=$("finCardGain");if(fi)fi.innerHTML=money(sum);if(fv)fv.innerHTML=money(liveSum);if(fg){fg.innerHTML=(liveGain>=0?"+":"−")+money(Math.abs(liveGain));fg.style.color=liveGain>=0?"#b7e39a":"#ff9299"}if(typeof applyHomeSummary==="function")applyHomeSummary();
   let et=$("estTotal"),eg=$("estGain"),ec=$("estCountText"),egn=$("estGainNote");
   if(et)et.innerHTML=money(liveSum);
   if(eg){eg.innerHTML=(liveGain>=0?"+":"−")+money(Math.abs(liveGain));eg.style.color=liveGain>=0?"#b7e39a":"#ff9299"}
