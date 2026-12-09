@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.75 (buscador fijo bajo el encabezado)
+
+- **📌 Barra fija de verdad.** Buscador, Orden y Filtros quedan pegados bajo el encabezado “RAYO DIECAST” al bajar (antes quedaban escondidos detrás de él), siempre visibles y funcionando; al subir vuelven a su lugar.
+- **🧾 Héroe y resumen compactos desde el inicio** (mejora aprobada, sin saltos al bajar): héroe en una línea y tarjetas de resumen chicas, para ver el primer carro sin bajar 2 pantallas.
+- Sin romper hoja de Filtros, botones en fila, ayuda en “?” ni toggle TH.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.75, caché `rayo-diecast-v3.75`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.74 (garaje: buscador fijo, hoja de filtros, botones en fila)
 
 - **📌 Buscador fijo arriba** (mejora aprobada): buscador, Orden y Filtros quedan pegados bajo el encabezado al bajar; héroe colapsado en una línea.

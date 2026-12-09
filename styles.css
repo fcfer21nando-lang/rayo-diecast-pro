@@ -464,3 +464,8 @@ body.light .bento .bbig{background:linear-gradient(135deg,#ffe0d6,#fff)}
 .filterssheet{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--panel,#171c24);border-radius:18px 18px 0 0;padding:14px;box-shadow:0 -8px 30px rgba(0,0,0,.5);max-height:75vh;overflow:auto}
 .sheethead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
 .compactrow{flex-wrap:nowrap;overflow-x:auto}.compactrow button{flex:1;white-space:nowrap;font-size:12px;padding:8px 4px}
+
+.garagetop{top:79px;z-index:40}
+.hero{margin:8px 0;padding:10px 14px}.hero:after{display:none}
+.stats{margin:8px 0}.stats article{padding:8px}.stats strong{font-size:20px;margin-top:2px}
+.homepanel{padding:8px;margin:6px 0}
