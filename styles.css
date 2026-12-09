@@ -469,3 +469,10 @@ body.light .bento .bbig{background:linear-gradient(135deg,#ffe0d6,#fff)}
 .hero{margin:8px 0;padding:10px 14px}.hero:after{display:none}
 .stats{margin:8px 0}.stats article{padding:8px}.stats strong{font-size:20px;margin-top:2px}
 .homepanel{padding:8px;margin:6px 0}
+
+#bottomNav{transition:transform .25s}
+body{padding-bottom:90px}
+.garagetop{position:sticky}
+.suggestbox{position:absolute;top:100%;left:0;right:0;max-height:180px;overflow-y:auto}
+#garageHelpBtn{min-width:44px}#filtersBtn{min-width:86px}
+.compactrow button{white-space:nowrap}

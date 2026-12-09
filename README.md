@@ -1,3 +1,12 @@
+# Rayo Diecast Pro — v3.76 (resumen minimizado, buscar sin saltar, barra inferior que se esconde)
+
+- **🧾 Resumen minimizado desde el inicio** en cada apertura, con MOSTRAR/MINIMIZAR RESUMEN.
+- **🔎 Buscar desde la barra fija sin saltar al inicio**; sugerencias en desplegable de altura fija con scroll interno, sin estirar la barra.
+- **⬇️ Barra inferior se esconde al bajar y reaparece al subir** (mejora aprobada en vez de quitarla), con espacio abajo para que la última tarjeta se vea completa.
+- Extras: “?” y Filtros más anchos, TH en una línea, contador de seleccionados se limpia tras borrar en masa, segundo toque en “?” cierra la ayuda.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.76, caché `rayo-diecast-v3.76`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.75 (buscador fijo bajo el encabezado)
 
 - **📌 Barra fija de verdad.** Buscador, Orden y Filtros quedan pegados bajo el encabezado “RAYO DIECAST” al bajar (antes quedaban escondidos detrás de él), siempre visibles y funcionando; al subir vuelven a su lugar.

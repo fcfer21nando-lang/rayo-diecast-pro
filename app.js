@@ -166,7 +166,8 @@ document.addEventListener("click",async e=>{
 });
 if($("filtersBtn"))$("filtersBtn").onclick=()=>$("filtersSheet").classList.toggle("hidden");
 if($("filtersClose"))$("filtersClose").onclick=()=>$("filtersSheet").classList.add("hidden");
-if($("garageHelpBtn"))$("garageHelpBtn").onclick=()=>toast("Busca carros que YA guardaste. Desliza un carro: izquierda borrar, derecha para intercambio.");
+let _helpOpen=false;if($("garageHelpBtn"))$("garageHelpBtn").onclick=()=>{_helpOpen=!_helpOpen;if(!_helpOpen){let t=$("toast");if(t)t.classList.remove("show");return}toast("Busca carros que YA guardaste. Desliza un carro: izquierda borrar, derecha para intercambio.")};
+let _lastY=0;window.addEventListener("scroll",()=>{let y=window.scrollY,bn=$("bottomNav");if(bn)bn.style.transform=(y>_lastY&&y>300)?"translateY(120%)":"";_lastY=y},{passive:true});
 let huntModeOn=false,huntModeAdded=[];
 function updateHuntModeUI(){let b=$("huntModeBtn"),c=$("huntModeCount"),d=$("huntModeDone");
   if(b)b.textContent=huntModeOn?"🎯 Modo cacería ACTIVO":"🎯 Modo cacería: agregar varios";
@@ -272,7 +273,7 @@ function smartList(kind){
   panel.innerHTML=`<h3>${titles[kind]}</h3>`+(items.length?items.map(x=>`<div class="moverrow"><span>${esc(x.c.name)}</span><span class="hint">${esc(x.note)}</span></div>`).join(""):'<p class="hint">Nada por ahora. Esta lista se llena sola.</p>');
   panel.classList.remove("hidden");
 }
-async function bulkApply(fn){let cs=await all("cars");for(let c of cs){if(selectedCars.has(c.id)){await fn(c)}}selectedCars.clear();await refresh()}
+async function bulkApply(fn){let cs=await all("cars");for(let c of cs){if(selectedCars.has(c.id)){await fn(c)}}selectedCars.clear();updateBulkBar();await refresh()}
 function wireVisual64(){
   let td=$("themeDarkBtn"),tl=$("themeLightBtn");
   if(td)td.onclick=()=>{applyTheme("dark");toast("Modo oscuro (base)")};
@@ -406,7 +407,7 @@ $("hideValuesBtnShared").onclick=toggleHideValues;
 
 /* v3.61: minimizar/mostrar el resumen del garaje (se recuerda y se sincroniza) */
 const HOME_SUMMARY_KEY="rdp_home_summary_collapsed";
-let homeSummaryCollapsed=false;try{homeSummaryCollapsed=localStorage.getItem(HOME_SUMMARY_KEY)==="1"}catch(e){}
+let homeSummaryCollapsed=true;
 function applyHomeSummary(){let g=$("garage"),b=$("homeSummaryToggle");if(g)g.classList.toggle("summary-collapsed",homeSummaryCollapsed);if(b){b.textContent=homeSummaryCollapsed?"▸ Mostrar resumen":"▾ Minimizar resumen";b.setAttribute("aria-expanded",homeSummaryCollapsed?"false":"true")}try{localStorage.setItem(HOME_SUMMARY_KEY,homeSummaryCollapsed?"1":"0")}catch(e){}}
 function toggleHomeSummary(){homeSummaryCollapsed=!homeSummaryCollapsed;applyHomeSummary()}
 if($("homeSummaryToggle"))$("homeSummaryToggle").onclick=toggleHomeSummary;
@@ -417,7 +418,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.75";
+const APP_VERSION="3.76";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}
@@ -822,7 +823,7 @@ $("wishCatalogSearch").oninput=()=>{wishCatalogShown=20;renderWishCatalog()};
 $("wishClearCatalog").onclick=()=>{selectedWishCatalog=null;$("wishCatalogSelected").textContent="";$("wishName").value="";$("wishSeries").value="";$("wishTarget").value="";renderWishCatalog();toast("Selección quitada")};
 $("addWish").onclick=()=>{selectedWishCatalog=null;wishCatalogShown=20;$("wishCatalogSearch").value="";$("wishCatalogSelected").textContent="";renderWishCatalog();$("wishModal").showModal()};
 $("closeWish").onclick=$("cancelWish").onclick=()=>$("wishModal").close();let wishSaving=false;async function saveWishForm(){if(wishSaving)return;wishSaving=true;let btn=$("saveWishBtn");if(btn)btn.disabled=true;try{let name=($("wishName").value||"").trim();if(!name){toast("Escribe el modelo que buscas");return}await put("wishes",{id:uid(),name:name,series:($("wishSeries").value||"").trim(),target:$("wishTarget").value===""?null:+$("wishTarget").value,catalogId:selectedWishCatalog});selectedWishCatalog=null;$("wishName").value="";$("wishSeries").value="";$("wishTarget").value="";$("wishCatalogSelected").textContent="";$("wishModal").close();refresh();toast("Objetivo guardado")}catch(e){console.error("saveWishForm:",e);toast("No se pudo guardar el objetivo. Intenta de nuevo.")}finally{wishSaving=false;if(btn)btn.disabled=false}}$("wishForm").onsubmit=e=>{e.preventDefault();saveWishForm()};/* v3.58: un solo manejador (el submit; el botón es type=submit). Antes onclick + onsubmit llamaban dos veces y la segunda se descartaba en silencio. */
-$("search").oninput=async()=>renderCars(await all("cars"));$("condition").onchange=()=>{renderComps();applyEstSuggestion()};$("estValue").oninput=()=>{estManual=true;estSourceCur="manual";let v=$("estValue").value;if(v===""||+v<=0){$("estSource").textContent="Sin estimar — agrega comparables de ventas o escribe el valor."}else if(!$("estSource").textContent.startsWith("Valor guardado")){$("estSource").textContent="Valor escrito por ti — se guardará así."}};["filter","filterChase","filterSet","sortBy"].forEach(id=>{$(id).onchange=async()=>renderCars(await all("cars"))});["filterDup","filterMarket"].forEach(id=>{$(id).onchange=async()=>renderCars(await all("cars"))});$("setSearch").oninput=()=>renderSets(garageCars);$("wishFilter").onchange=async()=>{wishFilterCur=$("wishFilter").value;renderWishes(await all("wishes"))};
+$("search").oninput=async()=>{let y=window.scrollY;await renderCars(await all("cars"));window.scrollTo(0,y)};$("condition").onchange=()=>{renderComps();applyEstSuggestion()};$("estValue").oninput=()=>{estManual=true;estSourceCur="manual";let v=$("estValue").value;if(v===""||+v<=0){$("estSource").textContent="Sin estimar — agrega comparables de ventas o escribe el valor."}else if(!$("estSource").textContent.startsWith("Valor guardado")){$("estSource").textContent="Valor escrito por ti — se guardará así."}};["filter","filterChase","filterSet","sortBy"].forEach(id=>{$(id).onchange=async()=>renderCars(await all("cars"))});["filterDup","filterMarket"].forEach(id=>{$(id).onchange=async()=>renderCars(await all("cars"))});$("setSearch").oninput=()=>renderSets(garageCars);$("wishFilter").onchange=async()=>{wishFilterCur=$("wishFilter").value;renderWishes(await all("wishes"))};
 document.querySelectorAll("[data-setfilter]").forEach(b=>b.onclick=()=>{setFilter=b.dataset.setfilter;document.querySelectorAll("[data-setfilter]").forEach(x=>x.classList.toggle("active",x===b));renderSets(garageCars)});/* ===== v3.42 NAVEGACIÓN (5 principales + Más; Colecciones/Finanzas viven en Garaje) ===== */
 function showView(id){if(id==="collections"){showView("garage");setTimeout(()=>{let el=$("garageViews");if(el){try{el.scrollIntoView({block:"start"})}catch(e){}}},60);return}document.querySelectorAll(".view").forEach(v=>v.classList.toggle("hidden",v.id!==id));document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab===id));let mm=$("moreMenu");if(mm)mm.classList.add("hidden");try{document.documentElement.scrollTop=0;document.body.scrollTop=0}catch(e){}}
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>showView(b.dataset.tab));
