@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.74 (garaje: buscador fijo, hoja de filtros, botones en fila)
+
+- **📌 Buscador fijo arriba** (mejora aprobada): buscador, Orden y Filtros quedan pegados bajo el encabezado al bajar; héroe colapsado en una línea.
+- **🗂️ Filtros como hoja desde abajo** con botón de cerrar; al cerrarla se ven las pastillitas activas.
+- **🔘 Botones en una sola fila compacta**: Lista, Seleccionar varios, TH que me faltan y demás listas.
+- **❓ Ayuda solo en el “?”** junto al buscador.
+- **🔥 TH que me faltan se cierra al tocarlo de nuevo** (igual las otras listas).
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.74, caché `rayo-diecast-v3.74`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.73 (garaje compacto: filtros en un solo botón)
 
 - **🔎 Garaje desde arriba.** Arriba solo buscador, “?” de ayuda, Orden (visible, mejora aprobada por Fernando) y botón **Filtros** con conteo de activos. La hoja de Filtros guarda series, Chase/regular, agrupar y las pastillas “Solo duplicados” / “Solo con ventas verificadas”. Los filtros activos se ven como pastillitas con ✕.

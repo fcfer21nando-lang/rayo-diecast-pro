@@ -165,7 +165,8 @@ document.addEventListener("click",async e=>{
   }
 });
 if($("filtersBtn"))$("filtersBtn").onclick=()=>$("filtersSheet").classList.toggle("hidden");
-if($("garageHelpBtn"))$("garageHelpBtn").onclick=()=>toast("Este buscador solo busca carros que YA guardaste en tu garaje. Para agregar uno nuevo, dale a ＋ Agregar.");
+if($("filtersClose"))$("filtersClose").onclick=()=>$("filtersSheet").classList.add("hidden");
+if($("garageHelpBtn"))$("garageHelpBtn").onclick=()=>toast("Busca carros que YA guardaste. Desliza un carro: izquierda borrar, derecha para intercambio.");
 let huntModeOn=false,huntModeAdded=[];
 function updateHuntModeUI(){let b=$("huntModeBtn"),c=$("huntModeCount"),d=$("huntModeDone");
   if(b)b.textContent=huntModeOn?"🎯 Modo cacería ACTIVO":"🎯 Modo cacería: agregar varios";
@@ -257,8 +258,11 @@ function celebrate(msg){
   d.innerHTML=`<div class="cbox"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><path d="M38 62 L54 78 L84 44"/></svg><div>${esc(msg)}</div></div>`;
   document.body.appendChild(d);setTimeout(()=>d.remove(),1600);
 }
+let smartKindCur=null;
 function smartList(kind){
   let panel=$("smartPanel");if(!panel)return;
+  if(smartKindCur===kind&&!panel.classList.contains("hidden")){panel.classList.add("hidden");smartKindCur=null;return}
+  smartKindCur=kind;
   let owned=ownedCatalogIds(garageCars),items=[];
   if(kind==="th")items=(window.CATALOG||[]).filter(c=>c.hunt&&!owned.has(c.id)).slice(0,30).map(c=>({c,note:c.hunt==="STH"?"Super Treasure Hunt":"Treasure Hunt"}));
   else if(kind==="over20")items=garageCars.filter(c=>{let v=currentValueOf(c);return v&&v.value>20}).map(c=>({c:(window.CATALOG||[]).find(x=>x.id===c.catalogId)||c,note:"Vale "+money(currentValueOf(c).value)}));
@@ -413,7 +417,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.73";
+const APP_VERSION="3.74";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}

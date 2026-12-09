@@ -458,3 +458,9 @@ body.light .bento .bbig{background:linear-gradient(135deg,#ffe0d6,#fff)}
 .pillcheck{border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
 .pillcheck:has(input:checked){background:var(--accent,#e33);color:#fff}
 .pillcheck input{display:none}
+
+.hero{padding:6px 0}.hero h1{font-size:20px;display:inline}.hero h1 br{display:none}.hero p{display:none}
+.garagetop{position:sticky;top:0;z-index:30;background:var(--bg,#0d1117);padding:6px 0}
+.filterssheet{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--panel,#171c24);border-radius:18px 18px 0 0;padding:14px;box-shadow:0 -8px 30px rgba(0,0,0,.5);max-height:75vh;overflow:auto}
+.sheethead{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.compactrow{flex-wrap:nowrap;overflow-x:auto}.compactrow button{flex:1;white-space:nowrap;font-size:12px;padding:8px 4px}
