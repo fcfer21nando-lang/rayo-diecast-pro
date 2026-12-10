@@ -40,8 +40,9 @@ function cleanSales(car, items) {
     const text = ((it.name || "") + " " + (it.description || "")).toLowerCase();
     const ntext = norm(it.name || "") + " " + norm(it.description || "");
     if (isLot(text)) continue;
-    if (code && !ntext.includes(code)) continue;
-    if (!nameWords.every((w) => ntext.includes(w))) continue;
+    const hasCode = code && ntext.includes(code);
+    const hasName = nameWords.every((w) => ntext.includes(w));
+    if (!hasCode && !hasName) continue;
     if (car.chase && !/spectraflame|chase/.test(text)) continue;
     out.push({ price: +it.price, url: it.url || "", title: it.name || "", createdAt: it.created_at || null, id: String(it.id || "") });
   }
@@ -110,7 +111,7 @@ module.exports = async (req, res) => {
     const creditsLeft = () => FREE_CREDITS_PER_MONTH - creditsUsed;
 
     const users = await a.auth().listUsers(1000);
-    let reviewed = 0, updated = 0, alertsQueued = 0, quotaNote = "";
+    let reviewed = 0, updated = 0, alertsQueued = 0, quotaNote = ""; const audit = [];
     const perUserAlerts = [];
 
     for (const user of users.users || []) {
@@ -147,7 +148,7 @@ module.exports = async (req, res) => {
         let result;
         try { result = await apishSearch(car); } catch (e) { console.warn("API.SH falló para " + item.id + ":", e.message); continue; }
         creditsUsed += result.credits || 1;
-        const sales = cleanSales(car, result.items);
+        const sales = cleanSales(car, result.items); audit.push({ id: item.id, found: (result.items || []).length, clean: sales.length });
         const prev = prevDocs[item.id] || null;
         if (sales.length < 2) continue; // Regla de la app: la guía (y el en vivo) solo cambian con 2+ ventas limpias
         const prices = sales.map((s) => s.price);
@@ -219,7 +220,7 @@ module.exports = async (req, res) => {
 
     const nextRunAt = new Date(Date.now() + REVIEW_GAP_MS).toISOString();
     await metaRef.set({
-      lastRunAt: new Date().toISOString(), nextRunAt, reviewed, updated,
+      lastRunAt: new Date().toISOString(), nextRunAt, reviewed, updated, audit,
       creditsUsed, creditsMonth: month,
       quotaNote: quotaNote || ("Cupo gratis de API.SH: " + creditsLeft() + " de 1,000 créditos este mes."),
     }, { merge: true });

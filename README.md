@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.80 (arreglo del filtro de precios en vivo)
+
+- **💲 Filtro de ventas limpias corregido**: acepta código Toy # **o** nombre completo (antes exigía los dos y casi todo se descartaba: 32 revisados, 0 actualizados el 2026-12-09). Chase sigue exigiendo Spectraflame/Chase, lotes fuera, 2+ ventas para actualizar.
+- **🧾 Auditoría por carro** en meta/priceReview: resultados encontrados vs ventas limpias.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.80, caché `rayo-diecast-v3.80`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.79 (héroe oculto con resumen minimizado, panel sin código)
 
 - **🧾 Con el resumen minimizado se ocultan héroe completo y tarjetas de valor**; con MOSTRAR RESUMEN vuelven los dos. La línea minimizada muestra carros y valor total (mejora aprobada).
