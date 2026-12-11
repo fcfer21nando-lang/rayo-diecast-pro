@@ -1,3 +1,14 @@
+# Rayo Diecast Pro — v3.84 (precio en vivo de 5 sets Fast & Furious)
+
+- **📈 Precio en vivo por set** (eBay, ventas vendidas, set completo de 5 nuevo, EE. UU., sin envío, últimos 90 días al 11/12/2026), en la tarjeta de Sets con mediana, rango, ventas y última venta:
+  - Premium 2027 Mix 1 (S): $54.99, $49.99–$69.99, 6 ventas, última 10/12/2026.
+  - Fast Tuners 2020: $115.34, $109.00–$120.00, 4 ventas, última 19/11/2026.
+  - Full Force 2020: $93.38, $75.99–$120.00, 8 ventas, última 11/12/2026 (tarjetas y caja sellada juntas).
+  - Brian O'Conner Bundle 2026 (JMN13): $75.73, $38.47–$99.00, 20 ventas, última 11/12/2026 (rango normal $69.00–$99.00); también en su ficha.
+  - Replica Mix 5 2022: $119.95, 1 venta, última 02/12/2026 — débil/provisional.
+- Ningún otro precio cambia. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.84, caché `rayo-diecast-v3.84`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.83 (cabeceras, respaldo validado, Gemini sin llave en URL)
 
 - **🛡️ Cabeceras de seguridad** en vercel.json: Content-Security-Policy, X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy.

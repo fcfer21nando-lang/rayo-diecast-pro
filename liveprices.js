@@ -128,4 +128,15 @@ window.STORE_SALES = {
      JMH16: sin ventas verificadas del pack completo = sin registro. */
   "pack-hvx27-10pack": { "eBay": { median: 65, low: 65, high: 65, n: 1, fetched: "2026-12-08", source: "eBay, venta completada del pack completo", lastSale: "2026-04-24" } },
   "pack-jct92-10pack": { "eBay": { median: 41.39, low: 28, high: 48.99, n: 3, fetched: "2026-12-08", source: "eBay, ventas completadas del pack completo", lastSale: "2026-05-24" } }
+,
+  "pack-jmn13-brian": { "eBay": { median: 75.73, low: 38.47, high: 99, n: 20, fetched: "2026-12-11", source: "eBay, ventas vendidas (set completo, sin envío)", lastSale: "2026-12-11" } }
+};
+
+/* Precios en vivo por SET completo (ventas vendidas eBay, sets de 5 nuevos, EE. UU., sin envío, últimos 90 días al 11/12/2026). */
+window.SET_SALES = {
+  "ff-27s": { median: 54.99, low: 49.99, high: 69.99, n: 6, lastSale: "2026-12-10", source: "eBay, ventas vendidas" },
+  "ff-ft20": { median: 115.34, low: 109, high: 120, n: 4, lastSale: "2026-11-19", source: "eBay, ventas vendidas" },
+  "ff-ff20": { median: 93.38, low: 75.99, high: 120, n: 8, lastSale: "2026-12-11", source: "eBay, ventas vendidas", note: "Dos formatos con los mismos 5 autos: tarjetas $75.99–$99.00 y caja sellada $87.75–$120.00; la mediana junta los dos." },
+  "ff-jmn13": { median: 75.73, low: 38.47, high: 99, n: 20, lastSale: "2026-12-11", source: "eBay, ventas vendidas", note: "Las ventas de $38.47 y $40.48 son atípicas del mismo vendedor; el rango normal es $69.00–$99.00." },
+  "ff-re22m5": { median: 119.95, low: 119.95, high: 119.95, n: 1, lastSale: "2026-12-02", source: "eBay, ventas vendidas", note: "Precio débil/provisional: solo 1 venta." }
 };
