@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.86 (precio en vivo por carro suelto, 18 carros F&F más)
+
+- Construida sobre la V3.85 publicada (verificada en vivo), sin perder precios de sets ni por carro.
+- **📈 eBay, ventas vendidas** (suelto en blíster, nuevo, EE. UU., sin envío, últimos 90 días al 11/12/2026), solo la versión con su código: Replica Mix 3 2022 (Lightning $39.99, GNX $16.50, Firebird T/A $19.95 débil, Charger 68 $9.99, Nova SS $8.75), Original Fast 2019 (Silvia S14 $24.99, Eclipse $45.00, RX-7 $35.00, Jetta MK3 $57.99, BCNR33 $49.99), F&F 2023 Mix A (RX-7 FD $6.99 débil, Camaro Offroad $7.99, Trackhawk $12.87, Porsche 718 $15.00, BNR34 $26.95), F&F 2021 (Challenger Drift $9.99 débil, Ice Charger $4.98 débil, GTX $5.94 débil). Con rango, ventas y última venta.
+- **Sin ventas verificadas** (sin precio): los 5 del Premium 2027 Mix 2 (T), Skyline BNR34 GRP56 y Corvette Grand Sport GRP58 de 2021.
+- Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.86, caché `rayo-diecast-v3.86`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.85 (precio en vivo por carro suelto, 19 carros F&F)
 
 - **📈 eBay, ventas vendidas** (suelto en blíster individual, nuevo, EE. UU., sin envío, últimos 90 días al 11/12/2026) en la ficha de 19 carros: Mix 1 (S) 2027 (MR-S $12.95, GNX $12.95, Chaser $5.00 atípicos, S2000 rosa $40.00, FJ Cruiser $5.00 débil), Fast Tuners 2020 (RX-7 FD $33.99, Silvia S15 $24.99, 240SX $27.99, Civic EG $30.00, WRX STI $20.00), Full Force 2020 (RX-7 $29.95, NSX $6.49, GTX $8.98, Jaguar XE $8.99, Charger R/T $29.99), Replica Mix 5 2022 (Eclipse $30.00, BCNR33 $26.50, BNR34 $48.99, NSX $6.67 débil). Cada uno con rango, ventas y última venta.
