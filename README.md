@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.83 (cabeceras, respaldo validado, Gemini sin llave en URL)
+
+- **🛡️ Cabeceras de seguridad** en vercel.json: Content-Security-Policy, X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy.
+- **📦 Importación de respaldos validada**: objeto con cars/wishes válidos o se rechaza sin tocar el garaje.
+- **🔑 Llave de Gemini solo en encabezado** (x-goog-api-key), ya no va en la URL. Pendiente de Fernando: restringir su llave en AI Studio al dominio rayo-diecast-pro.vercel.app (mejora aprobada).
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.83, caché `rayo-diecast-v3.83`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.82 (legal y control de la cuenta)
 
 - **⚖️ Textos legales dentro de la app** (mejora aprobada, sin contacto inventado): Privacidad, Términos, Cookies y Acerca de, desde el pie y Configuración. Dicen qué datos se recogen, Firebase/API.SH/Gemini, fotos nunca a la nube, llave de Gemini solo en el navegador.
