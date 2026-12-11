@@ -129,6 +129,25 @@ window.STORE_SALES = {
   "pack-hvx27-10pack": { "eBay": { median: 65, low: 65, high: 65, n: 1, fetched: "2026-12-08", source: "eBay, venta completada del pack completo", lastSale: "2026-04-24" } },
   "pack-jct92-10pack": { "eBay": { median: 41.39, low: 28, high: 48.99, n: 3, fetched: "2026-12-08", source: "eBay, ventas completadas del pack completo", lastSale: "2026-05-24" } }
 ,
+  "mrs-27s": { "eBay": { median: 12.95, low: 11.95, high: 18.99, n: 8, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-11" } },
+  "gnx-27s": { "eBay": { median: 12.95, low: 12.5, high: 13.49, n: 6, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-10" } },
+  "chaser-27s": { "eBay": { median: 5.0, low: 2.54, high: 7.99, n: 6, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío) (precios bajos/atípicos)", lastSale: "2026-12-10" } },
+  "s2000-suki-27s": { "eBay": { median: 40.0, low: 34.79, high: 45.0, n: 11, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío) (rango normal; un atípico de $120)", lastSale: "2026-12-11" } },
+  "fj-cruiser-27s": { "eBay": { median: 5.0, low: 5.0, high: 5.0, n: 1, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío) (débil: 1 venta)", lastSale: "2026-11-27" } },
+  "rx7-fd-ft20": { "eBay": { median: 33.99, low: 22.0, high: 38.99, n: 13, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-09" } },
+  "silvia-s15-ft20": { "eBay": { median: 24.99, low: 14.99, high: 35.0, n: 11, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-04" } },
+  "240sx-s14-ft20": { "eBay": { median: 27.99, low: 22.0, high: 35.0, n: 15, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-04" } },
+  "civic-eg-ft20": { "eBay": { median: 30.0, low: 21.99, high: 35.0, n: 13, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-11-19" } },
+  "wrx-sti-ft20": { "eBay": { median: 20.0, low: 16.0, high: 40.0, n: 16, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-11" } },
+  "rx7-95-ff20": { "eBay": { median: 29.95, low: 23.0, high: 39.99, n: 17, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-09" } },
+  "nsx17-ff20": { "eBay": { median: 6.49, low: 3.99, high: 14.0, n: 6, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-11-27" } },
+  "gtx71-ff20": { "eBay": { median: 8.98, low: 4.27, high: 15.99, n: 13, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-05" } },
+  "jaguar-xe-ff20": { "eBay": { median: 8.99, low: 5.0, high: 11.99, n: 8, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-11-08" } },
+  "charger70-ff20": { "eBay": { median: 29.99, low: 16.99, high: 34.95, n: 11, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-06" } },
+  "eclipse-re22m5": { "eBay": { median: 30.0, low: 27.49, high: 35.99, n: 9, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-10" } },
+  "skyline-bcnr33-re22m5": { "eBay": { median: 26.5, low: 19.96, high: 34.99, n: 12, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-11-30" } },
+  "skyline-bnr34-re22m5": { "eBay": { median: 48.99, low: 29.99, high: 74.99, n: 13, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-10" } },
+  "nsx17-re22m5": { "eBay": { median: 6.67, low: 6.36, high: 6.98, n: 2, fetched: "2026-12-11", source: "eBay, ventas vendidas (suelto en blíster, sin envío) (débil: 2 ventas)", lastSale: "2026-11-28" } },
   "pack-jmn13-brian": { "eBay": { median: 75.73, low: 38.47, high: 99, n: 20, fetched: "2026-12-11", source: "eBay, ventas vendidas (set completo, sin envío)", lastSale: "2026-12-11" } }
 };
 
