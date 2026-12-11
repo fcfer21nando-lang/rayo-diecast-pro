@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.81 (seguridad verificada, reglas en el repo)
+
+- **🔒 Verificación de seguridad 2026-12-11**: reglas de Firestore desplegadas confirmadas en la consola de Firebase (versión 2026-12-07): cada cuenta solo su `users/{uid}/**`; `livePrices` y `meta` solo lectura autenticada; nada público. Llave web restringida al dominio rayo-diecast-pro.vercel.app y a 4 APIs de Firebase (confirmado en Google Cloud Console). No se redesplegaron reglas ni se tocó la llave.
+- **📄 `firestore.rules`** en el repo con el contenido exacto desplegado y **`.gitignore`** (.env*, credenciales, *.pem).
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.81, caché `rayo-diecast-v3.81`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.80 (arreglo del filtro de precios en vivo)
 
 - **💲 Filtro de ventas limpias corregido**: acepta código Toy # **o** nombre completo (antes exigía los dos y casi todo se descartaba: 32 revisados, 0 actualizados el 2026-12-09). Chase sigue exigiendo Spectraflame/Chase, lotes fuera, 2+ ventas para actualizar.

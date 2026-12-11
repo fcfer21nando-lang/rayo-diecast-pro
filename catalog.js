@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v3.80 — Catálogo de 340 entradas (321 tarjetas: los carros de pack cerrado
+/* RAYO DIECAST PRO v3.81 — Catálogo de 340 entradas (321 tarjetas: los carros de pack cerrado
    se juntan en una sola tarjeta por pack), 58 sets, 249 con guía de valor estimado.
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
@@ -490,7 +490,7 @@ window.SETS=[
 {id:"silver-fastlife27",name:"Fast & Furious 2027 · Silver Series · Fast Life (JVJ09)",note:"Silver Series 2027, surtido JVJ09.",members:[{id:"audi-quattro-fl27"},{id:"silvia-lb-fl27"},{id:"gtr-nismo-fl27"},{id:"camaro68-fl27"},{id:"challenger-demon-fl27"}]},
 ];
 
-/* v3.80: calendario de próximos lanzamientos. date = fecha oficial confirmada
+/* v3.81: calendario de próximos lanzamientos. date = fecha oficial confirmada
    (null = "Fecha por confirmar", nunca se inventa). window = ventana reportada
    por tiendas/distribuidores, etiquetada como reportada, no oficial. */
 window.RELEASES=[
