@@ -168,6 +168,17 @@ if($("filtersBtn"))$("filtersBtn").onclick=()=>$("filtersSheet").classList.toggl
 if($("filtersClose"))$("filtersClose").onclick=()=>$("filtersSheet").classList.add("hidden");
 let _helpOpen=false;if($("garageHelpBtn"))$("garageHelpBtn").onclick=()=>{_helpOpen=!_helpOpen;if(!_helpOpen){clearTimeout(timer);let t=$("toast");if(t)t.classList.remove("show");return}toast("Busca carros que YA guardaste. Desliza un carro: izquierda borrar, derecha para intercambio.")};
 let _lastY=0;window.addEventListener("scroll",()=>{let y=window.scrollY,bn=$("bottomNav");if(bn)bn.style.transform=(y>_lastY&&y>300)?"translateY(120%)":"";_lastY=y},{passive:true});
+
+/* v3.82 textos legales */
+const LEGAL={
+privacidad:["Política de Privacidad","Datos que se recogen: tu correo (si creas cuenta), tu colección de carros, deseos, avistamientos y tokens de avisos. Se usan solo para guardar y sincronizar tu garaje y mandarte alertas de precios. Se envían a Firebase de Google (cuenta y nube). Para precios en vivo, el servidor consulta API.SH con el nombre y código del carro, sin tu correo. Si usas el escáner con Gemini, la foto que tomes se manda a Gemini de Google para reconocer el carro; tu llave de Gemini solo vive en tu navegador y nunca sube a la nube. Las fotos de tus carros nunca suben a la nube: quedan en tu teléfono. Puedes borrar tu cuenta y tus datos desde Configuración."],
+terminos:["Términos de Uso","Rayo Diecast Pro es una herramienta personal para organizar tu colección. Los precios son estimaciones de ventas reales y pueden variar; no garantizan un precio de venta. Úsala bajo tu responsabilidad. Puedes dejar de usarla y borrar tu cuenta cuando quieras."],
+cookies:["Aviso de Cookies","La app guarda datos en tu navegador (almacenamiento local e IndexedDB) para que tu garaje funcione sin conexión y recuerde tus ajustes. Firebase puede usar almacenamiento similar para mantener tu sesión. No se usan cookies de publicidad."],
+acerca:["Acerca de","Rayo Diecast Pro, tu garaje de Hot Wheels en el teléfono y en la nube. Responsable: Rayo Diecast Pro."]};
+function openLegal(k){let d=$("legalModal");if(!d)return;$("legalTitle").textContent=LEGAL[k][0];$("legalText").textContent=LEGAL[k][1];if(!d.open)d.showModal()}
+document.querySelectorAll("[data-legal]").forEach(b=>b.onclick=()=>openLegal(b.dataset.legal));
+if($("closeLegal"))$("closeLegal").onclick=()=>$("legalModal").close();
+
 let huntModeOn=false,huntModeAdded=[];
 function updateHuntModeUI(){let b=$("huntModeBtn"),c=$("huntModeCount"),d=$("huntModeDone");
   if(b)b.textContent=huntModeOn?"🎯 Modo cacería ACTIVO":"🎯 Modo cacería: agregar varios";
@@ -418,7 +429,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.81";
+const APP_VERSION="3.82";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}

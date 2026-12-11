@@ -45,7 +45,7 @@ function updateCloudUI() {
   let b = $("cloudBtn"); if (b) { b.textContent = cloudStatusText(); b.classList.toggle("cloud-on", RDP_SYNC.state === "synced"); b.classList.toggle("cloud-off", RDP_SYNC.state === "signedOut" || RDP_SYNC.state === "offline"); }
   let line = $("cloudStatusLine");
   if (line) {
-    if (RDP_SYNC.user) line.textContent = "Sesión: " + (RDP_SYNC.user.email || RDP_SYNC.user.uid) + (RDP_SYNC.lastSyncAt ? " · Última sincronización: " + new Date(RDP_SYNC.lastSyncAt).toLocaleTimeString() : "");
+    if (RDP_SYNC.user) line.textContent = "Sesión: " + (RDP_SYNC.user.email || RDP_SYNC.user.uid) + (RDP_SYNC.user.emailVerified ? " · correo verificado ✓" : " · correo sin verificar (sin verificar no se puede asegurar que el correo sea tuyo)") + (RDP_SYNC.lastSyncAt ? " · Última sincronización: " + new Date(RDP_SYNC.lastSyncAt).toLocaleTimeString() : "");
     else if (RDP_SYNC.state === "offline") line.textContent = "Sin conexión a la nube. La app sigue funcionando solo en este teléfono; recarga con internet para entrar.";
     else line.textContent = "Guardado local: tu garaje vive solo en este teléfono. Entra para guardarlo también en la nube.";
   }
@@ -293,7 +293,7 @@ RDP_SYNC.signUpEmail = async function (email, pass) {
   setState("syncing");
   try {
     let A = RDP_SYNC._fb.auth;
-    await A.createUserWithEmailAndPassword(RDP_SYNC._auth, email, pass);
+    let cred=await A.createUserWithEmailAndPassword(RDP_SYNC._auth, email, pass); try{await A.sendEmailVerification(cred.user)}catch(e){} toast("Cuenta creada. Te enviamos un correo de verificación.");
     return true;
   } catch (e) { setState("signedOut"); toast(authErrorText(e)); return false; }
 };
@@ -301,6 +301,35 @@ RDP_SYNC.signOut = async function () {
   if (!RDP_SYNC._fb) return;
   try { await RDP_SYNC._fb.auth.signOut(RDP_SYNC._auth); } catch (e) {}
 };
+
+RDP_SYNC.resetPassword = async function (email) {
+  if (!RDP_SYNC._fb) { toast("La nube no está disponible sin conexión"); return; }
+  try { await RDP_SYNC._fb.auth.sendPasswordResetEmail(RDP_SYNC._auth, email); } catch (e) {}
+  toast("Si ese correo tiene cuenta, te enviamos un enlace para restablecer tu contraseña.");
+};
+RDP_SYNC.resendVerify = async function () {
+  if (!RDP_SYNC.user) { toast("Primero entra con tu cuenta"); return; }
+  if (RDP_SYNC.user.emailVerified) { toast("Tu correo ya está verificado ✓"); return; }
+  try { await RDP_SYNC._fb.auth.sendEmailVerification(RDP_SYNC.user); toast("Correo de verificación reenviado"); }
+  catch (e) { toast("No se pudo reenviar, inténtalo en unos minutos"); }
+};
+RDP_SYNC.deleteAccount = async function () {
+  if (!RDP_SYNC.user || !RDP_SYNC._fb) { toast("Primero entra con tu cuenta"); return false; }
+  let F = RDP_SYNC._fb.firestore, uid = RDP_SYNC.user.uid;
+  for (let store of ["cars","wishes","meta","fcmTokens","settings"]) {
+    try { let snap = await F.getDocs(F.collection(RDP_SYNC._db, "users/" + uid + "/" + store));
+      for (let d of snap.docs) await F.deleteDoc(d.ref); } catch (e) {}
+  }
+  try { await F.deleteDoc(F.doc(RDP_SYNC._db, "users/" + uid)); } catch (e) {}
+  try { await RDP_SYNC._fb.auth.deleteUser(RDP_SYNC.user); }
+  catch (e) { toast("Por seguridad, cierra sesión, vuelve a entrar y borra la cuenta enseguida."); return false; }
+  try { localStorage.clear(); } catch (e) {}
+  try { indexedDB.deleteDatabase("rayo-diecast-v1"); } catch (e) {}
+  toast("Cuenta y datos borrados");
+  setTimeout(() => location.reload(), 800);
+  return true;
+};
+
 RDP_SYNC.openDialog = function () {
   updateCloudUI();
   let d = $("cloudModal");
@@ -322,6 +351,9 @@ function wireDialog() {
     if (!em || !pw) { toast("Escribe un correo y una contraseña para crear tu cuenta"); return; }
     if (await RDP_SYNC.signUpEmail(em, pw)) { let d = $("cloudModal"); if (d) d.close(); toast("Cuenta creada — tu garaje ya se guarda en la nube"); }
   };
+  let rb = $("cloudResetBtn"); if (rb) rb.onclick = () => { let em = ($("cloudEmail").value || "").trim(); if (!em) { toast("Escribe tu correo arriba"); return; } RDP_SYNC.resetPassword(em); };
+  let vb = $("cloudVerifyBtn"); if (vb) vb.onclick = () => RDP_SYNC.resendVerify();
+  let db2 = $("cloudDeleteBtn"); if (db2) db2.onclick = async () => { if (!confirm("¿Borrar tu cuenta y todos tus datos en la nube y en este teléfono?")) return; if (!confirm("Última confirmación: esto no se puede deshacer. ¿Seguro?")) return; await RDP_SYNC.deleteAccount(); };
   let o = $("cloudSignOutBtn");
   if (o) o.onclick = async () => { await RDP_SYNC.signOut(); toast("Sesión cerrada — tus carros siguen en este teléfono"); };
   let c = $("closeCloud"); if (c) c.onclick = () => { let d = $("cloudModal"); if (d) d.close(); };

@@ -1,3 +1,12 @@
+# Rayo Diecast Pro — v3.82 (legal y control de la cuenta)
+
+- **⚖️ Textos legales dentro de la app** (mejora aprobada, sin contacto inventado): Privacidad, Términos, Cookies y Acerca de, desde el pie y Configuración. Dicen qué datos se recogen, Firebase/API.SH/Gemini, fotos nunca a la nube, llave de Gemini solo en el navegador.
+- **✉️ Verificación de correo** al crear cuenta, estado verificado/sin verificar y reenvío, sin bloquear uso local.
+- **🔑 “Olvidé mi contraseña”** con correo de restablecimiento, sin revelar si el correo existe.
+- **🗑️ Borrar mi cuenta y mis datos** con doble confirmación: Firestore users/{uid}, cuenta Auth y datos locales.
+- Conteos sin cambio: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.82, caché `rayo-diecast-v3.82`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.81 (seguridad verificada, reglas en el repo)
 
 - **🔒 Verificación de seguridad 2026-12-11**: reglas de Firestore desplegadas confirmadas en la consola de Firebase (versión 2026-12-07): cada cuenta solo su `users/{uid}/**`; `livePrices` y `meta` solo lectura autenticada; nada público. Llave web restringida al dominio rayo-diecast-pro.vercel.app y a 4 APIs de Firebase (confirmado en Google Cloud Console). No se redesplegaron reglas ni se tocó la llave.
