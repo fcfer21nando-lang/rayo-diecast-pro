@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v3.91 (precio en vivo de 16 sets Fast & Furious)
+
+- Precio en vivo del set completo (eBay, ventas vendidas, set de 5 nuevo/sellado, EE. UU., sin envío, 90 días al 12/12/2026) en la tarjeta de cada set en Sets: 2026 Mix 1 (N) $55.99, Mix 2 (P) $66.22, Set Q $68.49, Mix 4 (R) $69.99; 2024 Set H $40.00, Mix 1 (E) $59.75, Mix 2 (F) $49.95, Mix 3 (G) $39.95; 2025 Mix 1 (J) $31.98, Mix 2 (K) $40.00, Mix 3 (L) $42.50, Set M $39.99; 2023 Mix 1 (A) $55.00, Mix 2 (B) $42.00, Mix 3 (C) $41.00, Mix 4 (D) $44.00. Mediana, rango, ventas y última venta; nota en débiles/atípicos.
+- Sobre V3.90. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.91, caché `rayo-diecast-v3.91`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.90 (tarjetas compactas del garaje)
 
 - En teléfono, las tarjetas del garaje van **3 por fila** con foto, nombre y precio compactos: ves más carros sin bajar.

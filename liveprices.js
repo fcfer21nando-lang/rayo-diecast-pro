@@ -189,6 +189,22 @@ window.STORE_SALES = {
 
 /* Precios en vivo por SET completo (ventas vendidas eBay, sets de 5 nuevos, EE. UU., sin envío, últimos 90 días al 11/12/2026). */
 window.SET_SALES = {
+"ff-n":{"median": 55.99, "low": 49.99, "high": 72.99, "n": 9, "lastSale": "2026-12-06", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-p":{"median": 66.22, "low": 50.0, "high": 74.98, "n": 10, "lastSale": "2026-12-10", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-q":{"median": 68.49, "low": 56.2, "high": 79.99, "n": 6, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Ventas en dos grupos: 3 de $56–$60 y 3 de $77–$80; la mediana queda en medio."},
+"ff-r":{"median": 69.99, "low": 59.99, "high": 166.95, "n": 14, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "El $166.95 es atípico extremo; la mayoría $65–$85 con Supra Chase."},
+"ff-h":{"median": 40.0, "low": 29.99, "high": 41.99, "n": 7, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-e24":{"median": 59.75, "low": 55.0, "high": 64.49, "n": 2, "lastSale": "2026-10-30", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"ff-f24":{"median": 49.95, "low": 49.95, "high": 49.95, "n": 1, "lastSale": "2026-10-13", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio muy débil/provisional."},
+"ff-g24":{"median": 39.95, "low": 19.95, "high": 44.89, "n": 7, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-j":{"median": 31.98, "low": 23.99, "high": 41.99, "n": 6, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-k":{"median": 40.0, "low": 31.99, "high": 42.79, "n": 5, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-l25":{"median": 42.5, "low": 40.0, "high": 44.99, "n": 2, "lastSale": "2026-11-08", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"ff-m":{"median": 39.99, "low": 29.99, "high": 54.99, "n": 7, "lastSale": "2026-12-01", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-a23":{"median": 55.0, "low": 55.0, "high": 55.0, "n": 1, "lastSale": "2026-10-01", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio muy débil/provisional."},
+"ff-b23":{"median": 42.0, "low": 38.0, "high": 44.89, "n": 3, "lastSale": "2026-11-26", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-c23":{"median": 41.0, "low": 29.99, "high": 44.99, "n": 4, "lastSale": "2026-12-01", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-d23":{"median": 44.0, "low": 30.0, "high": 49.98, "n": 7, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (set completo, sin envío)"},
   "ff-27s": { median: 54.99, low: 49.99, high: 69.99, n: 6, lastSale: "2026-12-10", source: "eBay, ventas vendidas" },
   "ff-ft20": { median: 115.34, low: 109, high: 120, n: 4, lastSale: "2026-11-19", source: "eBay, ventas vendidas" },
   "ff-ff20": { median: 93.38, low: 75.99, high: 120, n: 8, lastSale: "2026-12-11", source: "eBay, ventas vendidas", note: "Dos formatos con los mismos 5 autos: tarjetas $75.99–$99.00 y caja sellada $87.75–$120.00; la mediana junta los dos." },
