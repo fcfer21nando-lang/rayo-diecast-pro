@@ -1,4 +1,4 @@
-Fotos del catálogo de Rayo Diecast Pro V3.89 — 326 fotos (solo lista, las imágenes NO están en este repositorio).
+Fotos del catálogo de Rayo Diecast Pro V3.90 — 326 fotos (solo lista, las imágenes NO están en este repositorio).
 Cada línea es la ruta tal como aparece en catalog.js (campo photo).
 
 assets/catalog/180sx.jpg

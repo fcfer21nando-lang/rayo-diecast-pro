@@ -491,3 +491,15 @@ body.summary-collapsed .hero,body.summary-collapsed .stats{display:none}
 
 /* V3.89 garaje minimizado: carros primero */
 body.summary-collapsed .bento,body.summary-collapsed .hero,body.summary-collapsed #garageTopActions{display:none!important}
+
+/* V3.90 tarjetas compactas del garaje: 3 por fila en teléfono */
+@media(max-width:700px){
+ #cars.grid{grid-template-columns:repeat(3,1fr);gap:8px}
+ #cars .photo{height:74px}
+ #cars .info{padding:7px}
+ #cars .info h3{font-size:11px;line-height:1.25}
+ #cars .meta{font-size:9px}
+ #cars .bottom strong{font-size:14px}
+ #cars .tag{font-size:8px;padding:3px 5px;margin-top:5px}
+ #cars .small{padding:4px 6px;font-size:9px}
+}

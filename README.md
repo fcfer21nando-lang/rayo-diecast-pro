@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v3.90 (tarjetas compactas del garaje)
+
+- En teléfono, las tarjetas del garaje van **3 por fila** con foto, nombre y precio compactos: ves más carros sin bajar.
+- Sobre V3.89. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.90, caché `rayo-diecast-v3.90`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.89 (garaje minimizado: carros primero)
 
 - Con el resumen minimizado (como abre la app), se ocultan el panel grande de valor, set cazado, próximo lanzamiento, accesos y botones grandes: queda la línea "Mostrar resumen · N carros · vale $X", el buscador y tus carros.
