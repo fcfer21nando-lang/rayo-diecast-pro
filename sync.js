@@ -397,8 +397,8 @@ async function loadCloudLivePrices() {
     snap.forEach(d => {
       let v = d.data();
       if (v && v.median != null) map[d.id] = {
-        median: +v.median, low: v.low != null ? +v.low : +v.median,
-        high: v.high != null ? +v.high : +v.median, n: v.salesCount || 0,
+        median: +v.median, low: v.low != null ? +v.low : (v.min != null ? +v.min : +v.median),
+        high: v.high != null ? +v.high : (v.max != null ? +v.max : +v.median), n: v.salesCount || 0,
         prices: (v.sales || []).map(s => +s.price).filter(p => p > 0),
         fetchedAt: v.fetchedAt || null, source: v.source || "Mercari",
         history: (v.history || []).map(h => ({ d: h.d, m: +h.m }))

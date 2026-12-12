@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.87 (rango en vivo de la nube corregido)
+
+- **📈 Rango corregido:** el cron guarda min/max y la app leía low/high, así que el rango se veía mediana–mediana. Ahora lee min/max como respaldo; corrige también precios ya escritos.
+- **⚙️ Configuración** muestra cuántos precios actualizó la última corrida del cron.
+- Sobre V3.86, sin perder precios. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.87, caché `rayo-diecast-v3.87`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.86 (precio en vivo por carro suelto, 18 carros F&F más)
 
 - Construida sobre la V3.85 publicada (verificada en vivo), sin perder precios de sets ni por carro.
