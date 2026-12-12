@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.88 (precio en vivo por carro suelto, 18 carros más + contacto)
+
+- Sobre la V3.87 publicada, sin perder precios de sets ni por carro.
+- **📈 eBay, ventas vendidas** (suelto en blíster, nuevo, EE. UU., sin envío, últimos 90 días al 12/12/2026), solo la versión con su código: Motor City Muscle 2020 (Lightning $16.99, Gran Torino $6.00, GNX $12.99, Nova 66 $9.99, Impala 61 $12.95), Defender 110 $3.99 débil, Silver Gulf (Manga Tuner $4.99, Golf Mk1 $6.00, Silverado $7.99, Supra Tooned $6.00), Skyline BCNR33 HRW51 $25.99 débil, AAR Cuda STH $60.00, Elite 64 (AMG ONE $34.75, Gladiator $29.99), Silver Nitro (Lancer Evo IX $7.99, Integra $8.00, RX-7 $8.50), Escort RS1600 $7.25 débil. Con rango, ventas y última venta.
+- **✉️ Contacto** en "Acerca de": correo que Fernando autorizó.
+- Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.88, caché `rayo-diecast-v3.88`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.87 (rango en vivo de la nube corregido)
 
 - **📈 Rango corregido:** el cron guarda min/max y la app leía low/high, así que el rango se veía mediana–mediana. Ahora lee min/max como respaldo; corrige también precios ya escritos.
