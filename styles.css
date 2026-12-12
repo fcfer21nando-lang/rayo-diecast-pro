@@ -488,3 +488,6 @@ body{scroll-padding-top:150px}
 .suggestbox{top:calc(100% + 34px);z-index:35;max-height:160px;overflow-y:auto}
 
 body.summary-collapsed .hero,body.summary-collapsed .stats{display:none}
+
+/* V3.89 garaje minimizado: carros primero */
+body.summary-collapsed .bento,body.summary-collapsed .hero,body.summary-collapsed #garageTopActions{display:none!important}

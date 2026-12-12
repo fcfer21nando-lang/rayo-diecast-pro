@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.89 (garaje minimizado: carros primero)
+
+- Con el resumen minimizado (como abre la app), se ocultan el panel grande de valor, set cazado, próximo lanzamiento, accesos y botones grandes: queda la línea "Mostrar resumen · N carros · vale $X", el buscador y tus carros.
+- Tocar "Mostrar resumen" vuelve a enseñar todo.
+- Sobre V3.88. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.89, caché `rayo-diecast-v3.89`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.88 (precio en vivo por carro suelto, 18 carros más + contacto)
 
 - Sobre la V3.87 publicada, sin perder precios de sets ni por carro.
