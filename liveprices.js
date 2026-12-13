@@ -189,6 +189,36 @@ window.STORE_SALES = {
 
 /* Precios en vivo por SET completo (ventas vendidas eBay, sets de 5 nuevos, EE. UU., sin envío, últimos 90 días al 11/12/2026). */
 window.SET_SALES = {
+"tooned-gulf25":{"median": 35.0, "low": 25.0, "high": 45.0, "n": 15, "lastSale": "2026-11-27", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"tooned-5pack25":{"median": 6.99, "low": 5.49, "high": 12.99, "n": 3, "lastSale": "2026-12-07", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"road-trip":{"median": 31.15, "low": 25.0, "high": 37.29, "n": 2, "lastSale": "2026-11-30", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"fast-stars":{"median": 67.0, "low": 59.99, "high": 74.0, "n": 2, "lastSale": "2026-11-23", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"hkf08":{"median": 70.0, "low": 64.95, "high": 75.0, "n": 13, "lastSale": "2026-12-07", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "En eBay se anuncia como 5-pack Amazon Exclusive; precio tal como se anuncia."},
+"ff-2019":{"median": 34.99, "low": 34.99, "high": 34.99, "n": 1, "lastSale": "2026-10-16", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio débil/provisional."},
+"ff-2020":{"median": 27.99, "low": 27.99, "high": 27.99, "n": 1, "lastSale": "2026-09-30", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio débil/provisional."},
+"ff-2021":{"median": 100.0, "low": 100.0, "high": 100.0, "n": 1, "lastSale": "2026-09-18", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta, muy atípica: precio muy débil/provisional."},
+"ff-fi19":{"median": 130.5, "low": 125.0, "high": 149.99, "n": 4, "lastSale": "2026-11-05", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Los anuncios dicen 2017."},
+"ff-of19":{"median": 205.0, "low": 140.0, "high": 250.0, "n": 12, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-mm19":{"median": 64.24, "low": 59.99, "high": 74.99, "n": 4, "lastSale": "2026-11-10", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-fleet21":{"median": 65.0, "low": 55.0, "high": 65.99, "n": 3, "lastSale": "2026-12-01", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-td26":{"median": 36.0, "low": 32.0, "high": 39.99, "n": 2, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"silver-women24":{"median": 120.0, "low": 120.0, "high": 120.0, "n": 1, "lastSale": "2026-09-13", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio muy débil/provisional."},
+"silver-decades24":{"median": 35.0, "low": 35.0, "high": 35.0, "n": 1, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio débil/provisional."},
+"silver-toretto24":{"median": 37.5, "low": 35.0, "high": 39.99, "n": 2, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"silver-racing24":{"median": 37.47, "low": 34.99, "high": 39.95, "n": 2, "lastSale": "2026-09-28", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"silver-brian25":{"median": 85.0, "low": 70.0, "high": 100.0, "n": 2, "lastSale": "2026-12-02", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"silver-villains25":{"median": 25.0, "low": 24.0, "high": 35.99, "n": 3, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-course25":{"median": 28.0, "low": 27.0, "high": 29.95, "n": 4, "lastSale": "2026-12-03", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-remix25":{"median": 39.99, "low": 39.99, "high": 39.99, "n": 1, "lastSale": "2026-10-07", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "1 sola venta: precio débil/provisional."},
+"silver-dream26":{"median": 26.5, "low": 22.99, "high": 30.0, "n": 2, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"silver-raceoff26":{"median": 34.95, "low": 33.0, "high": 40.0, "n": 3, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-anniv26":{"median": 33.5, "low": 25.0, "high": 45.0, "n": 10, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-nitro27":{"median": 36.0, "low": 30.99, "high": 49.77, "n": 16, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-fastlife27":{"median": 36.99, "low": 35.99, "high": 42.99, "n": 3, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"ff-mcm":{"median": 60.32, "low": 55.69, "high": 64.95, "n": 2, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Pocas ventas: precio débil/provisional."},
+"silver-10-2024":{"median": 59.99, "low": 29.99, "high": 80.0, "n": 6, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-10":{"median": 44.49, "low": 34.99, "high": 59.99, "n": 10, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (set completo, sin envío)"},
+"silver-10-2026":{"median": 35.0, "low": 30.0, "high": 42.0, "n": 4, "lastSale": "2026-12-03", "source": "eBay, ventas vendidas (set completo, sin envío)"},
 "ff-n":{"median": 55.99, "low": 49.99, "high": 72.99, "n": 9, "lastSale": "2026-12-06", "source": "eBay, ventas vendidas (set completo, sin envío)"},
 "ff-p":{"median": 66.22, "low": 50.0, "high": 74.98, "n": 10, "lastSale": "2026-12-10", "source": "eBay, ventas vendidas (set completo, sin envío)"},
 "ff-q":{"median": 68.49, "low": 56.2, "high": 79.99, "n": 6, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (set completo, sin envío)", "note": "Ventas en dos grupos: 3 de $56–$60 y 3 de $77–$80; la mediana queda en medio."},
@@ -211,3 +241,5 @@ window.SET_SALES = {
   "ff-jmn13": { median: 75.73, low: 38.47, high: 99, n: 20, lastSale: "2026-12-11", source: "eBay, ventas vendidas", note: "Las ventas de $38.47 y $40.48 son atípicas del mismo vendedor; el rango normal es $69.00–$99.00." },
   "ff-re22m5": { median: 119.95, low: 119.95, high: 119.95, n: 1, lastSale: "2026-12-02", source: "eBay, ventas vendidas", note: "Precio débil/provisional: solo 1 venta." }
 };
+
+window.SET_NOSALES=["tooned-26","ff-2015","ff-27t","ff-re22m3"];
