@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v3.96 (tarjeta del garaje limpia)
+
+- En el garaje cada tarjeta muestra solo foto, nombre y precio verificado en vivo si hay. Todo lo demás (serie, condición, variación, etiquetas, mercado, valor estimado, compra y ganancia) se ve al abrir el carro.
+- Sobre V3.95. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.96, caché `rayo-diecast-v3.96`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.95 (rediseño visible)
 
 - Cambio visual notorio: títulos grandes, buscador grande redondeado, pestañas en pastilla con activa en rojo, tarjetas redondeadas con foto más grande, precio dorado grande y botón + circular rojo grande.
