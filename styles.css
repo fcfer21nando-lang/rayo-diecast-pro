@@ -515,3 +515,20 @@ input,select{border-radius:14px}
 dialog{border-radius:20px}
 .tag{border-radius:999px}
 @media(max-width:700px){.shell{padding:0 12px}.heading h2{font-size:26px;letter-spacing:.5px}}
+
+/* V3.95 rediseño visible */
+body{background:#0b0d11!important}
+header{border-bottom:0!important}
+.brand b{font-size:26px!important}
+.heading h2,h2{font-size:34px!important;letter-spacing:.5px}
+.card,.catcard{border-radius:20px!important;padding:0;overflow:hidden;background:#171c24!important;border:1px solid #2a3242!important}
+#cars .photo{height:96px!important}
+#cars .info h3{font-size:13px!important}
+#cars .bottom strong{font-size:18px!important;color:#e6b85c!important}
+input[type=search],.filters input{padding:16px!important;font-size:15px!important;border-radius:16px!important;background:#171c24!important}
+.tab{border-radius:999px!important;padding:10px 16px!important;margin:4px}
+.tab.active{background:#ef3340!important;color:#fff!important;border-color:#ef3340!important}
+.quickaddbtn{width:48px!important;height:48px!important;border-radius:50%!important;font-size:26px!important;box-shadow:0 8px 20px rgba(239,51,64,.45)}
+.summarytoggle{font-size:15px!important;padding:14px!important;border-radius:16px!important;background:#171c24!important}
+#statusCenter{font-size:13px!important;color:#9aa3b2}
+dialog{border-radius:24px!important;padding:20px!important}

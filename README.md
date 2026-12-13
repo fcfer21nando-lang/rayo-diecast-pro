@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.95 (rediseño visible)
+
+- Cambio visual notorio: títulos grandes, buscador grande redondeado, pestañas en pastilla con activa en rojo, tarjetas redondeadas con foto más grande, precio dorado grande y botón + circular rojo grande.
+- Solo visual, sin cambios de funcionamiento. Sobre V3.94.
+- Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.95, caché `rayo-diecast-v3.95`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.94 (rediseño moderno, solo visual)
 
 - Tarjetas limpias con esquinas redondeadas y sombra suave, fondo oscuro consistente, rojo solo para agregar, dorado para precios, fuente del sistema y más aire en teléfono.
