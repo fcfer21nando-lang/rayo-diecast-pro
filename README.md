@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v3.93 (comparar precios, agregar rápido, centro de estado)
+
+- Comparar precios: cada fuente en su fila con sus valores (eBay solo eBay, Mercari solo Mercari); el principal es la fuente real. Un carro con Mercari ya no tapa su eBay (BNR34 HKD21: Mercari $20.00 y eBay $26.95; Porsche 718 HKD20: $10.00 y $15.00). Con ventas en vivo la guía ya no dice "Sin estimar".
+- Agregar: el + grande de cada tarjeta agrega en 1 toque ($0, "Nuevo / sellado", aviso Agregado con Deshacer/Editar), sin abrir ficha ni formulario.
+- Inicio: un solo centro de estado corto en vez de varios banners; búsqueda y tarjetas libres.
+- Sobre V3.92. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.93, caché `rayo-diecast-v3.93`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.92 (precio en vivo de 30 sets/packs más)
 
 - Precio en vivo del set completo (eBay, ventas vendidas, nuevo/sellado, EE. UU., sin envío, 90 días al 12/12/2026) en 30 sets/packs más: Tooned Gulf, Tooned 5-Pack, Road Trip, Fast Stars, Bundle HKF08, F&F 2019/2020/2021, Fast Imports, Original Fast, 1/4 Mile Muscle, Furious Fleet, 14 Silver Series F&F, Motor City Muscle y los 10-packs 2024/2025/2026. Mediana, rango, ventas, fecha y fuente; nota en débiles/atípicos.
