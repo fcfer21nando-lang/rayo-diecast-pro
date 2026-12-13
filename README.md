@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v3.94 (rediseño moderno, solo visual)
+
+- Tarjetas limpias con esquinas redondeadas y sombra suave, fondo oscuro consistente, rojo solo para agregar, dorado para precios, fuente del sistema y más aire en teléfono.
+- Sin cambios de funcionamiento: agregar en 1 toque, búsqueda fija, precios por código, alertas, escáner y cron intactos.
+- Sobre V3.93. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.94, caché `rayo-diecast-v3.94`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.93 (comparar precios, agregar rápido, centro de estado)
 
 - Comparar precios: cada fuente en su fila con sus valores (eBay solo eBay, Mercari solo Mercari); el principal es la fuente real. Un carro con Mercari ya no tapa su eBay (BNR34 HKD21: Mercari $20.00 y eBay $26.95; Porsche 718 HKD20: $10.00 y $15.00). Con ventas en vivo la guía ya no dice "Sin estimar".
