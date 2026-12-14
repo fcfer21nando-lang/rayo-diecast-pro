@@ -1,3 +1,10 @@
+# Rayo Diecast Pro — v4.03 (30 precios eBay lote 1)
+
+- Precio en vivo eBay (ventas vendidas, suelto en blíster, EE. UU., 90 días al 14/12/2026, sin envío) para 30 carros: Eclipse/RX-7/Charger Chase, Challenger regular, Silvia S15, Skyline BNR32, 350Z, BMW M5, NSX, Chevelle, Lightning, Supra Tooned, G-Class, Fast Stars (Eclipse regular, Mustang, Charger, Trackhawk, Lykan), FJ Cruiser, Caprice, Bentley GT3, 180SX, Senna, 370Z, Viper, Impala, Charger Hellcat, Giulia GTA, RX-7 FD y Civic EJ1. Débiles de 2 ventas con nota.
+- Eclipse Chase y Eclipse Fast Stars regular separados, sin mezclarse. Ningún otro precio cambió.
+- Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V4.03, caché `rayo-diecast-v4.03`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.02 (precios semanales + caja + copias)
 
 - 18 guías corregidas con ventas reales Mercari (revisión semanal 2026-12-14).
