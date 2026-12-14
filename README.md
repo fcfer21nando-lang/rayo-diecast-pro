@@ -1,3 +1,24 @@
+# Rayo Diecast Pro — v4.02 (precios semanales + caja + copias)
+
+- 18 guías corregidas con ventas reales Mercari (revisión semanal 2026-12-14).
+- Cacería: ver carros por letra de caja (Caso A–Q).
+- Ficha: botón "+ Varias copias" para agregar varias de un toque.
+- Redondeo del veredicto corregido (12.5% dice 13% abajo).
+- Sin Top 5 (decisión de Fernando). Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V4.02, caché `rayo-diecast-v4.02`, mismo IndexedDB.
+
+# Rayo Diecast Pro — v4.01 (rotación semanal de precios, 14 dic 2026)
+
+- 20 carros revisados en ventas vendidas de Mercari (variante exacta, sin envío): 18 guías actualizadas, 2 sin cambio por falta de evidencia (Land Rover Series II: 1 venta limpia $5.00, queda $18–$25; Mazda RX-3 Tooned JJK02: 0 ventas limpias, queda $12–$15.99). Regla: cambio solo con 2+ ventas limpias; rango = mínimo–máximo vendido.
+- Road Trip (FPY86): Subaru Legacy GT $18–$25 → $5–$13 (3 ventas, mediana $6.50); Nova Wagon '64 $14–$21 → $7–$9 (2 ventas); Tacoma TRD Pro $13–$20 → $8.96–$13 (3 ventas, mediana $10).
+- Boulevard: BMW M5 '91 #118 $14–$18 → $8–$11.39; Bugatti Chiron #122 $14–$20 → $9.50–$10.06; Porsche 911 RS 2.7 #121 $14–$23 → $8–$15; Datsun 510 Wagon #124 $12–$18 → $7–$11; Maserati MC20 #127 $13–$20 → $8.07–$11.99 (3 ventas cada uno).
+- Tooned 2026 mainline: Deora Too'nd JJH50 $10 → $2–$5.03; Golf Mk1 blanco JJK16 $12–$20.49 → $3–$8 (2 ventas); Charger '70 blanco JJK26 $9.44 → $2.25 (3 ventas a $2.25).
+- Silver Series Tooned Gulf: Charger '70 azul JCB63 $12.99 → $5–$8 (3 ventas, mediana $6).
+- Treasure Hunt 2026: GNX JJM00 $10.26 → $7.99–$10.26; Viper RT/10 JJM01 $10 → $3.65–$8.50; Electro Silhouette JJM02 $10.56 → $3.37–$4; Hot Wheengs JJM03 $10.56 → $2.63–$5; Cone Shaker JJM04 $10.56 → $3–$5; Ford GT Race JJM05 $13.98 → $3–$6.65 (3 ventas cada uno).
+- Rotación: lote #200–#212 + Charger Gulf JCB63 + TH JJM00–JJM05 (se saltaron los 4 Gulf ya revisados el 12 dic y los pack-only del 5-pack Tooned). Siguiente: #229 (TH JJM06).
+- Sobre V4.00, sin cambiar fotos, sets ni ningún otro dato. Conteos: 342/323/60, 249 con guía.
+- **Versión:** V4.01, caché `rayo-diecast-v4.01`, mismo IndexedDB. Preparada, NO publicada: falta el visto bueno de Fernando.
+
 # Rayo Diecast Pro — v4.00 (veredicto con la mediana de la tabla)
 
 - ¿Lo compro? usa la mediana de la tabla, no un precio mencionado en la nota (ej. atípico de $120 ya no se toma como mediana).
