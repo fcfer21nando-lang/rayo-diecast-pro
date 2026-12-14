@@ -1,3 +1,8 @@
+# Rayo Diecast Pro — v4.07 (7 mixes Premium faltantes)
+
+- Agregados Furious Off-Road y Fast Rewind 2019, Quick Shifters 2020, Euro Fast y Fast Superstars 2021, Premium Bundle 1 y 2 de 2023. Fotos de tarjeta verificadas por código. Sin guías (sin estimar).
+- **Versión:** V4.07, caché `rayo-diecast-v4.07`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.06 (sets Fast & Furious faltantes)
 
 - Agregados 84 carros y 10 sets: Walmart 2013/2014/2016/2017/2018, Walmart 2023 Serie 1/2/3 + 10-pack HNT21, y 5-Packs Fast & Furious como un solo set (5 tarjetas de pack completo 2019-2025). Fotos de tarjeta verificadas por código. Sin guías (sin estimar).

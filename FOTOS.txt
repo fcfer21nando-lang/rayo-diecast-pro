@@ -1,4 +1,4 @@
-Fotos del catálogo de Rayo Diecast Pro V4.06 — 400 fotos (solo lista, las imágenes NO están en este repositorio).
+Fotos del catálogo de Rayo Diecast Pro V4.07 — 427 fotos (solo lista, las imágenes NO están en este repositorio).
 Cada línea es la ruta tal como aparece en catalog.js (campo photo).
 
 assets/catalog/180sx.jpg
@@ -17,11 +17,14 @@ assets/catalog/alpha5-villains25.jpg
 assets/catalog/amg-gt-20ff.jpg
 assets/catalog/amg-gt-w23s3.jpg
 assets/catalog/audi-quattro-fl27.jpg
+assets/catalog/aventador-euro21.jpg
 assets/catalog/aventador.jpg
 assets/catalog/bentley-gt3.jpg
 assets/catalog/bmw-m3-27t.jpg
+assets/catalog/bmw-m3-e36-euro21.jpg
 assets/catalog/bmw-m3-e46-23c.jpg
 assets/catalog/bmw-m3-e46-24f.jpg
+assets/catalog/bmw-m3-e46-euro21.jpg
 assets/catalog/bmw-m5-23d.jpg
 assets/catalog/bmw-m5-91.jpg
 assets/catalog/bmw-m5.jpg
@@ -31,6 +34,7 @@ assets/catalog/buick-gnx-w23s2.jpg
 assets/catalog/buick-grand-national-19ff.jpg
 assets/catalog/camaro67-19mm.jpg
 assets/catalog/camaro67-offroad-23a.jpg
+assets/catalog/camaro67-offroad19.jpg
 assets/catalog/camaro68-fl27.jpg
 assets/catalog/camaro69-23b.jpg
 assets/catalog/camaro69-dream26.jpg
@@ -65,6 +69,7 @@ assets/catalog/charger70-16ff.jpg
 assets/catalog/charger70-ff20.jpg
 assets/catalog/charger70-gulf25.jpg
 assets/catalog/charger70-silver-anniv26.jpg
+assets/catalog/charger70-super21.jpg
 assets/catalog/charger70-tooned-26.jpg
 assets/catalog/charger70-w23s1.jpg
 assets/catalog/charger70rt-w23s3.jpg
@@ -75,6 +80,7 @@ assets/catalog/chevelle-dom24.jpg
 assets/catalog/chevelle-gray-19mm.jpg
 assets/catalog/chevelle-gray.jpg
 assets/catalog/chevelle-red-19mm.jpg
+assets/catalog/chevelle-ss70-super21.jpg
 assets/catalog/chevelle.jpg
 assets/catalog/chevelle70-13ff.jpg
 assets/catalog/chevelle70-16ff.jpg
@@ -89,7 +95,9 @@ assets/catalog/civic-ej1.jpg
 assets/catalog/corvette-grand-sport-21ff.jpg
 assets/catalog/corvette-gs-17ff.jpg
 assets/catalog/corvette-women24.jpg
+assets/catalog/corvette65-quick20.jpg
 assets/catalog/cuda-aar-24e.jpg
+assets/catalog/cuda-aar-quick20.jpg
 assets/catalog/datsun-510-wagon.jpg
 assets/catalog/datsun240z-course25.jpg
 assets/catalog/datsun240z-w23s3.jpg
@@ -97,8 +105,10 @@ assets/catalog/daytona-15ff.jpg
 assets/catalog/daytona69-14ff.jpg
 assets/catalog/daytona69-16ff.jpg
 assets/catalog/daytona69-w23s2.jpg
+assets/catalog/db5-euro21.jpg
 assets/catalog/db9-villains25.jpg
 assets/catalog/defender110-23d.jpg
+assets/catalog/defender110-offroad19.jpg
 assets/catalog/defender110.jpg
 assets/catalog/defender90-24g.jpg
 assets/catalog/defender90-fleet21.jpg
@@ -133,6 +143,7 @@ assets/catalog/escort-brian25.jpg
 assets/catalog/escort-rs1600-17ff.jpg
 assets/catalog/escort-w23s1.jpg
 assets/catalog/evo7-remix25.jpg
+assets/catalog/fairladyz-rewind19.jpg
 assets/catalog/fairlane-villains25.jpg
 assets/catalog/firebird-19mm.jpg
 assets/catalog/firebird77-re22m3.jpg
@@ -149,6 +160,7 @@ assets/catalog/gallardo-19fi.jpg
 assets/catalog/gallardo-23d.jpg
 assets/catalog/gallardo-560-20ff.jpg
 assets/catalog/gallardo.jpg
+assets/catalog/gclass-offroad19.jpg
 assets/catalog/giulia-gta-23c.jpg
 assets/catalog/giulia-gta.jpg
 assets/catalog/gladiator-fleet21.jpg
@@ -178,6 +190,7 @@ assets/catalog/head-starter-tooned25.jpg
 assets/catalog/hellcat-wb-fleet21.jpg
 assets/catalog/honda-del-sol.jpg
 assets/catalog/hummer-decades24.jpg
+assets/catalog/hummerh1-offroad19.jpg
 assets/catalog/ice-charger-21ff.jpg
 assets/catalog/ice-charger-w23s1.jpg
 assets/catalog/impala61-19ff.jpg
@@ -186,6 +199,7 @@ assets/catalog/impala61-mcm20.jpg
 assets/catalog/impala66-racing24.jpg
 assets/catalog/impala66.jpg
 assets/catalog/impreza-dream26.jpg
+assets/catalog/impreza-offroad19.jpg
 assets/catalog/integra-gsr-23c.jpg
 assets/catalog/integra-gsr-24g.jpg
 assets/catalog/integra-nitro27.jpg
@@ -219,6 +233,7 @@ assets/catalog/mclaren-720s-20ff.jpg
 assets/catalog/mclaren-720s.jpg
 assets/catalog/mclaren-senna.jpg
 assets/catalog/mclaren720s-27t.jpg
+assets/catalog/mclaren720s-euro21.jpg
 assets/catalog/mercedes-500-sel-24g.jpg
 assets/catalog/mercedes-500-sel.jpg
 assets/catalog/monte-carlo-19ff.jpg
@@ -237,12 +252,14 @@ assets/catalog/mustang67-14ff.jpg
 assets/catalog/mustang67-16ff.jpg
 assets/catalog/mustang92.jpg
 assets/catalog/nova-ss-23d.jpg
+assets/catalog/nova-ss70-super21.jpg
 assets/catalog/nova-wagon.jpg
 assets/catalog/nova66-course25.jpg
 assets/catalog/nova66-mcm20.jpg
 assets/catalog/nova70-decades24.jpg
 assets/catalog/nova70-re22m3.jpg
 assets/catalog/nsx-24e.jpg
+assets/catalog/nsx-quick20.jpg
 assets/catalog/nsx.jpg
 assets/catalog/nsx17-ff20.jpg
 assets/catalog/nsx17-re22m5.jpg
@@ -252,6 +269,8 @@ assets/catalog/pack-exotics5-2019.jpg
 assets/catalog/pack-fyl16-5pack19.jpg
 assets/catalog/pack-ghp55-5pack20.jpg
 assets/catalog/pack-gtn40-5pack21.jpg
+assets/catalog/pack-hjc15-bundle.jpg
+assets/catalog/pack-hkf07-bundle.jpg
 assets/catalog/pack-hkf08-bundle.jpg
 assets/catalog/pack-hly70-5pack23.jpg
 assets/catalog/pack-hnt21-10pack.jpg
@@ -278,6 +297,7 @@ assets/catalog/porsche718-27t.jpg
 assets/catalog/road-runner-17ff.jpg
 assets/catalog/road-runner-td26.jpg
 assets/catalog/roadrunner-25l.jpg
+assets/catalog/rx3-rewind19.jpg
 assets/catalog/rx3-tooned-26.jpg
 assets/catalog/rx7-19ff.jpg
 assets/catalog/rx7-19of.jpg
@@ -297,6 +317,7 @@ assets/catalog/s2000-16ff.jpg
 assets/catalog/s2000-17ff.jpg
 assets/catalog/s2000-18ff.jpg
 assets/catalog/s2000-fleet21.jpg
+assets/catalog/s2000-quick20.jpg
 assets/catalog/s2000-raceoff26.jpg
 assets/catalog/s2000-remix25.jpg
 assets/catalog/s2000-suki-27s.jpg
@@ -315,6 +336,7 @@ assets/catalog/sesto-2024-white.jpg
 assets/catalog/sesto-2024-zamac.jpg
 assets/catalog/silverado-tooned-5pack25.jpg
 assets/catalog/silverado-tooned-gulf25.jpg
+assets/catalog/silvia-csp311-rewind19.jpg
 assets/catalog/silvia-lb-fl27.jpg
 assets/catalog/silvia-s13-td26.jpg
 assets/catalog/silvia-s14-19of.jpg
@@ -328,6 +350,7 @@ assets/catalog/silvia-s15.jpg
 assets/catalog/silvia15-remix25.jpg
 assets/catalog/skyline-18ff.jpg
 assets/catalog/skyline-bcnr33-19of.jpg
+assets/catalog/skyline-bcnr33-quick20.jpg
 assets/catalog/skyline-bcnr33-re22m5.jpg
 assets/catalog/skyline-bnr32-19fi.jpg
 assets/catalog/skyline-bnr32-24e.jpg
@@ -336,8 +359,11 @@ assets/catalog/skyline-bnr34-19fi.jpg
 assets/catalog/skyline-bnr34-21ff.jpg
 assets/catalog/skyline-bnr34-23a.jpg
 assets/catalog/skyline-bnr34-re22m5.jpg
+assets/catalog/skyline-bnr34-super21.jpg
 assets/catalog/skyline-bnr34-w23s2.jpg
+assets/catalog/skyline-c210-rewind19.jpg
 assets/catalog/skyline-ht2000-w23s3.jpg
+assets/catalog/skyline-ht2000gtx-rewind19.jpg
 assets/catalog/skyline-r34-13ff.jpg
 assets/catalog/skyline-r34-14ff.jpg
 assets/catalog/skyline-r34-17ff.jpg
@@ -367,6 +393,7 @@ assets/catalog/supra-17ff.jpg
 assets/catalog/supra-23d.jpg
 assets/catalog/supra-chase.jpg
 assets/catalog/supra-copper-15ff.jpg
+assets/catalog/supra-gr-super21.jpg
 assets/catalog/supra-orange-brian25.jpg
 assets/catalog/supra-silver-anniv26.jpg
 assets/catalog/supra-tooned-gulf25.jpg
