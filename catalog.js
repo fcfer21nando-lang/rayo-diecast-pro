@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v4.03 — Catálogo de 342 entradas (323 tarjetas: los carros de pack cerrado
+/* RAYO DIECAST PRO v4.04 — Catálogo de 342 entradas (323 tarjetas: los carros de pack cerrado
    se juntan en una sola tarjeta por pack), 60 sets, 249 con guía de valor estimado.
    Guías actualizadas 2026-12-14 (rotación semanal, ventas vendidas Mercari).
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
