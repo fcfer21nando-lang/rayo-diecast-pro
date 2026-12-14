@@ -1,3 +1,13 @@
+# Rayo Diecast Pro — v3.99 (correcciones de precios por tienda)
+
+- HKD21 muestra Mercari $20.00 y eBay $26.95; HKD20 Mercari $10.00 y eBay $15.00, cada fuente con sus valores.
+- ¿Lo compro? en todas las fichas con precio verificado, con la misma mediana de la tabla.
+- Suelto vs set: con suma parcial no declara ganador; dice "suma parcial, falta precio de X carros".
+- Curva y estadísticas leen el garaje actual (valor real de hoy, año/serie/top 5 llenos; total de sets cuadra con Sets).
+- VALOR SIMILAR usa el precio en vivo verificado si no hay guía (JJM28 con valor).
+- Sobre V3.98, sin cambiar ningún otro precio. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.99, caché `rayo-diecast-v3.99`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.98 (precios por tienda siempre visibles)
 
 - El precio eBay se ve siempre que exista, también con Mercari (BNR34 HKD21: Mercari $20.00 y eBay $26.95; Porsche 718 HKD20: $10.00 y $15.00).
