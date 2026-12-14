@@ -429,7 +429,7 @@ function effectiveEst(c){if(estOf(c)!=null)return{value:estOf(c),source:c.estSou
 function estDisplay(c){let e=effectiveEst(c);return e?money(e.value)+" · "+estSourceText(e.source):"sin estimar"}
 async function backfillEstValues(cs){let n=0;for(let c of cs){let _cat=c.catalogId?(window.CATALOG||[]).find(x=>x.id===c.catalogId):null;if(_cat&&c.catalogPhoto!==_cat.photo){c.catalogPhoto=_cat.photo;try{await put("cars",c)}catch(e){}}let g=c.catalogId?guideEstFor(c.catalogId):null;let lp=_cat?livePriceOf(_cat):null;if(lp&&(estOf(c)==null||c.estSource==="guide"||c.estSource==="none"||(c.estSource==="live"&&+c.estValue!==lp.median))){c.estValue=lp.median;c.estSource="live";c.liveValue=lp.median;if(g)c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++;continue}if(!g)continue;if(estOf(c)==null||(c.estSource==="guide"&&+c.estValue!==g.value)){c.estValue=g.value;c.estSource=g.source;c.guideValue=g.value;try{await put("cars",c)}catch(e){}n++}}return n}
 /* ===== v3.28 HISTORIAL DE VALOR + VALOR SIMILAR + VENDER EN EBAY (todo local, sin servidor) ===== */
-const APP_VERSION="3.99";
+const APP_VERSION="4.00";
 const HISTORY_KEY="rdp_value_history";
 let valueHistory={};try{valueHistory=JSON.parse(localStorage.getItem(HISTORY_KEY)||"{}")||{}}catch(e){valueHistory={}}
 function snapshotValueHistory(){let today=localDate(),changed=false;(window.CATALOG||[]).forEach(c=>{if(c.singleId)return;/* v3.54: el historial de un carro de pack vive bajo su versión suelta */if(c.guideLow==null||c.guideHigh==null)return;let arr=valueHistory[c.id]||[],last=arr[arr.length-1];if(!last||+last.v!==+c.guideLow||+last.h!==+c.guideHigh){arr.push({v:+c.guideLow,h:+c.guideHigh,d:today,ver:APP_VERSION});valueHistory[c.id]=arr;changed=true}});if(changed){try{localStorage.setItem(HISTORY_KEY,JSON.stringify(valueHistory))}catch(e){}}}
@@ -948,7 +948,7 @@ document.addEventListener("DOMContentLoaded",statusCenter);setTimeout(statusCent
 
 /* V3.97 ¿Lo compro? + suelto vs set + curva + estadísticas */
 document.addEventListener("click",e=>{let b=e.target.closest("[data-buycheck]");if(!b)return;let box=b.closest("[data-storecompare]");let ask=parseFloat(box.querySelector("[data-buyprice]").value);let out=box.querySelector("[data-buyverdict]");if(!(ask>0)){out.textContent="Escribe el precio que te piden.";return}
-let rows=[...box.querySelectorAll("tbody tr")].map(tr=>{let t=tr.innerText;let m=t.match(/\$([0-9,.]+)/);let n=t.match(/(\d+) ventas?/);let d=t.match(/(\d{2}\/\d{2}\/\d{4})/);return {store:t.includes("eBay")?"eBay":t.includes("Mercari")?"Mercari":null,median:m?parseFloat(m[1].replace(",","")):null,n:n?n[1]:"?",date:d?d[1]:"sin fecha"}}).filter(r=>r.store&&r.median);
+let rows=[...box.querySelectorAll("tbody tr")].map(tr=>{let t=tr.innerText;let cell=tr.cells&&tr.cells[1]?tr.cells[1].innerText:"";let m=cell.match(/\$([0-9,.]+)/);let n=t.match(/(\d+) ventas?/);let d=t.match(/(\d{2}\/\d{2}\/\d{4})/);return {store:t.includes("eBay")?"eBay":t.includes("Mercari")?"Mercari":null,median:m?parseFloat(m[1].replace(",","")):null,n:n?n[1]:"?",date:d?d[1]:"sin fecha"}}).filter(r=>r.store&&r.median);
 if(!rows.length){out.textContent="Sin ventas verificadas de este carro: compara solo contra el valor guía de la ficha, rotulado como guía.";return}
 out.innerHTML=rows.map(r=>{let pct=Math.round((ask-r.median)/r.median*100);return `Te piden $${ask.toFixed(2)}. Mediana ${r.store} $${r.median.toFixed(2)} (${r.n} ventas, última ${r.date}): <b>${Math.abs(pct)}% ${pct>0?"arriba":pct<0?"abajo":"igual"}</b>.`}).join("<br>")});
 (function(){

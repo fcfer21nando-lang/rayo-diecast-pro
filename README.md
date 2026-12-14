@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v4.00 (veredicto con la mediana de la tabla)
+
+- ¿Lo compro? usa la mediana de la tabla, no un precio mencionado en la nota (ej. atípico de $120 ya no se toma como mediana).
+- Sobre V3.99, sin cambiar ningún precio. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V4.00, caché `rayo-diecast-v4.00`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.99 (correcciones de precios por tienda)
 
 - HKD21 muestra Mercari $20.00 y eBay $26.95; HKD20 Mercari $10.00 y eBay $15.00, cada fuente con sus valores.
