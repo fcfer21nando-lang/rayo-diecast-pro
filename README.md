@@ -1,3 +1,8 @@
+# Rayo Diecast Pro — v4.06 (sets Fast & Furious faltantes)
+
+- Agregados 84 carros y 10 sets: Walmart 2013/2014/2016/2017/2018, Walmart 2023 Serie 1/2/3 + 10-pack HNT21, y 5-Packs Fast & Furious como un solo set (5 tarjetas de pack completo 2019-2025). Fotos de tarjeta verificadas por código. Sin guías (sin estimar).
+- **Versión:** V4.06, caché `rayo-diecast-v4.06`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.05 (fotos correctas de tarjeta)
 
 - 16 carros que usaban la foto de otro lanzamiento idéntico ahora muestran la foto de tarjeta de su versión exacta por código (Silvia HYP73/GBW76, Gallardo JBM01, FJ60 JHW76, Mercedes JHW67, Mustang Boss JHW72/GBW89, BMW HYP70, Integra JDJ13, Skyline GBW79/GBW83, Jetta GBW85, Chevelle GBW86, Mustang GRK56, Hellcat GRL82, Defender GRK58).
