@@ -1,3 +1,9 @@
+# Rayo Diecast Pro — v4.05 (fotos correctas de tarjeta)
+
+- 16 carros que usaban la foto de otro lanzamiento idéntico ahora muestran la foto de tarjeta de su versión exacta por código (Silvia HYP73/GBW76, Gallardo JBM01, FJ60 JHW76, Mercedes JHW67, Mustang Boss JHW72/GBW89, BMW HYP70, Integra JDJ13, Skyline GBW79/GBW83, Jetta GBW85, Chevelle GBW86, Mustang GRK56, Hellcat GRL82, Defender GRK58).
+- Ningún precio cambió. Conteos: 342/323/60. FOTOS.txt: 326.
+- **Versión:** V4.05, caché `rayo-diecast-v4.05`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.04 (30 precios eBay lote 2)
 
 - Precio en vivo eBay (ventas vendidas, suelto en blíster, EE. UU., 90 días al 14/12/2026, sin envío) para 30 carros más, incl. 4Runner Chase dorado $75.00 y Road Trip/Boulevard. Lykan HNW49 débil (1 venta). FJ60 y Lykan de cada versión separados. Ningún otro precio cambió.
