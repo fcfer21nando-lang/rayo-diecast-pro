@@ -120,6 +120,36 @@ window.LIVE_PRICES = {
    Solo ventas reales completadas y verificadas, con fecha y fuente. Nunca precios
    de lista. Sin registro = la ficha muestra "Sin ventas" para esa tienda. */
 window.STORE_SALES = {
+"maxima-23c": {"eBay": {"median": 9.99, "n": 15, "low": 7.5, "high": 20.0, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"bmw-m3-e46-23c": {"eBay": {"median": 7.9, "n": 10, "low": 6.0, "high": 12.99, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"mustang-custom-23c": {"eBay": {"median": 10.99, "n": 5, "low": 6.0, "high": 13.99, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"giulia-gta-23c": {"eBay": {"median": 5.99, "n": 7, "low": 1.99, "high": 8.99, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"supra-23d": {"eBay": {"median": 17.59, "n": 15, "low": 14.0, "high": 23.75, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"defender110-23d": {"eBay": {"median": 7.99, "n": 6, "low": 4.78, "high": 10.95, "lastSale": "2026-11-20", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"nova-ss-23d": {"eBay": {"median": 6.5, "n": 6, "low": 5.99, "high": 15.38, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"bmw-m5-23d": {"eBay": {"median": 12.99, "n": 15, "low": 6.99, "high": 20.9, "lastSale": "2026-11-28", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"gallardo-23d": {"eBay": {"median": 9.0, "n": 5, "low": 5.99, "high": 16.95, "lastSale": "2026-12-06", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"ae86-trueno-24e": {"eBay": {"median": 8.99, "n": 4, "low": 4.99, "high": 13.8, "lastSale": "2026-12-14", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"ford-rs200-24e": {"eBay": {"median": 8.0, "n": 13, "low": 5.0, "high": 14.99, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"cuda-aar-24e": {"eBay": {"median": 8.99, "n": 15, "low": 6.0, "high": 14.99, "lastSale": "2026-12-05", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"skyline-bnr32-24e": {"eBay": {"median": 9.0, "n": 15, "low": 6.5, "high": 19.99, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"nsx-24e": {"eBay": {"median": 12.0, "n": 2, "low": 8.99, "high": 15.0, "lastSale": "2026-11-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"silvia-s15": {"eBay": {"median": 15.0, "n": 11, "low": 8.0, "high": 20.0, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"silvia-s15-24f": {"eBay": {"median": 15.0, "n": 11, "low": 8.0, "high": 20.0, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"soarer-24f": {"eBay": {"median": 6.95, "n": 15, "low": 5.6, "high": 13.96, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"gran-torino-24f": {"eBay": {"median": 6.5, "n": 5, "low": 6.0, "high": 9.0, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"mustang-boss302-24f": {"eBay": {"median": 5.5, "n": 6, "low": 4.0, "high": 8.49, "lastSale": "2026-11-23", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"bmw-m3-e46-24f": {"eBay": {"median": 7.99, "n": 1, "low": 7.99, "high": 7.99, "lastSale": "2026-11-24", "source": "eBay, ventas vendidas", "note": "débil: menos de 2 ventas limpias"}},
+"integra-gsr-24g": {"eBay": {"median": 10.0, "n": 9, "low": 8.43, "high": 21.95, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"mercedes-500-sel-24g": {"eBay": {"median": 4.95, "n": 3, "low": 4.49, "high": 9.79, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"porsche-911-38-24g": {"eBay": {"median": 7.94, "n": 2, "low": 5.99, "high": 9.89, "lastSale": "2026-10-01", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"fj43-24g": {"eBay": {"median": 9.99, "n": 12, "low": 7.0, "high": 14.99, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"defender90-24g": {"eBay": {"median": 6.49, "n": 2, "low": 4.99, "high": 7.99, "lastSale": "2026-12-06", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"silvia-s14-25l": {"eBay": {"median": 8.99, "n": 15, "low": 5.39, "high": 15.15, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"lm002-25l": {"eBay": {"median": 4.99, "n": 9, "low": 2.99, "high": 7.99, "lastSale": "2026-12-10", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"ccxr-25l": {"eBay": {"median": 9.89, "n": 15, "low": 5.0, "high": 16.1, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"roadrunner-25l": {"eBay": {"median": 7.0, "n": 15, "low": 5.49, "high": 14.99, "lastSale": "2026-12-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"gr-supra-25l": {"eBay": {"median": 9.99, "n": 15, "low": 3.74, "high": 14.99, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "gallardo":{eBay:{median:6.5,n:5,low:4.95,high:15.15,lastSale:"2026-12-08",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "porsche-911-38":{eBay:{median:8.75,n:8,low:4.5,high:15.15,lastSale:"2026-12-07",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "lancer-evo9":{eBay:{median:12.6,n:15,low:9.95,high:21.8,lastSale:"2026-12-10",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
@@ -303,3 +333,7 @@ window.SET_SALES = {
 };
 
 window.SET_NOSALES=["tooned-26","ff-2015","ff-27t","ff-re22m3"];
+
+window.STORE_NOSALES = window.STORE_NOSALES || {};
+
+window.STORE_NOSALES = Object.assign(window.STORE_NOSALES||{}, {"rx3-tooned-26": true});

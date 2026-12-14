@@ -1,3 +1,8 @@
+# Rayo Diecast Pro — v4.08 (precios eBay lote 3)
+
+- 29 carros con precio eBay verificado (ventas vendidas, suelto en blíster, sin envío, 90 días al 14/12/2026): HKD23, HNW52, HNW51, HKD29, HKD25, HKD26, HNW54, HKD28, HMG52, HVR61, HVR60, HYP68, HYP69, HYP67, HYP73, HRT95, HYP72, HYP71, HYP70 (débil, 1 venta), JDJ13, HRT94, HRT97, HRT96, HYP74, JBL99, JBL86, JBL88, JBL87, JBM00. RX-3 Tooned JJK02 sin ventas verificadas.
+- **Versión:** V4.08, caché `rayo-diecast-v4.08`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.07 (7 mixes Premium faltantes)
 
 - Agregados Furious Off-Road y Fast Rewind 2019, Quick Shifters 2020, Euro Fast y Fast Superstars 2021, Premium Bundle 1 y 2 de 2023. Fotos de tarjeta verificadas por código. Sin guías (sin estimar).
