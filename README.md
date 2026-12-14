@@ -1,3 +1,19 @@
+# Rayo Diecast Pro — v3.98 (precios por tienda siempre visibles)
+
+- El precio eBay se ve siempre que exista, también con Mercari (BNR34 HKD21: Mercari $20.00 y eBay $26.95; Porsche 718 HKD20: $10.00 y $15.00).
+- Con ventas en vivo verificadas, la tarjeta del catálogo y VALOR SIMILAR ya no dicen "Sin estimar" (JJM28 muestra $60.00).
+- Sobre V3.97 (¿Lo compro?, suelto vs set, curva, estadísticas). Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.98, caché `rayo-diecast-v3.98`, mismo IndexedDB.
+
+# Rayo Diecast Pro — v3.97 (¿Lo compro?, suelto vs set, curva y estadísticas)
+
+- **¿Lo compro?** en la ficha: escribes el precio que piden y da veredicto por fuente (Mercari/eBay sin mezclar) con mediana, ventas, última fecha y % arriba/abajo. Sin ventas verificadas lo dice y solo compara contra la guía rotulada.
+- **Suelto vs set** en cada set/pack: precio del set contra suma de sueltos con precio verificado; si faltan, "X de 5 con precio" y suma parcial.
+- **Curva de valor** en Finanzas: punto fechado del valor total, empezando hoy, sin inventar pasado.
+- **Estadísticas**: % de sets Fast & Furious completos, carros por año y serie, top 5 valiosos y sets a 1 carro.
+- Sobre V3.96. Conteos: 342/323/60, 249 con guía. FOTOS.txt: 326.
+- **Versión:** V3.97, caché `rayo-diecast-v3.97`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v3.96 (tarjeta del garaje limpia)
 
 - En el garaje cada tarjeta muestra solo foto, nombre y precio verificado en vivo si hay. Todo lo demás (serie, condición, variación, etiquetas, mercado, valor estimado, compra y ganancia) se ve al abrir el carro.
