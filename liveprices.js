@@ -120,6 +120,34 @@ window.LIVE_PRICES = {
    Solo ventas reales completadas y verificadas, con fecha y fuente. Nunca precios
    de lista. Sin registro = la ficha muestra "Sin ventas" para esa tienda. */
 window.STORE_SALES = {
+"deora-toond-26": {"eBay": {"median": 4.99, "n": 7, "low": 1.99, "high": 12.49, "lastSale": "2026-12-14", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"golf-mk1-tooned-26": {"eBay": {"median": 1.99, "n": 3, "low": 1.49, "high": 2.99, "lastSale": "2026-12-04", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"charger70-tooned-26": {"eBay": {"median": 2.47, "n": 6, "low": 2.0, "high": 6.5, "lastSale": "2026-11-28", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"charger70-gulf25": {"eBay": {"median": 4.05, "n": 1, "low": 4.05, "high": 4.05, "lastSale": "2026-10-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
+"chevelle-gray": {"eBay": {"median": 7.2, "n": 6, "low": 5.99, "high": 14.99, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"buick-gn-19ff": {"eBay": {"median": 12.5, "n": 2, "low": 9.99, "high": 15.0, "lastSale": "2026-11-19", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"rx7-19ff": {"eBay": {"median": 6.0, "n": 1, "low": 6.0, "high": 6.0, "lastSale": "2026-12-01", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
+"lancer-evo-19ff": {"eBay": {"median": 37.57, "n": 8, "low": 32.0, "high": 49.95, "lastSale": "2026-12-05", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"monte-carlo-19ff": {"eBay": {"median": 8.0, "n": 5, "low": 7.99, "high": 13.94, "lastSale": "2026-12-07", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"370z-19ff": {"eBay": {"median": 7.49, "n": 6, "low": 6.99, "high": 8.0, "lastSale": "2026-12-05", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"impala61-19ff": {"eBay": {"median": 9.0, "n": 5, "low": 4.25, "high": 14.65, "lastSale": "2026-12-06", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"370z-20ff": {"eBay": {"median": 6.5, "n": 2, "low": 6.0, "high": 6.99, "lastSale": "2026-12-02", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"mclaren-720s-20ff": {"eBay": {"median": 5.5, "n": 2, "low": 4.0, "high": 6.99, "lastSale": "2026-11-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"gallardo-560-20ff": {"eBay": {"median": 6.99, "n": 3, "low": 6.25, "high": 7.99, "lastSale": "2026-12-04", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"torino-20ff": {"eBay": {"median": 8.62, "n": 4, "low": 5.99, "high": 14.99, "lastSale": "2026-12-05", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"skyline-bnr34-21ff": {"eBay": {"median": 40.0, "n": 5, "low": 20.0, "high": 46.88, "lastSale": "2026-12-15", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"350z-td26": {"eBay": {"median": 10.0, "n": 4, "low": 8.0, "high": 12.99, "lastSale": "2026-11-02", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"silvia-s15-td26": {"eBay": {"median": 7.99, "n": 11, "low": 6.0, "high": 17.99, "lastSale": "2026-12-07", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"monte-carlo-td26": {"eBay": {"median": 8.99, "n": 13, "low": 3.98, "high": 15.0, "lastSale": "2026-12-13", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"road-runner-td26": {"eBay": {"median": 6.48, "n": 6, "low": 3.0, "high": 8.0, "lastSale": "2026-12-04", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"silvia-s13-td26": {"eBay": {"median": 6.44, "n": 4, "low": 4.99, "high": 15.88, "lastSale": "2026-12-06", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"s2000-women24": {"eBay": {"median": 38.0, "n": 6, "low": 33.95, "high": 45.0, "lastSale": "2026-11-24", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"rx8-women24": {"eBay": {"median": 21.99, "n": 3, "low": 19.99, "high": 25.0, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"cayman-women24": {"eBay": {"median": 18.7, "n": 1, "low": 18.7, "high": 18.7, "lastSale": "2026-11-02", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
+"gt40-women24": {"eBay": {"median": 12.99, "n": 1, "low": 12.99, "high": 12.99, "lastSale": "2026-11-26", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
+"corvette-women24": {"eBay": {"median": 8.49, "n": 1, "low": 8.49, "high": 8.49, "lastSale": "2026-11-17", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
+"elcamino-decades24": {"eBay": {"median": 10.5, "n": 1, "low": 10.5, "high": 10.5, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
+"nova70-decades24": {"eBay": {"median": 5.0, "n": 1, "low": 5.0, "high": 5.0, "lastSale": "2026-09-29", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "débil: menos de 2 ventas limpias"}},
 "maxima-23c": {"eBay": {"median": 9.99, "n": 15, "low": 7.5, "high": 20.0, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "bmw-m3-e46-23c": {"eBay": {"median": 7.9, "n": 10, "low": 6.0, "high": 12.99, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "mustang-custom-23c": {"eBay": {"median": 10.99, "n": 5, "low": 6.0, "high": 13.99, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
@@ -337,3 +365,5 @@ window.SET_NOSALES=["tooned-26","ff-2015","ff-27t","ff-re22m3"];
 window.STORE_NOSALES = window.STORE_NOSALES || {};
 
 window.STORE_NOSALES = Object.assign(window.STORE_NOSALES||{}, {"rx3-tooned-26": true});
+
+window.STORE_NOSALES = Object.assign(window.STORE_NOSALES||{}, {"amg-gt-20ff": true, "corvette-gs-21ff": true});
