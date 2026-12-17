@@ -1,3 +1,8 @@
+# Rayo Diecast Pro — v4.11 (precios eBay lotes 5 y 6)
+
+- 60 carros con precio eBay verificado (ventas vendidas, suelto en blíster, sin envío, 90 días): HRW43–HRW55, JBY29–JBY48 y TH/STH 2026 JJM00–JJM27. Débiles (1 venta): HRW53, HRW55, JBY38, JBY42, JJM18.
+- **Versión:** V4.11, caché `rayo-diecast-v4.11`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.10 (arreglo de ficha)
 
 - Arreglo: con 2+ puntos de historial, la ficha vuelve a mostrar "¿Lo compro?", "COMPARAR PRECIOS" y el precio eBay junto a Mercari, sin copiarse.
