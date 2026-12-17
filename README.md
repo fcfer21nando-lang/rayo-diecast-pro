@@ -1,3 +1,8 @@
+# Rayo Diecast Pro — v4.10 (arreglo de ficha)
+
+- Arreglo: con 2+ puntos de historial, la ficha vuelve a mostrar "¿Lo compro?", "COMPARAR PRECIOS" y el precio eBay junto a Mercari, sin copiarse.
+- **Versión:** V4.10, caché `rayo-diecast-v4.10`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.09 (precios eBay lote 4)
 
 - 28 carros con precio eBay verificado (ventas vendidas, suelto en blíster, sin envío, 90 días al 15/12/2026): JJH50, JJK16, JJK26, JCB63 (débil), JBL94, FYY55, FYY54 (débil), FYY56, FYY53, FYY52, FYY57, GJV58, GJV59, GJV60, GJV61, GRP56, JKX05, JKX06, JKX07, JKX08, JKX09, HRW36, HRW37, HRW38–HRW42 (débiles). GJV57 y GRP58 sin ventas verificadas.
