@@ -1,3 +1,12 @@
+# Rayo Diecast Pro — v4.12 (rotación semanal de precios + generar mi lista, 21 dic 2026)
+
+- Nuevo botón "📋 Generar mi lista" en Mi colección: crea la lista de carros del garaje (nombre, código, serie y valor estimado, con total) para copiar, compartir o descargar como .txt.
+
+- 9 guías nuevas (antes sin estimar) con ventas vendidas Mercari, variante exacta, suelto en blíster, sin envío: Supra cobre 2015 CMJ22 $25.99–$35 (2 ventas), 350Z 2015 CJL34 $22–$23.67 (2), Buick GN 2015 CJL36 $6.89–$7.60 (2), WRX STI 2015 CJL37 $15.75–$17.96 (2), S2000 Furious Fleet GRK60 $4.37–$29.18 (5, dispersión amplia), Custom Mustang GRK56 $6.09–$11.61 (5), Hellcat Widebody GRL82 $8–$15.75 (4), Gladiator GRK52 $8–$13.35 (4), Defender 90 GRK58 $4–$9.50 (4).
+- Revisados sin guía nueva por falta de evidencia (menos de 2 ventas limpias): Daytona CMK18, Charger mate CMJ23, Torino CJL33, GT-40 CJL38, 240SX HCP27 y los 2027 Mix T/Fast Life (JRP04, JRP05, JRN95, JRP01, JRP02, JVJ15, aún sin ventas vendidas).
+- Ningún otro precio, foto, set ni dato cambió. Conteos: 463 entradas / 403 tarjetas / 77 sets, 258 con guía, 205 sin estimar, 5 Chase.
+- **Versión:** V4.12, caché `rayo-diecast-v4.12`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.11 (precios eBay lotes 5 y 6)
 
 - 60 carros con precio eBay verificado (ventas vendidas, suelto en blíster, sin envío, 90 días): HRW43–HRW55, JBY29–JBY48 y TH/STH 2026 JJM00–JJM27. Débiles (1 venta): HRW53, HRW55, JBY38, JBY42, JJM18.

@@ -1,6 +1,6 @@
-/* RAYO DIECAST PRO v4.11 — Catálogo de 342 entradas (323 tarjetas: los carros de pack cerrado
-   se juntan en una sola tarjeta por pack), 60 sets, 249 con guía de valor estimado.
-   Guías actualizadas 2026-12-14 (rotación semanal, ventas vendidas Mercari).
+/* RAYO DIECAST PRO v4.12 — Catálogo de 463 entradas (403 tarjetas: los carros de pack cerrado
+   se juntan en una sola tarjeta por pack), 77 sets, 258 con guía de valor estimado.
+   Guías actualizadas 2026-12-21 (rotación semanal, ventas vendidas Mercari).
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
    Campo hunt: "TH" = Treasure Hunt regular, "STH" = Super Treasure Hunt; en
    los 30 mainline 2026 y en el Super Treasure Hunt 2020 (sesto-2020-sth).
@@ -318,18 +318,18 @@ window.CATALOG=[
 {id:"camaro67-19mm",name:"'67 Chevrolet Camaro",series:"Premium",casting:"GBW87 · GBW75",variation:"1/4 Mile Muscle 4/5 · Naranja · Raya negra",chase:false,guideLow:9.99,guideHigh:12.5,photo:"assets/catalog/camaro67-19mm.jpg",set:"ff-mm19",inStores:false},
 {id:"mustang-boss302-19mm",identicalTo:"mustang-boss302-24f",name:"1969 Ford Mustang Boss 302",series:"Premium",casting:"GBW89 · GBW75",variation:"1/4 Mile Muscle 5/5 · Blanco · Rayas negras",chase:false,guideLow:8,guideHigh:20,photo:"assets/catalog/mustang-boss302-19mm.jpg",set:"ff-mm19",inStores:false},
 {id:"daytona-15ff",name:"'69 Dodge Charger Daytona",series:"Mainline",casting:"CMK18",variation:"Regular 1/8 · Rojo oscuro · Fast & Furious 6",chase:false,photo:"assets/catalog/daytona-15ff.jpg",set:"ff-2015",inStores:false},
-{id:"supra-copper-15ff",name:"'94 Toyota Supra",series:"Mainline",casting:"CMJ22",variation:"Regular 2/8 · Cobre metalflake · 2 Fast 2 Furious",chase:false,photo:"assets/catalog/supra-copper-15ff.jpg",set:"ff-2015",inStores:false},
+{id:"supra-copper-15ff",name:"'94 Toyota Supra",series:"Mainline",casting:"CMJ22",variation:"Regular 2/8 · Cobre metalflake · 2 Fast 2 Furious",chase:false,guideLow:25.99,guideHigh:35,photo:"assets/catalog/supra-copper-15ff.jpg",set:"ff-2015",inStores:false},
 {id:"charger-matte-15ff",name:"'70 Dodge Charger R/T",series:"Mainline",casting:"CMJ23",variation:"Regular 3/8 · Negro mate · Fast & Furious 6",chase:false,photo:"assets/catalog/charger-matte-15ff.jpg",set:"ff-2015",inStores:false},
 {id:"torino-15ff",name:"'72 Ford Gran Torino Sport",series:"Mainline",casting:"CJL33",variation:"Regular 4/8 · Verde · Fast & Furious",chase:false,photo:"assets/catalog/torino-15ff.jpg",set:"ff-2015",inStores:false},
-{id:"350z-15ff",name:"Nissan 350Z",series:"Mainline",casting:"CJL34",variation:"Regular 5/8 · Gris oscuro metalflake · Tokyo Drift",chase:false,photo:"assets/catalog/350z-15ff.jpg",set:"ff-2015",inStores:false},
-{id:"buick-gn-15ff",name:"Buick Grand National",series:"Mainline",casting:"CJL36",variation:"Regular 6/8 · Negro · Fast & Furious",chase:false,photo:"assets/catalog/buick-gn-15ff.jpg",set:"ff-2015",inStores:false},
-{id:"wrx-15ff",name:"Subaru WRX STI",series:"Mainline",casting:"CJL37",variation:"Regular 7/8 · Gris y negro · Fast & Furious",chase:false,photo:"assets/catalog/wrx-15ff.jpg",set:"ff-2015",inStores:false},
+{id:"350z-15ff",name:"Nissan 350Z",series:"Mainline",casting:"CJL34",variation:"Regular 5/8 · Gris oscuro metalflake · Tokyo Drift",chase:false,guideLow:22,guideHigh:23.67,photo:"assets/catalog/350z-15ff.jpg",set:"ff-2015",inStores:false},
+{id:"buick-gn-15ff",name:"Buick Grand National",series:"Mainline",casting:"CJL36",variation:"Regular 6/8 · Negro · Fast & Furious",chase:false,guideLow:6.89,guideHigh:7.6,photo:"assets/catalog/buick-gn-15ff.jpg",set:"ff-2015",inStores:false},
+{id:"wrx-15ff",name:"Subaru WRX STI",series:"Mainline",casting:"CJL37",variation:"Regular 7/8 · Gris y negro · Fast & Furious",chase:false,guideLow:15.75,guideHigh:17.96,photo:"assets/catalog/wrx-15ff.jpg",set:"ff-2015",inStores:false},
 {id:"gt40-15ff",name:"Ford GT-40",series:"Mainline",casting:"CJL38",variation:"Regular 8/8 · Azul metalflake · Fast Five",chase:false,photo:"assets/catalog/gt40-15ff.jpg",set:"ff-2015",inStores:false},
-{id:"s2000-fleet21",name:"Honda S2000",series:"Premium",casting:"GRK60 · GBW75",variation:"Furious Fleet 1/5 · Negro · Estrellas ninja · Yokohama",chase:false,photo:"assets/catalog/s2000-fleet21.jpg",set:"ff-fleet21",inStores:false},
-{id:"mustang-fleet21",identicalTo:"mustang-custom-23c",name:"Custom Mustang",series:"Premium",casting:"GRK56 · GBW75",variation:"Furious Fleet 2/5 · Azul Deep Impact · Rayas blancas",chase:false,photo:"assets/catalog/mustang-fleet21.jpg",set:"ff-fleet21",inStores:false},
-{id:"hellcat-wb-fleet21",identicalTo:"charger-hellcat-wb-23b",name:"Dodge Charger SRT Hellcat Widebody",series:"Premium",casting:"GRL82 · GBW75",variation:"Furious Fleet 3/5 · Negro · Rayas finas en el cofre",chase:false,photo:"assets/catalog/hellcat-wb-fleet21.jpg",set:"ff-fleet21",inStores:false},
-{id:"gladiator-fleet21",name:"'20 Jeep Gladiator",series:"Premium",casting:"GRK52 · GBW75",variation:"Furious Fleet 4/5 · Plateado",chase:false,photo:"assets/catalog/gladiator-fleet21.jpg",set:"ff-fleet21",inStores:false},
-{id:"defender90-fleet21",identicalTo:"defender90-24g",name:"Land Rover Defender 90",series:"Premium",casting:"GRK58 · GBW75",variation:"Furious Fleet 5/5 · Negro brillante",chase:false,photo:"assets/catalog/defender90-fleet21.jpg",set:"ff-fleet21",inStores:false},
+{id:"s2000-fleet21",name:"Honda S2000",series:"Premium",casting:"GRK60 · GBW75",variation:"Furious Fleet 1/5 · Negro · Estrellas ninja · Yokohama",chase:false,guideLow:4.37,guideHigh:29.18,photo:"assets/catalog/s2000-fleet21.jpg",set:"ff-fleet21",inStores:false},
+{id:"mustang-fleet21",identicalTo:"mustang-custom-23c",name:"Custom Mustang",series:"Premium",casting:"GRK56 · GBW75",variation:"Furious Fleet 2/5 · Azul Deep Impact · Rayas blancas",chase:false,guideLow:6.09,guideHigh:11.61,photo:"assets/catalog/mustang-fleet21.jpg",set:"ff-fleet21",inStores:false},
+{id:"hellcat-wb-fleet21",identicalTo:"charger-hellcat-wb-23b",name:"Dodge Charger SRT Hellcat Widebody",series:"Premium",casting:"GRL82 · GBW75",variation:"Furious Fleet 3/5 · Negro · Rayas finas en el cofre",chase:false,guideLow:8,guideHigh:15.75,photo:"assets/catalog/hellcat-wb-fleet21.jpg",set:"ff-fleet21",inStores:false},
+{id:"gladiator-fleet21",name:"'20 Jeep Gladiator",series:"Premium",casting:"GRK52 · GBW75",variation:"Furious Fleet 4/5 · Plateado",chase:false,guideLow:8,guideHigh:13.35,photo:"assets/catalog/gladiator-fleet21.jpg",set:"ff-fleet21",inStores:false},
+{id:"defender90-fleet21",identicalTo:"defender90-24g",name:"Land Rover Defender 90",series:"Premium",casting:"GRK58 · GBW75",variation:"Furious Fleet 5/5 · Negro brillante",chase:false,guideLow:4,guideHigh:9.5,photo:"assets/catalog/defender90-fleet21.jpg",set:"ff-fleet21",inStores:false},
 {id:"gnx-27s",name:"'87 Buick Regal GNX",series:"Premium",casting:"JRN94 · HNW46",variation:"Regular 2/5 · Negro · Fast & Furious 2027 Mix 1 (S)",chase:false,photo:"assets/catalog/gnx-27s.jpg",set:"ff-27s",inStores:"soon"},
 {id:"chaser-27s",name:"Toyota Chaser JZX100",series:"Premium",casting:"JRN98 · HNW46",variation:"Regular 3/5 · Amarillo · Fast & Furious 2027 Mix 1 (S)",chase:false,photo:"assets/catalog/chaser-27s.jpg",set:"ff-27s",inStores:"soon"},
 {id:"s2000-suki-27s",name:"Honda S2000",series:"Premium",casting:"JRN99 · HNW46",variation:"Regular 4/5 · Rosa (Suki) · Fast & Furious 2027 Mix 1 (S)",chase:false,photo:"assets/catalog/s2000-suki-27s.jpg",set:"ff-27s",inStores:"soon"},
