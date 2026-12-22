@@ -1,3 +1,12 @@
+# Rayo Diecast Pro — v4.13 (lote de mejoras, 21 dic 2026)
+
+- Botón "📋 Generar mi lista" también en Lista de deseos: nombre, código, serie, precio meta y precio en vivo, para copiar, compartir o descargar.
+- Al agregar un carro desde Sets (o con el + en general) la vista ya no se mueve: se guarda la posición del set en pantalla y se restaura tras actualizar, aunque el set cambie de lugar al subir su %.
+- Ficha del garaje reorganizada: abajo fijos solo **Cerrar** y **Editar** (botones grandes); "Agregar a mi oferta de cambio", "Vender en eBay", "Eliminar" y las etiquetas bajaron al cuerpo de la ficha ("Más acciones"), sin tapar el contenido. La barra inferior de las fichas ahora envuelve botones grandes.
+- 10-packs igual que los 5-packs: nuevo set único **"10-Packs Fast & Furious"** con una tarjeta por pack cerrado (2023 HNT21, 2024 HVX27, 2025 JCT92, 2026 JMH16, foto de la caja completa); ya no salen los carros sueltos con tarjeta que no es. Los sueltos siguen en sus sets Silver Series. Tener el pack cuenta en el set y el suelto-vs-pack se sigue mostrando por pack con los precios ya verificados. Sets: 77 → 74; entradas 463 y guías 258 sin cambio, ningún precio cambió.
+- Fotos: auditadas las fotos compartidas del catálogo — solo los miembros de pack comparten la foto de su caja (correcto, con insignia SOLO EN PACK). Las fotos de Fast Stars 2021 son las tarjetas correctas de ese set; el problema que se veía era los sueltos del 10-pack 2024 con tarjeta individual, resuelto al agrupar los 10-packs.
+- **Versión:** V4.13, caché `rayo-diecast-v4.13`, mismo IndexedDB.
+
 # Rayo Diecast Pro — v4.12 (rotación semanal de precios + generar mi lista, 21 dic 2026)
 
 - Nuevo botón "📋 Generar mi lista" en Mi colección: crea la lista de carros del garaje (nombre, código, serie y valor estimado, con total) para copiar, compartir o descargar como .txt.
