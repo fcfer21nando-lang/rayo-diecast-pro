@@ -1,0 +1,29 @@
+name: Prueba fotos
+on:
+  push:
+    branches: [prueba-fotos]
+    paths: [".github/workflows/prueba-fotos.yml"]
+permissions:
+  contents: write
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: prueba-fotos
+      - name: Descargar 10 fotos de la app en vivo
+        run: |
+          mkdir -p assets/catalog
+          for f in eclipse-chase.jpg supra-chase.jpg rx7-chase.jpg charger-chase.jpg challenger-ff.jpg silvia-s15.jpg skyline-bnr32.jpg 350z.jpg bmw-m5.jpg nsx.jpg; do
+            curl -fsSL "https://rayo-diecast-pro.vercel.app/assets/catalog/$f" -o "assets/catalog/$f"
+          done
+          ls -l assets/catalog
+          file assets/catalog/*.jpg
+      - name: Guardar en la rama
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/catalog
+          git commit -m "Prueba: 10 fotos desde la app en vivo"
+          git push origin prueba-fotos
