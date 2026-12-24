@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v4.14 (diseno oscuro pro + precios lotes 7 y 8 + Silvia, 23 dic 2026)
+
+- **Diseno oscuro pro:** paleta cerrada con significado fijo (rojo = accion/activo, dorado = precio verificado y progreso, verde = en tu garaje/completo, azul = informacion), letra minima legible de 12px en toda la app (fuera los 8-11px), tarjeta unica minima (foto, nombre, precio verificado), navegacion inferior de 5, botones minimos de 44px. Cambio visual notorio, sin cambiar funcionamiento: precios eBay/Mercari separados, garaje minimizado, + en 1 toque, "¿Lo compro?", Sets, Caceria, sincronizacion y ficha Cerrar/Editar + Mas acciones quedan igual.
+- **Lote 7 eBay (30 carros con precio):** JJM29 Firebird STH $63.00, 13 Elite 64 (JJY51 C30 $99.00, JCP47 Ferrari 330 P4 $64.98) y JKX10-JKX24/JPP15/JNK49. Ventas vendidas, suelto en blíster (Elite 64 en su caja), EE. UU., 90 dias al 2026-12-23, sin envio. Ninguno debil ni sin ventas. JKX11: los anuncios lo nombran Chevy Fleetline 1948; la tarjeta solo dice "Chevy Fleetline" sin ano, asi que el nombre del catalogo (1950) se dejo como estaba por duda.
+- **Lote 8 eBay (26 con precio, 4 sin ventas verificadas):** JPP18, Sesto Elemento 2014-2024 (STH GHG17 $99.97 separado del regular GHC35 $5.00 debil), Fast Imports/1/4 Mile Muscle 2019, Fast & Furious 2015 y Furious Fleet. 90 dias al 2026-12-18, sin envio; el rango no quedo registrado (low=high=mediana, marcado en la nota). Debiles (1 venta): BDC81, DHR02, GHC35, GBW86, CJL34. Sin ventas: DWF28, GTF10, CJL37, CJL38. CMK18 y CJL38 mapeados a la version 2015 (la secuencia del lote), no al relanzamiento Walmart 2016 con el mismo codigo. Las guias Mercari de la V4.12 no se tocaron.
+- **Silvia HYP73:** una sola escritura de precio silvia-s15 a $15.00 (11 ventas, $8.00-$20.00, ultima 2026-12-13); se borro la escritura vieja de $20.00 que la sobrescribia. Las entradas gemelas silvia-s15 y silvia-s15-24f se quedan.
+- **Version:** V4.14, cache `rayo-diecast-v4.14`, mismo IndexedDB. Publicada por GitHub->Vercel (push a main).
+
 # Rayo Diecast Pro — v4.13 (lote de mejoras, 21 dic 2026)
 
 - Botón "📋 Generar mi lista" también en Lista de deseos: nombre, código, serie, precio meta y precio en vivo, para copiar, compartir o descargar.

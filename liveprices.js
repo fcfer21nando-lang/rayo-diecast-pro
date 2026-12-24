@@ -272,7 +272,6 @@ window.STORE_SALES = {
 "rx7-chase":{eBay:{median:32.99,n:15,low:28.59,high:39.75,lastSale:"2026-12-13",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "charger-chase":{eBay:{median:28.99,n:15,low:18.0,high:34.99,lastSale:"2026-12-12",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "challenger-ff":{eBay:{median:7.7,n:9,low:3.75,high:14.99,lastSale:"2026-12-09",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
-"silvia-s15":{eBay:{median:20.0,n:6,low:15.0,high:22.5,lastSale:"2026-12-13",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "skyline-bnr32":{eBay:{median:10.48,n:4,low:7.99,high:12.99,lastSale:"2026-11-26",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "350z":{eBay:{median:9.0,n:15,low:5.0,high:18.38,lastSale:"2026-12-12",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
 "bmw-m5":{eBay:{median:7.99,n:15,low:3.88,high:17.99,lastSale:"2026-12-13",source:"eBay, ventas vendidas (suelto en blíster, sin envío)"}},
@@ -362,7 +361,65 @@ window.STORE_SALES = {
   "integra-nitro27": { "eBay": { median: 8.0, low: 6.0, high: 13.95, n: 8, fetched: "2026-12-12", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-12-05" } },
   "rx7-nitro27": { "eBay": { median: 8.5, low: 6.0, high: 15.0, n: 10, fetched: "2026-12-12", source: "eBay, ventas vendidas (suelto en blíster, sin envío)", lastSale: "2026-11-30" } },
   "escort-19fi": { "eBay": { median: 7.25, low: 6.0, high: 14.0, n: 5, fetched: "2026-12-12", source: "eBay, ventas vendidas (suelto en blíster, sin envío) (débil)", lastSale: "2026-12-07" } },
-  "pack-jmn13-brian": { "eBay": { median: 75.73, low: 38.47, high: 99, n: 20, fetched: "2026-12-11", source: "eBay, ventas vendidas (set completo, sin envío)", lastSale: "2026-12-11" } }
+  "pack-jmn13-brian": { "eBay": { median: 75.73, low: 38.47, high: 99, n: 20, fetched: "2026-12-11", source: "eBay, ventas vendidas (set completo, sin envío)", lastSale: "2026-12-11" } },
+/* V4.14 lote 7: eBay vendidos, 90 dias al 2026-12-23, sin envio. */
+"sth-2026-firebird-400": {"eBay": {"median": 63.0, "n": 15, "low": 50.0, "high": 74.99, "lastSale": "2026-12-22", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-mclaren-m6gt": {"eBay": {"median": 14.99, "n": 15, "low": 7.5, "high": 22.88, "lastSale": "2026-12-23", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-aston-valkyrie": {"eBay": {"median": 19.99, "n": 15, "low": 16.0, "high": 30.88, "lastSale": "2026-12-21", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-porsche-911-gt2-evo": {"eBay": {"median": 36.0, "n": 15, "low": 26.0, "high": 50.0, "lastSale": "2026-12-20", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-bmw-m3-touring": {"eBay": {"median": 15.0, "n": 15, "low": 7.99, "high": 28.0, "lastSale": "2026-12-22", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-ae86-levin": {"eBay": {"median": 18.49, "n": 15, "low": 9.99, "high": 22.5, "lastSale": "2026-12-18", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-bmw-30-csl": {"eBay": {"median": 15.94, "n": 15, "low": 11.5, "high": 26.88, "lastSale": "2026-12-21", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-ferrari-330-p4": {"eBay": {"median": 64.98, "n": 15, "low": 44.0, "high": 84.88, "lastSale": "2026-12-21", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-aventador-olive": {"eBay": {"median": 30.0, "n": 15, "low": 21.5, "high": 38.88, "lastSale": "2026-12-20", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-mercedes-300sl": {"eBay": {"median": 17.99, "n": 7, "low": 11.5, "high": 26.88, "lastSale": "2026-12-14", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-mazda-rx7-lbwk": {"eBay": {"median": 19.99, "n": 15, "low": 15.0, "high": 29.99, "lastSale": "2026-12-21", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-g63-6x6": {"eBay": {"median": 25.0, "n": 15, "low": 19.5, "high": 37.95, "lastSale": "2026-12-23", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-nissan-stagea": {"eBay": {"median": 24.5, "n": 15, "low": 19.95, "high": 39.99, "lastSale": "2026-12-22", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"elite64-c30-dually": {"eBay": {"median": 99.0, "n": 15, "low": 89.0, "high": 124.99, "lastSale": "2026-12-23", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"impreza-dream26": {"eBay": {"median": 7.97, "n": 10, "low": 4.95, "high": 11.49, "lastSale": "2026-12-16", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"fleetline-dream26": {"eBay": {"median": 6.0, "n": 5, "low": 3.99, "high": 8.0, "lastSale": "2026-12-16", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"mustang-custom-dream26": {"eBay": {"median": 5.99, "n": 15, "low": 1.99, "high": 12.95, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"camaro69-dream26": {"eBay": {"median": 4.05, "n": 8, "low": 3.18, "high": 6.0, "lastSale": "2026-12-20", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"maxima-dream26": {"eBay": {"median": 7.0, "n": 4, "low": 6.98, "high": 7.99, "lastSale": "2026-10-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"celica-raceoff26": {"eBay": {"median": 8.0, "n": 12, "low": 4.89, "high": 15.96, "lastSale": "2026-12-20", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"rx7-raceoff26": {"eBay": {"median": 6.99, "n": 3, "low": 4.89, "high": 11.99, "lastSale": "2026-11-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"jetta-raceoff26": {"eBay": {"median": 11.97, "n": 8, "low": 9.89, "high": 15.0, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"s2000-raceoff26": {"eBay": {"median": 8.0, "n": 15, "low": 5.0, "high": 13.0, "lastSale": "2026-12-23", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"civic-eg-raceoff26": {"eBay": {"median": 7.99, "n": 13, "low": 6.0, "high": 12.0, "lastSale": "2026-11-30", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"civic-ej1-silver-anniv26": {"eBay": {"median": 8.0, "n": 15, "low": 6.0, "high": 19.99, "lastSale": "2026-12-20", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"charger70-silver-anniv26": {"eBay": {"median": 6.75, "n": 15, "low": 3.0, "high": 9.99, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"eclipse-silver-anniv26": {"eBay": {"median": 8.5, "n": 15, "low": 7.5, "high": 10.36, "lastSale": "2026-12-07", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"rx7-silver-anniv26": {"eBay": {"median": 7.5, "n": 15, "low": 4.5, "high": 10.25, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"supra-silver-anniv26": {"eBay": {"median": 11.95, "n": 3, "low": 9.99, "high": 15.0, "lastSale": "2026-10-22", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+"eclipse-nitro27": {"eBay": {"median": 10.0, "n": 15, "low": 7.5, "high": 15.99, "lastSale": "2026-12-15", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)"}},
+/* V4.14 lote 8: eBay vendidos, 90 dias al 2026-12-18, sin envio. Rango no registrado: low=high=mediana. */
+"civic-eg-nitro27": {"eBay": {"median": 10.0, "n": 14, "low": 10.0, "high": 10.0, "lastSale": "2026-12-17", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"sesto-2014-white": {"eBay": {"median": 5.0, "n": 1, "low": 5.0, "high": 5.0, "lastSale": "2026-10-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado; débil: menos de 2 ventas limpias"}},
+"sesto-2014-grey": {"eBay": {"median": 12.0, "n": 5, "low": 12.0, "high": 12.0, "lastSale": "2026-12-02", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"sesto-2015-sublime": {"eBay": {"median": 8.99, "n": 3, "low": 8.99, "high": 8.99, "lastSale": "2026-12-05", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"sesto-2016-aqua": {"eBay": {"median": 18.99, "n": 1, "low": 18.99, "high": 18.99, "lastSale": "2026-12-08", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado; débil: menos de 2 ventas limpias"}},
+"sesto-2020-blue": {"eBay": {"median": 5.0, "n": 1, "low": 5.0, "high": 5.0, "lastSale": "2026-10-21", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado; débil: menos de 2 ventas limpias"}},
+"sesto-2020-sth": {"eBay": {"median": 99.97, "n": 2, "low": 99.97, "high": 99.97, "lastSale": "2026-11-23", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"sesto-2024-white": {"eBay": {"median": 2.99, "n": 15, "low": 2.99, "high": 2.99, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"sesto-2024-zamac": {"eBay": {"median": 7.46, "n": 7, "low": 7.46, "high": 7.46, "lastSale": "2026-12-15", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"skyline-bnr34-19fi": {"eBay": {"median": 85.0, "n": 7, "low": 85.0, "high": 85.0, "lastSale": "2026-12-10", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"silvia-s15-19fi": {"eBay": {"median": 18.0, "n": 15, "low": 18.0, "high": 18.0, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"gallardo-19fi": {"eBay": {"median": 14.0, "n": 8, "low": 14.0, "high": 14.0, "lastSale": "2026-12-04", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"skyline-bnr32-19fi": {"eBay": {"median": 12.99, "n": 9, "low": 12.99, "high": 12.99, "lastSale": "2026-12-15", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"chevelle-red-19mm": {"eBay": {"median": 10.0, "n": 3, "low": 10.0, "high": 10.0, "lastSale": "2026-12-09", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"chevelle-gray-19mm": {"eBay": {"median": 8.5, "n": 1, "low": 8.5, "high": 8.5, "lastSale": "2026-11-27", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado; débil: menos de 2 ventas limpias"}},
+"firebird-19mm": {"eBay": {"median": 22.0, "n": 9, "low": 22.0, "high": 22.0, "lastSale": "2026-12-17", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"camaro67-19mm": {"eBay": {"median": 12.95, "n": 13, "low": 12.95, "high": 12.95, "lastSale": "2026-11-30", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"mustang-boss302-19mm": {"eBay": {"median": 7.88, "n": 3, "low": 7.88, "high": 7.88, "lastSale": "2026-12-05", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"daytona-15ff": {"eBay": {"median": 5.32, "n": 4, "low": 5.32, "high": 5.32, "lastSale": "2026-12-17", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"supra-copper-15ff": {"eBay": {"median": 37.99, "n": 5, "low": 37.99, "high": 37.99, "lastSale": "2026-11-28", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"charger-matte-15ff": {"eBay": {"median": 15.0, "n": 3, "low": 15.0, "high": 15.0, "lastSale": "2026-12-17", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"torino-15ff": {"eBay": {"median": 5.98, "n": 6, "low": 5.98, "high": 5.98, "lastSale": "2026-12-15", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"350z-15ff": {"eBay": {"median": 20.0, "n": 1, "low": 20.0, "high": 20.0, "lastSale": "2026-12-12", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado; débil: menos de 2 ventas limpias"}},
+"buick-gn-15ff": {"eBay": {"median": 14.99, "n": 3, "low": 14.99, "high": 14.99, "lastSale": "2026-10-29", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"s2000-fleet21": {"eBay": {"median": 27.99, "n": 5, "low": 27.99, "high": 27.99, "lastSale": "2026-11-11", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}},
+"mustang-fleet21": {"eBay": {"median": 10.62, "n": 3, "low": 10.62, "high": 10.62, "lastSale": "2026-11-03", "source": "eBay, ventas vendidas (suelto en blíster, sin envío)", "note": "rango no registrado"}}
 };
 
 /* Precios en vivo por SET completo (ventas vendidas eBay, sets de 5 nuevos, EE. UU., sin envío, últimos 90 días al 11/12/2026). */
@@ -427,3 +484,6 @@ window.STORE_NOSALES = window.STORE_NOSALES || {};
 window.STORE_NOSALES = Object.assign(window.STORE_NOSALES||{}, {"rx3-tooned-26": true});
 
 window.STORE_NOSALES = Object.assign(window.STORE_NOSALES||{}, {"amg-gt-20ff": true, "corvette-gs-21ff": true});
+
+/* V4.14 lote 8 sin ventas verificadas eBay (90 dias al 2026-12-18). */
+window.STORE_NOSALES = Object.assign(window.STORE_NOSALES||{}, {"sesto-2017-black": true, "sesto-2021-mystery": true, "wrx-15ff": true, "gt40-15ff": true});
