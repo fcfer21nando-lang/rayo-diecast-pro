@@ -1,4 +1,4 @@
-/* RAYO DIECAST PRO v4.15 — Catálogo de 463 entradas (403 tarjetas: los carros de pack cerrado
+/* RAYO DIECAST PRO v4.16 — Catálogo de 463 entradas (403 tarjetas: los carros de pack cerrado
    se juntan en una sola tarjeta por pack), 74 sets, 258 con guía de valor estimado.
    Guías actualizadas 2026-12-21 (rotación semanal, ventas vendidas Mercari).
    Campo set: set principal del carro ("" = sin set verificado en el catálogo).
@@ -148,7 +148,7 @@ window.CATALOG=[
 {id:"roadrunner-25l",name:"1970 Custom Plymouth Roadrunner",series:"Premium",casting:"JBL87",variation:"Regular 4/5 · Naranja Hemi · Cofre negro mate · Fast & Furious 2025",chase:false,guideLow:4,guideHigh:10,photo:"assets/catalog/roadrunner-25l.jpg",set:"ff-l25",inStores:false},
 {id:"gr-supra-25l",name:"2021 Toyota GR Supra",series:"Premium",casting:"JBM00",variation:"Regular 5/5 · Naranja brillante · Rayas negras · Fast & Furious 2025",chase:false,guideLow:9,guideHigh:11,photo:"assets/catalog/gr-supra-25l.jpg",set:"ff-l25",inStores:false},
 {id:"mrs-27s",name:"1999 Toyota MR-S",series:"Premium",casting:"JRN88 · HNW46",variation:"Regular 1/5 · Plata · Fast & Furious 2027 Mix 1 (S)",chase:false,photo:"assets/catalog/mrs-27s.jpg",set:"ff-27s",inStores:"soon"},
-{id:"rx3-tooned-26",name:"Mazda RX-3 (Tooned)",series:"Mainline",casting:"JJK02 · #142/250",variation:"Tooned 1/5 · Azul",chase:false,guideLow:12,guideHigh:15.99,photo:"assets/catalog/rx3-tooned-26.jpg",set:"tooned-26",inStores:true},
+{id:"rx3-tooned-26",name:"Mazda RX-3 (Tooned)",series:"Mainline",casting:"JJJ95 · #142/250",variation:"Tooned 1/5 · Azul",chase:false,photo:"assets/catalog/rx3-tooned-26.jpg",set:"tooned-26",inStores:true},
 {id:"deora-toond-26",name:"Deora Too'nd",series:"Mainline",casting:"JJH50 · #143/250",variation:"Tooned 2/5 · Azul oscuro",chase:false,guideLow:2,guideHigh:5.03,photo:"assets/catalog/deora-toond-26.jpg",set:"tooned-26",inStores:true},
 {id:"golf-mk1-tooned-26",name:"Tooned Volkswagen Golf Mk1",series:"Mainline",casting:"JJK16 · #172/250",variation:"Tooned 3/5 · Blanco · \"VROOM!\"",chase:false,guideLow:3,guideHigh:8,photo:"assets/catalog/golf-mk1-tooned-26.jpg",set:"tooned-26",inStores:true},
 {id:"charger70-tooned-26",name:"'70 Dodge Charger (Tooned)",series:"Mainline",casting:"JJK26 · #188/250",variation:"Tooned 4/5 · Blanco",chase:false,guideLow:2.25,guideHigh:2.25,photo:"assets/catalog/charger70-tooned-26.jpg",set:"tooned-26",inStores:true},
