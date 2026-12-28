@@ -1,3 +1,11 @@
+# Rayo Diecast Pro — v4.17 (rotación semanal de precios, 28 dic 2026, SIN PUBLICAR)
+
+- 2 guías nuevas (antes sin estimar) con ventas vendidas Mercari, variante exacta, suelto en blíster, sin envío: Toyota Supra naranja Walmart 2013 Y2133 $34.99–$36.49 (2 ventas) y '70 Chevelle SS gris Walmart 2013 $5.16–$5.46 (2 ventas; código en duda: catálogo Y2126, una venta y la página del casting dicen Y2128 — no se cambió el código).
+- Precio eBay guardado del Mazda RX-3 Tooned JJJ95: mediana $3.75, 7 ventas limpias, rango $1.45–$8.99, última 2026-12-24 (sin envío); ya no dice «sin ventas verificadas».
+- Revisados sin guía nueva: Fast Life 2027 JVJ11–JVJ14 (0 ventas vendidas todavía) y el resto de Walmart 2013/2014 (0–1 venta limpia por carro; los años comparten código y no se asignó ninguna venta sin prueba del año).
+- Ningún otro precio, foto, set ni dato cambió. Conteos: 463 entradas / 74 sets, 259 con guía, 5 Chase.
+- **Versión:** V4.17, caché `rayo-diecast-v4.17`, mismo IndexedDB. Preparada, no publicada: publicar es push a main (GitHub→Vercel) con el sí de Fernando.
+
 # Rayo Diecast Pro — v4.14 (diseno oscuro pro + precios lotes 7 y 8 + Silvia, 23 dic 2026)
 
 - **Diseno oscuro pro:** paleta cerrada con significado fijo (rojo = accion/activo, dorado = precio verificado y progreso, verde = en tu garaje/completo, azul = informacion), letra minima legible de 12px en toda la app (fuera los 8-11px), tarjeta unica minima (foto, nombre, precio verificado), navegacion inferior de 5, botones minimos de 44px. Cambio visual notorio, sin cambiar funcionamiento: precios eBay/Mercari separados, garaje minimizado, + en 1 toque, "¿Lo compro?", Sets, Caceria, sincronizacion y ficha Cerrar/Editar + Mas acciones quedan igual.
