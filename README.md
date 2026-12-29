@@ -4,7 +4,7 @@
 - Precio eBay guardado del Mazda RX-3 Tooned JJJ95: mediana $3.75, 7 ventas limpias, rango $1.45–$8.99, última 2026-12-24 (sin envío); ya no dice «sin ventas verificadas».
 - Revisados sin guía nueva: Fast Life 2027 JVJ11–JVJ14 (0 ventas vendidas todavía) y el resto de Walmart 2013/2014 (0–1 venta limpia por carro; los años comparten código y no se asignó ninguna venta sin prueba del año).
 - Ningún otro precio, foto, set ni dato cambió. Conteos: 463 entradas / 74 sets, 259 con guía, 5 Chase.
-- **Versión:** V4.20, caché `rayo-diecast-v4.17`, mismo IndexedDB. Preparada, no publicada: publicar es push a main (GitHub→Vercel) con el sí de Fernando.
+- **Versión:** V4.21, caché `rayo-diecast-v4.17`, mismo IndexedDB. Preparada, no publicada: publicar es push a main (GitHub→Vercel) con el sí de Fernando.
 
 # Rayo Diecast Pro — v4.14 (diseno oscuro pro + precios lotes 7 y 8 + Silvia, 23 dic 2026)
 
