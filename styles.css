@@ -608,3 +608,35 @@ header{height:auto!important;min-height:72px;flex-wrap:wrap;row-gap:10px;padding
 .heading{flex-wrap:wrap;row-gap:10px}
 .headingbtns{flex-wrap:wrap;row-gap:8px}
 @media(max-width:700px){.headbtns{width:100%}.headbtns button{flex:1 1 auto;min-height:44px}}
+
+/* V4.20 Sets: filtros en una fila de pastillas */
+.chiprow{display:flex;flex-direction:row;flex-wrap:nowrap;gap:8px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 0 10px;padding:2px 0}
+.chiprow::-webkit-scrollbar{display:none}
+.chiprow button{flex:0 0 auto;width:auto;white-space:nowrap;border-radius:999px;padding:8px 14px;font-size:13px}
+.chiprow select{flex:0 0 auto;width:auto;max-width:220px;border-radius:999px;padding:8px 12px;font-size:13px}
+.chiprow .sortlabel{flex:0 0 auto;align-self:center;font-size:13px;color:var(--muted)}
+.setsearchrow{margin-bottom:10px}
+@media(max-width:700px){.chiprow{flex-direction:row}}
+
+/* V4.20 Sets: tarjetas compactas 3 por fila como el garaje */
+.setsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.setsgrid .setcard{margin:0;padding:0;overflow:hidden;border-radius:16px;cursor:pointer}
+.setsgrid .setcard:not(.collapsed){grid-column:1/-1;cursor:default}
+.setsgrid .sethead{display:block;cursor:pointer}
+.setsgrid .setcover{width:100%;height:96px;object-fit:cover;object-position:center 82%;display:block;background:#171c24;border-radius:0}
+.setsgrid .sethead>div{padding:8px 8px 0}
+.setsgrid .setcard h3{font-size:13px;line-height:1.25;text-transform:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.setsgrid .setline{display:none}
+.setsgrid .setcollapse{display:none}
+.setsgrid [data-followset]{margin:6px 8px 0;padding:4px 8px;font-size:12px}
+.setsgrid .progressbar{margin:8px 8px 0;height:6px}
+.setsgrid .setcard>p.hint{margin:5px 8px 9px;font-size:12px;line-height:1.35}
+.setsgrid .completebadge{margin:6px 8px 0;font-size:12px}
+.setsgrid .setcard:not(.collapsed) .setbody{padding:0 10px 10px}
+.setsgrid .setcard:not(.collapsed) .setcover{height:120px}
+@media(max-width:340px){.setsgrid{grid-template-columns:repeat(2,1fr)}}
+.setsgrid .setcard.collapsed .setlive{display:none}
+.setsgrid .setcard:not(.collapsed) .setlive{margin:5px 10px}
+.ebayrow,.photorow,.sightrow{margin:10px 0;align-items:center}
+.photorow label.small,.sightrow .hint{flex:0 0 auto;white-space:nowrap}
+.ownthumb{width:44px;height:44px;object-fit:cover;border-radius:8px;flex:0 0 auto}
